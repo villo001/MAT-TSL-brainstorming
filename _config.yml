@@ -19,6 +19,7 @@ exclude:
 include:
   - docs
   - _layouts
+  - _assets
   - _config.yml
 defaults:
   -

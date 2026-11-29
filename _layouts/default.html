@@ -10,9 +10,7 @@
   <header>
     <nav class="breadcrumb">
       <a href="{{ '/' | relative_url }}">Home</a>
-      {% if page.url contains '/docs/' %}
-        <span> &gt; </span> <a href="{{ '/docs/' | relative_url }}">Docs</a>
-      {% endif %}
+      <a href="{{ '/docs/' | relative_url }}">Docs</a>
       <span> &gt; </span> {{ page.title }}
     </nav>
     <ul class="nav-links">
