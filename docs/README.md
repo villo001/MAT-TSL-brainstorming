@@ -1,3 +1,8 @@
+---
+layout: default
+title: Documentazione
+---
+
 # Mediterranean Atomic Tales: The Sunken Lands (MAT:TSL)
 
 **Ultimo aggiornamento:** 2026-11-25  
@@ -50,8 +55,4 @@ Puoi accedere direttamente alle sezioni principali tramite i link seguenti:
 
 Questo è il repository **`MAT-TSL-brainstorming`**, che contiene tutti i file di documentazione e i materiali di pre-produzione del progetto. Il repo è abilitato per Git e la documentazione è pubblicata su **GitHub Pages**, quindi consultabile direttamente dal browser.
 
----
 
-### Breadcrumb Finale
-
-`Home` → `Docs` → `High Concept` → `World & Lore` → `Gameplay Mechanics` → `Feasibility & Scope` → `GDD` → `Brainstorming Archive`

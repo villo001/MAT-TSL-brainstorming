@@ -1,7 +1,6 @@
-# Breadcrumb
-
-[Home](../README.md) > [Docs](README.md) > [Game Design Document (GDD)](GDD.md)
-
+---
+layout: default
+title: Game Design Document
 ---
 
 # GDD — Mediterranean Atomic Tales: The Sunken Lands
@@ -78,6 +77,3 @@ Questo documento sintetizza il Game Design Document completo: gameplay, progress
 - **Inventory:** Grid con icone di risorse e equipaggiamento, filtri per "bioelettrico", "materiali", "munizioni".
 - **Dialogue System:** Albero di scelte con conseguenze permanenti (reputazione, accesso a zone).
 
----
-
-<small>Breadcrumb aggiunta in alto. File vivo: sviluppare nei prossimi sprint.</small>

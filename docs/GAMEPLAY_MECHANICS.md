@@ -1,7 +1,6 @@
-# Breadcrumb
-
-[Home](../README.md) > [Docs](README.md) > [Gameplay Mechanics](GAMEPLAY_MECHANICS.md)
-
+---
+layout: default
+title: Gameplay Mechanics
 ---
 
 # GAMEPLAY MECHANICS — Mediterranean Atomic Tales: The Sunken Lands
@@ -78,5 +77,3 @@ Questo documento specifica i sistemi di gioco core: core loop, crafting, combatt
 - **Commercio:** Con le fazioni (Venezia, Porto Corsini, Ravenna, ecc.) per risorse scarse o chiave.
 - **Ruolo di Bologna:** Bologna è un avamposto limitato nel terreno di gioco (un punto di partenza per la missione del protagonista). Non è una fazione giocabile completa come le altre, ma un luogo dove il protagonista può ricevere supporto o missioni legate alla sua identità di sintetico Mk.3.
 
----
-<small>Breadcrumb aggiunta in alto. File vivo: espandere con dettagli bilanciamento, tipi di nemici, sistema VATS-alternativo.</small>

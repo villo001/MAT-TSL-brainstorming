@@ -1,7 +1,6 @@
-# Breadcrumb
-
-[Home](../README.md) > [Docs](README.md) > [Feasibility & Scope](FEASIBILITY_AND_SCOPE.md)
-
+---
+layout: default
+title: Feasibility & Scope
 ---
 
 # FEASIBILITY AND SCOPE — Mediterranean Atomic Tales: The Sunken Lands
@@ -86,6 +85,3 @@ Questo documento analizza i rischi principali, definisce il piano di prototipazi
 - L'implementazione seguirà un approccio bottom-up: più prototipi limitati e incrementali, ciascuno con obiettivi chiari.
 - I prototipi servono a validare singoli sistemi, non a definire lo scope finale.
 
----
-
-<small>Breadcrumb aggiunta in alto. File vivo: aggiornare al termine di ogni sprint.</small>

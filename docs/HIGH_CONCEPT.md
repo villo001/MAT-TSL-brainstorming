@@ -1,7 +1,6 @@
-# Breadcrumb
-
-[Home](../README.md) > [Docs](README.md) > [High Concept](HIGH_CONCEPT.md)
-
+---
+layout: default
+title: High Concept
 ---
 
 # HIGH_CONCEPT — Mediterranean Atomic Tales: The Sunken Lands
@@ -101,5 +100,3 @@ Dopo la scoperta del sintetico Mk.3, la scelta finale si articola in:
 2. **Andare a Ferrara** – tradire Bologna e allearsi con il Ducato, controllando la costa.
 3. **Rimanere neutrali** – mantenere il controllo della costa con una propria struttura.
 
----
-<small>Breadcrumb aggiunta in alto. File vivo: aggiornare breadcrumb se si spostano i file.</small>

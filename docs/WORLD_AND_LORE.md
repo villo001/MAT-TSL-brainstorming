@@ -1,7 +1,6 @@
-# Breadcrumb
-
-[Home](../README.md) > [Docs](README.md) > [World & Lore](WORLD_AND_LORE.md)
-
+---
+layout: default
+title: World & Lore
 ---
 
 # WORLD_AND_LORE — Mediterranean Atomic Tales: The Sunken Lands
@@ -96,5 +95,3 @@ Noi evitiamo termini registrati della saga Fallout (Vault, Pip-Boy, VATS, Caps, 
 - **"Deserto Adriatico"** → nostro deserto di sabbia (originale, equivalente ad Arrakis)
 - **"Neo Atlantropa"** → nostro progetto di controllo dei bacini marini (ispirato a progetto reale, non IP protetta)
 
----
-<small>Breadcrumb aggiunta in alto. File vivo: aggiornare breadcrumb se si spostano i file.</small>

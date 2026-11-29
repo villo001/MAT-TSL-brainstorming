@@ -1,10 +1,6 @@
 ---
+layout: default
 title: La nostra visione
----
-# Breadcrumb
-
-[Home](../README.md) > [Docs](README.md) > [Brainstorming Archive](BRAINSTORMING_ARCHIVE.md)
-
 ---
 # Mediterranean Atomic Tales: The Sunken Land
 
