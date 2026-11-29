@@ -54,6 +54,12 @@ Comunicazione in italiano.
 - Non inventare funzionalità, nodi o plugin. Se non hai la certezza che qualcosa esista in
   Godot 4.x, dichiaralo e indica cosa richiede verifica.
 
+### D. Fase progettuale e approccio implementativo
+- Il progetto è in fase di progettazione del gioco finale: non ridurre lo scope per semplificare l'implementazione.
+- Le decisioni di design devono descrivere il gioco completo, incluse fazioni, meccaniche e contenuti previsti.
+- L'implementazione seguirà un approccio bottom-up: più prototipi limitati e incrementali, ciascuno con obiettivi chiari.
+- I prototipi servono a validare singoli sistemi, non a definire lo scope finale.
+
 ## 3. Documentazione del progetto
 
 Gli output vanno organizzati in file Markdown modulari nella cartella `docs/` del progetto:

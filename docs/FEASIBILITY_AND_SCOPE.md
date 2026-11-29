@@ -6,7 +6,7 @@
 
 # FEASIBILITY AND SCOPE — Mediterranean Atomic Tales: The Sunken Lands
 
-**Ultimo aggiornamento:** 2026-11-25  
+**Ultimo aggiornamento:** 2026-11-29  
 **Stato:** bozza
 
 ## Scopo del documento
@@ -77,4 +77,15 @@ Questo documento analizza i rischi principali, definisce il piano di prototipazi
 - [ ] Build test: esport PC (Windows/macOS) e verifica prestazioni.
 
 ---
+
+## 5. Decisione di progettazione in corso
+
+- Il progetto è in fase di progettazione del gioco finale.
+- Lo scope non verrà ridotto per semplificare l'implementazione.
+- Le decisioni di design devono descrivere il gioco completo, incluse fazioni, meccaniche e contenuti previsti.
+- L'implementazione seguirà un approccio bottom-up: più prototipi limitati e incrementali, ciascuno con obiettivi chiari.
+- I prototipi servono a validare singoli sistemi, non a definire lo scope finale.
+
+---
+
 <small>Breadcrumb aggiunta in alto. File vivo: aggiornare al termine di ogni sprint.</small>

@@ -13,12 +13,14 @@ Il progetto si trova attualmente in fase di **ideazione e pre-produzione**. Tutt
 
 Questa sezione raccoglie tutti i file di progetto, organizzati per tema principale:
 
-- **[High Concept](HIGH_CONCEPT.md)** — Logline, pilastri fondamentali, pubblico di riferimento, Unique Selling Proposition (USP).
-- **[World & Lore](WORLD_AND_LORE.md)** — Timeline storica dal 2000 al 2287, ambientazione italiana, fazioni e terminologia originale.
-- **[Gameplay Mechanics](GAMEPLAY_MECHANICS.md)** — Ciclo di gioco, crafting, combattimento, progressione del personaggio.
-- **[Feasibility & Scope](FEASIBILITY_AND_SCOPE.md)** — Analisi critica dei rischi, piano di prototipazione graybox, definizione di cosa è fuori scope.
-- **[Game Design Document](GDD.md)** — Indice generale e documento sintetico di Game Design.
-- **[Brainstorming Archive](BRAINSTORMING_ARCHIVE.md)** — Archivio integrale dei primi appunti e idee (`temp/puntodiinizio.md` e `temp/historytimeline.md`).
+- **[High Concept](docs/HIGH_CONCEPT.md)** — Logline, pilastri fondamentali, pubblico di riferimento, Unique Selling Proposition (USP).
+- **[World & Lore](docs/WORLD_AND_LORE.md)** — Timeline storica dal 2000 al 2287, ambientazione italiana, fazioni e terminologia originale.
+- **[Gameplay Mechanics](docs/GAMEPLAY_MECHANICS.md)** — Ciclo di gioco, crafting, combattimento, progressione del personaggio.
+- **[Feasibility & Scope](docs/FEASIBILITY_AND_SCOPE.md)** — Analisi critica dei rischi, piano di prototipazione graybox, definizione di cosa è fuori scope.
+- **[Game Design Document](docs/GDD.md)** — Indice generale e documento sintetico di Game Design.
+- **[Brainstorming Archive](docs/BRAINSTORMING_ARCHIVE.md)** — Archivio integrale dei primi appunti e idee (`temp/puntodiinizio.md` e `temp/historytimeline.md`).
+- **[Roadmap](ROADMAP.md)** — Pianificazione delle fasi di sviluppo, milestone e stati di completamento.
+- **[Licenza](LICENSE)** — Testo completo della licenza CC0 1.0 Universal.
 
 ---
 
@@ -26,12 +28,14 @@ Questa sezione raccoglie tutti i file di progetto, organizzati per tema principa
 
 Puoi accedere direttamente alle sezioni principali tramite i link seguenti:
 
-- [Logline e Pilastri](HIGH_CONCEPT.md#logline)
-- [Ambientazione e Lore](WORLD_AND_LORE.md#ambiente-italiana)
-- [Meccaniche di Gioco](GAMEPLAY_MECHANICS.md#core-loop)
-- [Analisi di Fattibilità e Scope](FEASIBILITY_AND_SCOPE.md#rischi--criticità)
-- [Game Design Document](GDD.md#gdd--mediterranean-atomic-tales-the-sunken-lands)
-- [Archivio Brainstorming](BRAINSTORMING_ARCHIVE.md)
+- [Logline e Pilastri](docs/HIGH_CONCEPT.md#logline)
+- [Ambientazione e Lore](docs/WORLD_AND_LORE.md#ambiente-italiana)
+- [Meccaniche di Gioco](docs/GAMEPLAY_MECHANICS.md#core-loop)
+- [Analisi di Fattibilità e Scope](docs/FEASIBILITY_AND_SCOPE.md#rischi--criticità)
+- [Game Design Document](docs/GDD.md#gdd--mediterranean-atomic-tales-the-sunken-lands)
+- [Archivio Brainstorming](docs/BRAINSTORMING_ARCHIVE.md)
+- [Roadmap](ROADMAP.md)
+- [Licenza](LICENSE)
 
 ---
 
@@ -52,4 +56,4 @@ Questo è il repository **`MAT-TSL-brainstorming`**, che contiene tutti i file d
 
 ### Breadcrumb Finale
 
-`Home` → `Docs` → `High Concept` → `World & Lore` → `Gameplay Mechanics` → `Feasibility & Scope` → `GDD` → `Brainstorming Archive`
+`Home` → `Docs` → `High Concept` → `World & Lore` → `Gameplay Mechanics` → `Feasibility & Scope` → `GDD` → `Brainstorming Archive` → `Roadmap`

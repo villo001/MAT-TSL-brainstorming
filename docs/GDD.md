@@ -6,7 +6,7 @@
 
 # GDD — Mediterranean Atomic Tales: The Sunken Lands
 
-**Ultimo aggiornamento:** 2026-11-25  
+**Ultimo aggiornamento:** 2026-11-29  
 **Stato:** bozza
 
 ## Scopo del documento
@@ -52,7 +52,15 @@ Questo documento sintetizza il Game Design Document completo: gameplay, progress
 
 ---
 
-## 5. Milestone & Scadenze (Timeline)
+## 5. Decisione di progettazione in corso
+
+- Il progetto è in fase di progettazione del gioco finale.
+- Lo scope non verrà ridotto per semplificare l'implementazione.
+- Le decisioni di design devono descrivere il gioco completo, incluse fazioni, meccaniche e contenuti previsti.
+- L'implementazione seguirà un approccio bottom-up: più prototipi limitati e incrementali, ciascuno con obiettivi chiari.
+- I prototipi servono a validare singoli sistemi, non a definire lo scope finale.
+
+## 6. Milestone & Scadenze (Timeline)
 
 | Milestone | Scadenza | Contenuto |
 |---|---|---|
@@ -64,7 +72,7 @@ Questo documento sintetizza il Game Design Document completo: gameplay, progress
 
 ---
 
-## 6. UI/UX Considerations
+## 7. UI/UX Considerations
 
 - **HUD:** Minimalista, solo barra energia bioelettrica, barra idrica, mappa mini.
 - **Inventory:** Grid con icone di risorse e equipaggiamento, filtri per "bioelettrico", "materiali", "munizioni".
