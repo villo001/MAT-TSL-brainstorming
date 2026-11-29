@@ -1,6 +1,6 @@
 # Jekyll configuration for MAT-TSL documentation
-title: Mediterranean Atomic Tales: The Sunken Lands
-description: Documentazione di design per il progetto MAT:TSL
+title: "Mediterranean Atomic Tales: The Sunken Lands"
+description: "Documentazione di design per il progetto MAT:TSL"
 lang: it
 markdown: kramdown
 permalink: pretty
