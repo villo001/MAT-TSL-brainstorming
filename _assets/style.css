@@ -25,6 +25,17 @@ nav li {
 nav a {
   text-decoration: none;
 }
+.breadcrumb {
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+.breadcrumb a {
+  text-decoration: none;
+}
+.breadcrumb span {
+  margin: 0 0.3rem;
+}
+
 main {
   min-height: 60vh;
 }

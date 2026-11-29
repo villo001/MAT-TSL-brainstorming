@@ -8,15 +8,19 @@
 </head>
 <body>
   <header>
-    <nav>
+    <nav class="breadcrumb">
       <a href="{{ '/' | relative_url }}">Home</a>
-      {% assign pages = site.pages | where: "layout", "default" | sort: "title" %}
-      <ul>
-        {% for p in pages %}
-          <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
-        {% endfor %}
-      </ul>
+      {% if page.url contains '/docs/' %}
+        <span> &gt; </span> <a href="{{ '/docs/' | relative_url }}">Docs</a>
+      {% endif %}
+      <span> &gt; </span> {{ page.title }}
     </nav>
+    <ul class="nav-links">
+      {% assign pages = site.pages | where: "layout", "default" | sort: "title" %}
+      {% for p in pages %}
+        <li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>
+      {% endfor %}
+    </ul>
   </header>
   <main>
     {{ content }}
