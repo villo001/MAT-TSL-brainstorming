@@ -1,5 +1,9 @@
 # Documentazione Tecnica - Mediterranean Atomic Tales: The Sunken Lands
 
+## Home documentazione su GitHub Pages
+
+<https://villo001.github.io/MAT-TSL-brainstorming/>
+
 ## Stack Tecnologico
 - **Engine:** Godot Engine 4.7.2 (target)
 - **Modelli AI:** OpenRouter / Modelli Gratuiti
