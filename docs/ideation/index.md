@@ -40,7 +40,3 @@ La documentazione è in continua evoluzione. Le informazioni sono classificate p
 | Aperta | Questione non ancora risolta |
 
 Solo ciò che è stato confermato esplicitamente è una decisione; tutto il resto è materiale da esplorare.
-
-## Documenti non ancora creati
-
-Da valutare in base alle necessità: `docs/index.md` (homepage del sito), `docs/_config.yml`, `docs/references/GAME_REFERENCES.md`.
