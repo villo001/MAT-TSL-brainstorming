@@ -1,50 +1,52 @@
-# Documentazione Tecnica - Mediterranean Atomic Tales: The Sunken Lands
+# Mediterranean Atomic Tales
 
-## Home documentazione su GitHub Pages
+**Mediterranean Atomic Tales** (progetto di lavoro *MAT-TSL*) è un RPG in prima persona post-apocalittico e retro-futurista ambientato in Italia, 210 anni dopo la guerra nucleare del 2077. Il primo capitolo, *The Sunken Lands* (titolo di lavoro), è ambientato nel 2287 attorno al delta del Po e nel Deserto Adriatico, il mare prosciugato in seguito al progetto *Neo Atlantropa*.
 
-<https://villo001.github.io/MAT-TSL-brainstorming/>
+È un'IP originale, non un progetto fan né un derivato di Fallout o di altre opere: la familiarità con il genere (RPG post-apocalittico, retro-futurismo, fazioni, umorismo nero) è voluta, ma nomi, storia, luoghi e tecnologia sono propri del progetto.
 
-## Stack Tecnologico
-- **Engine:** Godot Engine 4.7.2 (target)
-- **Modelli AI:** OpenRouter / Modelli Gratuiti
-- **Licenza:** CC0 1.0 Universal (design IP‑safe)
-- **Ambientazione:** Italia post‑apocalittica, 2287
+## Stato dello sviluppo
 
-## Configurazione Jekyll
-- **File di configurazione:** `_config.yml` (radice)
-- **Layout predefinito:** `default`
-- **Front matter richiesto:** `layout: default` e `title:` per ogni pagina
-- **Include:** `docs`, `_layouts`, `_config.yml`
-- **Esclusioni:** `README.md`, `ROADMAP.md`, `LICENSE`, `AGENTS.md`, `temp/`, `qqq*`
+- **Fase corrente:** Fase 1 — Ideation / Discovery.
+- **Stato:** documentazione esplorativa in corso. Non esistono ancora GDD, specifiche tecniche, prototipi o codice di gioco.
+- Le idee sono classificate per stato (esplorativa, candidata, preferita, approvata, respinta, aperta): solo ciò che è confermato esplicitamente è una decisione.
 
-## Workflow di Build (GitHub Actions)
-- `.github/workflows/jekyll-gh-pages.yml`
-- `actions/checkout@v5`
-- `actions/configure-pages@v6`
-- `actions/jekyll-build-pages@v1`
-- `actions/upload-pages-artifact@v3`
-- `actions/deploy-pages@v5`
+## Documentazione
 
-## Struttura dei Documenti (docs/)
-- `docs/HIGH_CONCEPT.md`
-- `docs/WORLD_AND_LORE.md`
-- `docs/GAMEPLAY_MECHANICS.md`
-- `docs/FEASIBILITY_AND_SCOPE.md`
-- `docs/GDD.md`
-- `docs/BRAINSTORMING_ARCHIVE.md`
-- `docs/ROADMAP.md`
-- `docs/index.md` (homepage)
+La documentazione di ideazione è in `docs/ideation/`:
 
-## Navigazione Rapida
-- [Logline e Pilastri](docs/HIGH_CONCEPT.md#logline)
-- [Ambientazione e Lore](docs/WORLD_AND_LORE.md#ambiente-italiana)
-- [Meccaniche di Gioco](docs/GAMEPLAY_MECHANICS.md#core-loop)
-- [Analisi di Fattibilità e Scope](docs/FEASIBILITY_AND_SCOPE.md#rischi--criticità)
-- [Game Design Document](docs/GDD.md#gdd--mediterranean-atomic-tales-the-sunken-lands)
-- [Archivio Brainstorming](docs/BRAINSTORMING_ARCHIVE.md)
-- [Roadmap](docs/ROADMAP.md)
+- [Indice della sezione Ideazione](docs/ideation/index.md)
+- [Esplorazioni](docs/ideation/EXPLORATIONS.md) — decisioni approvate, contesto reale, proposte non consolidate, criticità, fonti.
+- [Idee](docs/ideation/IDEAS.md) — idee generali ancora da esplorare, con stato.
+- [Possibili direzioni](docs/ideation/POSSIBLE_DIRECTIONS.md) — direzioni creative confrontate qualitativamente.
+- [Questioni aperte](docs/ideation/OPEN_QUESTIONS.md) — domande irrisolte e decisioni recenti.
+- [Opere di riferimento](docs/references/GAME_REFERENCES.md) — catalogo ragionato di opere, luoghi e fonti.
 
-## Note Importanti
-- Non ridurre lo scope del progetto: tutte le fasi di design descrivono il gioco completo.
-- L'implementazione seguirà un approccio bottom‑up: più prototipi limitati e incrementali.
-- I prototipi servono a validare singoli sistemi, non a definire lo scope finale.
+Sito di documentazione (GitHub Pages): <https://villo001.github.io/MAT-TSL-brainstorming/>
+
+## Struttura del repository
+
+| Percorso | Contenuto |
+|---|---|
+| `docs/ideation/` | Documentazione della fase di ideazione |
+| `docs/references/` | Catalogo ragionato delle opere e delle fonti di riferimento |
+| `docs/` | Sorgente del sito GitHub Pages (Jekyll) |
+| `AGENTS.md` | Ruoli, metodo e regole della fase Ideation / Discovery |
+| `GAME_DEVELOPMENT_LIFECYCLE.md` | Fasi del processo di sviluppo |
+| `LICENSE` | Licenza del progetto |
+| `.github/workflows/` | Workflow di pubblicazione Jekyll / GitHub Pages |
+
+## Licenza
+
+La documentazione e il gioco sono rilasciati sotto **Creative Commons Attribuzione – NonCommerciale – CondividiAlloStessoModo 4.0 Internazionale** ([CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)). Il testo completo è nel file [LICENSE](LICENSE).
+
+- **Attribuzione:** chiunque riutilizzi o modifichi il materiale deve citare l'autore, **Luca Villani** (`luca.villani@gmail.com`), indicare le modifiche e linkare la licenza.
+- **NonCommerciale:** l'uso commerciale non è consentito dalla licenza; richiede un permesso separato del titolare dei diritti (`luca.villani@gmail.com`).
+- **CondividiAlloStessoModo:** le opere derivate condivise devono essere rilasciate con la stessa licenza.
+
+L'autore resta libero di usare commercialmente le proprie opere e di concedere licenze commerciali separate. Le versioni pubblicate in precedenza sotto CC0 1.0 restano utilizzabili secondo CC0 1.0.
+
+## Note
+
+- *Mediterranean Atomic Tales* è un progetto indipendente, non affiliato né associato a Bethesda, ZeniMax, Microsoft o ai titolari dei diritti di *Dune*.
+- I riferimenti a opere esistenti sono citazioni a scopo di analisi; i nomi e i marchi di terzi restano di proprietà dei rispettivi titolari e non sono coperti dalla licenza.
+- La documentazione è provvisoria e riflette lo stato corrente della fase di ideazione.

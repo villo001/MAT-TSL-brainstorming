@@ -1,0 +1,30 @@
+# Configurazione Jekyll per il sito GitHub Pages di MAT-TSL
+title: "Mediterranean Atomic Tales"
+description: "Documentazione del progetto Mediterranean Atomic Tales (MAT-TSL) — Fase 1: Ideation / Discovery"
+lang: it
+
+theme: minima
+url: "https://villo001.github.io"
+baseurl: "/MAT-TSL-brainstorming"
+
+markdown: kramdown
+permalink: pretty
+
+kramdown:
+  toc_levels: 2..3
+
+header_pages:
+  - index.md
+  - ideation/index.md
+  - references/index.md
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: "page"
+
+exclude:
+  - README.md
+  - LICENSE
+  - temp/
