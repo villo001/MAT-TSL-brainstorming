@@ -1,0 +1,46 @@
+---
+layout: page
+title: "Ideazione"
+permalink: /ideation/
+---
+
+# Ideazione
+{:.no_toc}
+
+> Sezione dedicata alla Fase 1 (Ideation / Discovery) di *Mediterranean Atomic Tales*. Raccoglie il materiale esplorativo del progetto: idee, direzioni possibili, questioni aperte e riferimenti. La documentazione è provvisoria e non costituisce un Game Design Document.
+
+## Indice
+{:.no_toc}
+
+* Indice
+{:toc}
+
+## Documenti
+
+- [Esplorazioni]({% link ideation/EXPLORATIONS.md %}) — il documento principale: punto di partenza, decisioni approvate, contesto reale, proposte esplorative, criticità, fonti.
+- [Idee]({% link ideation/IDEAS.md %}) — idee generali ancora da esplorare, con stato.
+- [Possibili direzioni]({% link ideation/POSSIBLE_DIRECTIONS.md %}) — direzioni creative confrontate qualitativamente.
+- [Questioni aperte]({% link ideation/OPEN_QUESTIONS.md %}) — domande irrisolte e domande chiuse di recente.
+
+## Vedi anche
+
+- [Riferimenti]({% link references/index.md %}) — opere, luoghi e fonti usati come ispirazione o strumento di analisi.
+
+## Stato della documentazione
+
+La documentazione è in continua evoluzione. Le informazioni sono classificate per stato:
+
+| Stato | Significato |
+|---|---|
+| Esplorativa | Idea da prendere in considerazione |
+| Candidata | Idea che presenta caratteristiche promettenti |
+| Preferita | Opzione attualmente favorita dall'utente |
+| Approvata | Decisione esplicitamente confermata |
+| Respinta | Opzione esplicitamente scartata |
+| Aperta | Questione non ancora risolta |
+
+Solo ciò che è stato confermato esplicitamente è una decisione; tutto il resto è materiale da esplorare.
+
+## Documenti non ancora creati
+
+Da valutare in base alle necessità: `docs/index.md` (homepage del sito), `docs/_config.yml`, `docs/references/GAME_REFERENCES.md`.
