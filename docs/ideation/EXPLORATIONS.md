@@ -227,7 +227,7 @@ Nome proposto per i microorganismi: **eliobionti** (da *elio-*, "sole", e *-bion
 
 - La scoperta avviene **dopo il fallimento di Neo Atlantropa** e **prima del 2077**. La sequenza è vincolante: se fosse avvenuta prima, avrebbe potuto rilanciare Neo Atlantropa; se non fosse arrivata dopo il fallimento, il progetto lo avrebbe reso inutile.
 - Il ritiro del mare è **precedente** alla scoperta (le dighe funzionano già); l'aridità e il caldo estremo sono **successivi** alla guerra del 2077.
-- Le date precise (fallimento di Neo Atlantropa, scoperta, industrializzazione) sono ancora da definire: vedi [Questioni aperte]({% link ideation/OPEN_QUESTIONS.md %}).
+- Le date precise (fallimento di Neo Atlantropa, scoperta, industrializzazione) sono ancora da definire: vedi [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %}).
 
 #### 4.6.3 Una tecnologia accessibile: livelli di qualità
 
@@ -290,7 +290,7 @@ Nome proposto per i microorganismi: **eliobionti** (da *elio-*, "sole", e *-bion
 
 ## 7. Questioni aperte
 
-Le questioni non ancora risolte sono raccolte e aggiornate in [Questioni aperte]({% link ideation/OPEN_QUESTIONS.md %}), che è la fonte principale del progetto per domanda, contesto, possibili risposte e implicazioni. Lì sono anche registrate le domande chiuse di recente, con la decisione che le ha risolte.
+Le questioni non ancora risolte sono raccolte e aggiornate in [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %}), che è la fonte principale del progetto per domanda, contesto, possibili risposte e implicazioni. Lì sono anche registrate le domande chiuse di recente, con la decisione che le ha risolte.
 
 ---
 
@@ -298,14 +298,14 @@ Le questioni non ancora risolte sono raccolte e aggiornate in [Questioni aperte]
 
 ### Documenti interni
 
-- [Esplorazioni]({% link ideation/EXPLORATIONS.md %}) — questo documento
-- [Idee]({% link ideation/IDEAS.md %})
-- [Possibili direzioni]({% link ideation/POSSIBLE_DIRECTIONS.md %})
-- [Questioni aperte]({% link ideation/OPEN_QUESTIONS.md %})
-- [Indice della sezione Ideazione]({% link ideation/index.md %})
-- [Opere di riferimento]({% link references/GAME_REFERENCES.md %})
-- [Indice della sezione Riferimenti]({% link references/index.md %})
-- [Homepage del sito]({% link index.md %})
+- [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) — questo documento
+- [Idee]({{ site.baseurl }}{% link ideation/IDEAS.md %})
+- [Possibili direzioni]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %})
+- [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %})
+- [Indice della sezione Ideazione]({{ site.baseurl }}{% link ideation/index.md %})
+- [Opere di riferimento]({{ site.baseurl }}{% link references/GAME_REFERENCES.md %})
+- [Indice della sezione Riferimenti]({{ site.baseurl }}{% link references/index.md %})
+- [Homepage del sito]({{ site.baseurl }}{% link index.md %})
 
 ### Fonti esterne
 

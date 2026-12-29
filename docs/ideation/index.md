@@ -17,14 +17,14 @@ permalink: /ideation/
 
 ## Documenti
 
-- [Esplorazioni]({% link ideation/EXPLORATIONS.md %}) — il documento principale: punto di partenza, decisioni approvate, contesto reale, proposte esplorative, criticità, fonti.
-- [Idee]({% link ideation/IDEAS.md %}) — idee generali ancora da esplorare, con stato.
-- [Possibili direzioni]({% link ideation/POSSIBLE_DIRECTIONS.md %}) — direzioni creative confrontate qualitativamente.
-- [Questioni aperte]({% link ideation/OPEN_QUESTIONS.md %}) — domande irrisolte e domande chiuse di recente.
+- [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) — il documento principale: punto di partenza, decisioni approvate, contesto reale, proposte esplorative, criticità, fonti.
+- [Idee]({{ site.baseurl }}{% link ideation/IDEAS.md %}) — idee generali ancora da esplorare, con stato.
+- [Possibili direzioni]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}) — direzioni creative confrontate qualitativamente.
+- [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %}) — domande irrisolte e domande chiuse di recente.
 
 ## Vedi anche
 
-- [Riferimenti]({% link references/index.md %}) — opere, luoghi e fonti usati come ispirazione o strumento di analisi.
+- [Riferimenti]({{ site.baseurl }}{% link references/index.md %}) — opere, luoghi e fonti usati come ispirazione o strumento di analisi.
 
 ## Stato della documentazione
 

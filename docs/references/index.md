@@ -17,9 +17,9 @@ permalink: /riferimenti/
 
 ## Documenti
 
-- [Opere di riferimento]({% link references/GAME_REFERENCES.md %}) — catalogo ragionato: cosa rende utile ciascun riferimento, quali elementi di design analizzare e con quali cautele.
+- [Opere di riferimento]({{ site.baseurl }}{% link references/GAME_REFERENCES.md %}) — catalogo ragionato: cosa rende utile ciascun riferimento, quali elementi di design analizzare e con quali cautele.
 
 ## Note
 
 - I riferimenti a opere esistenti sono citazioni a scopo di analisi. Nomi e marchi di terzi restano di proprietà dei rispettivi titolari.
-- Le fonti esterne citate nei documenti di ideazione sono elencate anche in [Esplorazioni]({% link ideation/EXPLORATIONS.md %}).
+- Le fonti esterne citate nei documenti di ideazione sono elencate anche in [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}).

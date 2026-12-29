@@ -17,7 +17,7 @@ permalink: /ideation/domande/
 
 ## Come leggere le domande
 
-Tutte le domande qui elencate sono **Aperte**, salvo diversa indicazione. Per ciascuna sono indicati il contesto, le possibili risposte, le implicazioni e lo stato. Le decisioni già prese sono in [Esplorazioni — § 2]({% link ideation/EXPLORATIONS.md %}).
+Tutte le domande qui elencate sono **Aperte**, salvo diversa indicazione. Per ciascuna sono indicati il contesto, le possibili risposte, le implicazioni e lo stato. Le decisioni già prese sono in [Esplorazioni — § 2]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}).
 
 ## Mondo, timeline e politica
 
@@ -59,6 +59,6 @@ Tutte le domande qui elencate sono **Aperte**, salvo diversa indicazione. Per ci
 
 | Domanda | Esito | Decisione di riferimento |
 |---|---|---|
-| Come si chiama il progetto portato avanti dall'UE? | **Neo Atlantropa**: l'UE federale lo rilancia con questo nome per segnare la cesura con l'Atlantropa originale | [Esplorazioni — § 2.5]({% link ideation/EXPLORATIONS.md %}) |
-| Chi ha portato avanti Atlantropa: l'UE o la Germania nazista e l'Italia fascista? | L'UE federale, in rottura con il progetto originale e con il suo legame con i regimi | [Esplorazioni — § 2.5]({% link ideation/EXPLORATIONS.md %}) |
-| Perché il Delta non è stato colpito dalle tre testate? | Il segreto sulla bioelettricità era noto solo all'interno dell'UE; il nemico ignorava il valore strategico della zona | [Esplorazioni — § 2.6]({% link ideation/EXPLORATIONS.md %}) |
+| Come si chiama il progetto portato avanti dall'UE? | **Neo Atlantropa**: l'UE federale lo rilancia con questo nome per segnare la cesura con l'Atlantropa originale | [Esplorazioni — § 2.5]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) |
+| Chi ha portato avanti Atlantropa: l'UE o la Germania nazista e l'Italia fascista? | L'UE federale, in rottura con il progetto originale e con il suo legame con i regimi | [Esplorazioni — § 2.5]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) |
+| Perché il Delta non è stato colpito dalle tre testate? | Il segreto sulla bioelettricità era noto solo all'interno dell'UE; il nemico ignorava il valore strategico della zona | [Esplorazioni — § 2.6]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) |

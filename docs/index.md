@@ -26,16 +26,16 @@ permalink: /
 
 ### Ideazione
 
-- [Indice della sezione Ideazione]({% link ideation/index.md %})
-- [Esplorazioni]({% link ideation/EXPLORATIONS.md %}) — decisioni approvate, contesto reale, proposte non consolidate, criticità, fonti.
-- [Idee]({% link ideation/IDEAS.md %}) — idee generali con stato.
-- [Possibili direzioni]({% link ideation/POSSIBLE_DIRECTIONS.md %}) — direzioni creative a confronto.
-- [Questioni aperte]({% link ideation/OPEN_QUESTIONS.md %}) — domande irrisolte e domande chiuse di recente.
+- [Indice della sezione Ideazione]({{ site.baseurl }}{% link ideation/index.md %})
+- [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) — decisioni approvate, contesto reale, proposte non consolidate, criticità, fonti.
+- [Idee]({{ site.baseurl }}{% link ideation/IDEAS.md %}) — idee generali con stato.
+- [Possibili direzioni]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}) — direzioni creative a confronto.
+- [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %}) — domande irrisolte e domande chiuse di recente.
 
 ### Riferimenti
 
-- [Indice della sezione Riferimenti]({% link references/index.md %})
-- [Opere di riferimento]({% link references/GAME_REFERENCES.md %}) — giochi, opere, luoghi e fonti usati come ispirazione o strumento di analisi.
+- [Indice della sezione Riferimenti]({{ site.baseurl }}{% link references/index.md %})
+- [Opere di riferimento]({{ site.baseurl }}{% link references/GAME_REFERENCES.md %}) — giochi, opere, luoghi e fonti usati come ispirazione o strumento di analisi.
 
 ## Licenza
 

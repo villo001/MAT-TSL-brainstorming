@@ -124,5 +124,5 @@ I riferimenti a opere esistenti servono a comprendere principi generali di desig
 
 ## Riferimenti collegati
 
-- [Esplorazioni]({% link ideation/EXPLORATIONS.md %}) — contesto, decisioni e fonti esterne.
-- [Indice della sezione Riferimenti]({% link references/index.md %})
+- [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) — contesto, decisioni e fonti esterne.
+- [Indice della sezione Riferimenti]({{ site.baseurl }}{% link references/index.md %})

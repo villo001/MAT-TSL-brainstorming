@@ -17,7 +17,7 @@ permalink: /ideation/direzioni/
 
 ## Come leggere le direzioni
 
-Le direzioni sono confrontate con criteri qualitativi (fuoco, esperienza proposta, opportunità di gameplay, potenziale narrativo, rischi), senza punteggi. Derivano dal materiale di [Esplorazioni]({% link ideation/EXPLORATIONS.md %}) e restano proposte dell'assistente: la scelta spetta all'utente.
+Le direzioni sono confrontate con criteri qualitativi (fuoco, esperienza proposta, opportunità di gameplay, potenziale narrativo, rischi), senza punteggi. Derivano dal materiale di [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) e restano proposte dell'assistente: la scelta spetta all'utente.
 
 ## Direzione A — "Il Delta conteso"
 
@@ -27,7 +27,7 @@ Le direzioni sono confrontate con criteri qualitativi (fuoco, esperienza propost
 - **Opportunità di gameplay:** crafting, ciclo giorno/notte, risorse, fazioni, commercio.
 - **Potenziale narrativo:** chi controlla l'energia controlla il futuro; il segreto di Neo Atlantropa come posta in gioco.
 - **Rischi:** economia troppo astratta; il crafting può diventare fine a sé stesso; rischio di reskin della microfusione.
-- **Vedi:** [Esplorazioni — § 4.6]({% link ideation/EXPLORATIONS.md %}#bioelettricita).
+- **Vedi:** [Esplorazioni — § 4.6]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#bioelettricita).
 
 ## Direzione B — "Il ritorno del mare"
 
@@ -37,7 +37,7 @@ Le direzioni sono confrontate con criteri qualitativi (fuoco, esperienza propost
 - **Opportunità di gameplay:** fazioni, dighe e gallerie, missioni di sabotaggio, scelte morali.
 - **Potenziale narrativo:** forte: escatologia, acqua come arma, colpa dell'Unione.
 - **Rischi:** conflitto troppo grande rispetto alla mappa di 16 km²; tono messianico che scivola in Dune; va deciso se il mare possa davvero tornare.
-- **Vedi:** [Esplorazioni — § 4.3]({% link ideation/EXPLORATIONS.md %}) e [Questioni aperte]({% link ideation/OPEN_QUESTIONS.md %}).
+- **Vedi:** [Esplorazioni — § 4.3]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) e [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %}).
 
 ## Direzione C — "L'eredità dell'Unione"
 
@@ -47,7 +47,7 @@ Le direzioni sono confrontate con criteri qualitativi (fuoco, esperienza propost
 - **Opportunità di gameplay:** esplorazione, documenti, terminali, misteri, fazioni in conflitto per il sapere.
 - **Potenziale narrativo:** identitario: l'Europa non è un errore né un paradiso; ha salvato il mondo e ha mentito.
 - **Rischi:** troppo intellettuale o politico; rischio di assomigliare a Fallout se il segreto diventa "cospirazione".
-- **Vedi:** [Esplorazioni — § 2.5 e § 2.6]({% link ideation/EXPLORATIONS.md %}).
+- **Vedi:** [Esplorazioni — § 2.5 e § 2.6]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}).
 
 ## Direzione D — "Il sole e la sabbia"
 
@@ -57,7 +57,7 @@ Le direzioni sono confrontate con criteri qualitativi (fuoco, esperienza propost
 - **Opportunità di gameplay:** sopravvivenza, esplorazione, coltivazione, ricarica solare.
 - **Potenziale narrativo:** "Dune" italiano, identità dei clan da costruire.
 - **Rischi:** Dune cosplay; il deserto che mangia la terraferma; un deserto ostile da rendere in prima persona su 16 km².
-- **Vedi:** [Esplorazioni — § 4.1 e § 4.3]({% link ideation/EXPLORATIONS.md %}).
+- **Vedi:** [Esplorazioni — § 4.1 e § 4.3]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}).
 
 ## Confronto
 

@@ -12,16 +12,16 @@
 
 ## Documentazione
 
-La documentazione di ideazione è in `docs/ideation/`:
+La documentazione è pubblicata sul sito GitHub Pages: <https://villo001.github.io/MAT-TSL-brainstorming/>
 
-- [Indice della sezione Ideazione](docs/ideation/index.md)
-- [Esplorazioni](docs/ideation/EXPLORATIONS.md) — decisioni approvate, contesto reale, proposte non consolidate, criticità, fonti.
-- [Idee](docs/ideation/IDEAS.md) — idee generali ancora da esplorare, con stato.
-- [Possibili direzioni](docs/ideation/POSSIBLE_DIRECTIONS.md) — direzioni creative confrontate qualitativamente.
-- [Questioni aperte](docs/ideation/OPEN_QUESTIONS.md) — domande irrisolte e decisioni recenti.
-- [Opere di riferimento](docs/references/GAME_REFERENCES.md) — catalogo ragionato di opere, luoghi e fonti.
+- [Indice della sezione Ideazione](https://villo001.github.io/MAT-TSL-brainstorming/ideation/)
+- [Esplorazioni](https://villo001.github.io/MAT-TSL-brainstorming/ideation/esplorazioni/) — decisioni approvate, contesto reale, proposte non consolidate, criticità, fonti.
+- [Idee](https://villo001.github.io/MAT-TSL-brainstorming/ideation/idee/) — idee generali ancora da esplorare, con stato.
+- [Possibili direzioni](https://villo001.github.io/MAT-TSL-brainstorming/ideation/direzioni/) — direzioni creative confrontate qualitativamente.
+- [Questioni aperte](https://villo001.github.io/MAT-TSL-brainstorming/ideation/domande/) — domande irrisolte e decisioni recenti.
+- [Opere di riferimento](https://villo001.github.io/MAT-TSL-brainstorming/riferimenti/opere/) — catalogo ragionato di opere, luoghi e fonti.
 
-Sito di documentazione (GitHub Pages): <https://villo001.github.io/MAT-TSL-brainstorming/>
+Il codice sorgente della documentazione è in `docs/` (`docs/ideation/`, `docs/references/`).
 
 ## Struttura del repository
 
