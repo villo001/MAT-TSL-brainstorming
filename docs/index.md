@@ -28,6 +28,7 @@ permalink: /
 
 - [Indice della sezione Ideazione]({{ site.baseurl }}{% link ideation/index.md %})
 - [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) — decisioni approvate, contesto reale, proposte non consolidate, criticità, fonti.
+- [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) — quadro delle fazioni, vie all'egemonia e ruolo del giocatore.
 - [Idee]({{ site.baseurl }}{% link ideation/IDEAS.md %}) — idee generali con stato.
 - [Possibili direzioni]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}) — direzioni creative a confronto.
 - [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %}) — domande irrisolte e domande chiuse di recente.

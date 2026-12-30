@@ -21,13 +21,14 @@ Le direzioni sono confrontate con criteri qualitativi (fuoco, esperienza propost
 
 ## Direzione A — "Il Delta conteso"
 
-- **Stato:** Candidata.
-- **Fuoco:** la filiera degli eliobionti — raccolta nel deserto, raffinazione a Ravenna, produzione di dispositivi; il Delta come centro di potere economico.
-- **Esperienza proposta:** il giocatore entra in una guerra per l'energia fatta di contratti, contrabbando, assedi e alleanze; costruire e commerciare dispositivi conta quanto combattere.
-- **Opportunità di gameplay:** crafting, ciclo giorno/notte, risorse, fazioni, commercio.
-- **Potenziale narrativo:** chi controlla l'energia controlla il futuro; il segreto di Neo Atlantropa come posta in gioco.
-- **Rischi:** economia troppo astratta; il crafting può diventare fine a sé stesso; rischio di reskin della microfusione.
-- **Vedi:** [Esplorazioni — § 4.6]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#bioelettricita).
+- **Stato:** Candidata. Include una preferenza dell'utente, non ancora approvata: egemonia dinamica, giocatore come motore dell'egemonia, egemonia personale via Porto Corsini, stallo per inazione.
+- **Fuoco:** il conflitto per il dominio del territorio del gioco (delta del Po, Chioggia/Venezia, Porto Corsini/Ravenna e SNAMRA) e delle sue risorse. La filiera degli eliobionti — raccolta nel deserto, raffinazione a SNAMRA, produzione chimica e di manufatti — è una leva centrale di potere, non l'unico motore della storia. Il Delta è una catena di dipendenze tra Venezia, Abbazia di Pomposa, Porto Garibaldi, Porto Corsini, Ravenna, SNAMRA e i clan del deserto.
+- **Esperienza proposta:** il giocatore si muove in un territorio conteso, dove le fazioni si scontrano per ragioni diverse (acqua, religione, memoria, territorio, orgoglio, sopravvivenza, schiavitù, commercio, vecchie rivalità). Può schierarsi con una fazione qualsiasi, decidere chi governa oppure governare lui stesso. Senza intervento del giocatore, il Delta resta in stallo.
+- **Egemonia:** nessuna fazione è predestinata; ogni fazione ha una via distinta, ma alcune la desiderano e altre vi sono costrette. Il giocatore crea le occasioni. L'egemonia personale è il finale più difficile e passa necessariamente da Porto Corsini: il giocatore ne diventa il capo e, da lì, l'egemone occulto del Delta. Il finale di Porto Corsini si biforca tra egemonia della fazione (giocatore come eminenza grigia) ed egemonia personale del giocatore.
+- **Opportunità di gameplay (esplorative):** alleanze, influenza, diplomazia, commercio, contrabbando, sabotaggio, corruzione, ricatto, spionaggio, crafting, ciclo giorno/notte.
+- **Potenziale narrativo:** chi detiene il potere, come lo esercita e quanto costa; il potere come opera, non come destino. La domanda non è "chi merita di vincere", ma "chi muove il sistema, e a quale prezzo". Correnti interne, doppi giochi e un finale personale moralmente ambiguo. Il segreto prebellico di Neo Atlantropa resta uno sfondo possibile (vedi [Esplorazioni — § 2.6]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %})), non il centro della direzione.
+- **Rischi:** moltiplicazione degli esiti (qualsiasi fazione × giocatore sostenitore, eminenza grigia o egemone personale); mondo passivo in attesa del giocatore; onnipotenza senza costi; finali tutti uguali; fazioni ridotte a pedine; economia troppo astratta; crafting fine a sé stesso; reskin di Dune o Fallout; costo delle quattro mappe.
+- **Vedi:** [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Esplorazioni — § 4.3, § 4.5, § 4.6 e § 4.7]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}).
 
 ## Direzione B — "Il ritorno del mare"
 
@@ -41,8 +42,8 @@ Le direzioni sono confrontate con criteri qualitativi (fuoco, esperienza propost
 
 ## Direzione C — "L'eredità dell'Unione"
 
-- **Stato:** Esplorativa.
-- **Fuoco:** il segreto di Neo Atlantropa, i Federalisti, i Signori delle Dighe, la memoria dell'Europa federale.
+- **Stato:** Esplorativa. Da rivedere: il tema di chi gestisce oggi dighe e impianti, e la fazione dei "Signori delle Dighe", sono rinviati a lavori successivi.
+- **Fuoco:** il segreto prebellico di Neo Atlantropa, i Federalisti, la memoria e l'eredità dell'Europa federale.
 - **Esperienza proposta:** scoprire cosa l'Unione sapeva e cosa ha nascosto; muoversi tra tecnocrati, ordini e comunità; ricostruire la storia dei 210 anni.
 - **Opportunità di gameplay:** esplorazione, documenti, terminali, misteri, fazioni in conflitto per il sapere.
 - **Potenziale narrativo:** identitario: l'Europa non è un errore né un paradiso; ha salvato il mondo e ha mentito.
@@ -63,9 +64,9 @@ Le direzioni sono confrontate con criteri qualitativi (fuoco, esperienza propost
 
 | Direzione | Fuoco | Opportunità di gameplay | Potenziale narrativo | Rischio principale | Stato |
 |---|---|---|---|---|---|
-| A — Il Delta conteso | Filiera degli eliobionti, energia, commercio | Crafting, risorse, fazioni, ciclo giorno/notte | Medio-alto: economia del potere, segreto di Neo Atlantropa | Economia astratta; reskin della microfusione | Candidata |
+| A — Il Delta conteso | Egemonia dinamica sul Delta; filiera come leva di potere, non unico motore | Alleanze, influenza, commercio, contrabbando, sabotaggio, corruzione, spionaggio, crafting | Alto: potere come opera; qualsiasi fazione; giocatore kingmaker, eminenza grigia o egemone personale; stallo per inazione | Moltiplicazione degli esiti; mondo passivo; onnipotenza senza costi; fazioni pedine; reskin Dune/Fallout; quattro mappe | Candidata (con preferenza dell'utente) |
 | B — Il ritorno del mare | Culto, dighe, allagamento | Fazioni, sabotaggio, scelte morali | Alto: escatologia, acqua come arma | Scala troppo grande; tono messianico | Esplorativa |
-| C — L'eredità dell'Unione | Segreto, memoria, tecnocrazia | Esplorazione, documenti, misteri | Alto: identità europea e colpa | Troppo politico; somiglianze con Fallout | Esplorativa |
+| C — L'eredità dell'Unione | Segreto prebellico, memoria, tecnocrazia | Esplorazione, documenti, misteri | Alto: identità europea e colpa | Troppo politico; somiglianze con Fallout | Esplorativa (da rivedere) |
 | D — Il sole e la sabbia | Deserto, clan, sopravvivenza | Sopravvivenza, esplorazione, coltivazione | Medio: identità dei clan | Dune cosplay; deserto che mangia la terraferma | Esplorativa |
 
-Le direzioni possono essere combinate: per esempio A e C condividono il segreto e la filiera; A e D condividono il deserto e gli eliobionti. Le combinazioni non sono ancora state esplorate.
+Le direzioni possono essere combinate: per esempio A e C condividono la memoria dell'Unione e il segreto prebellico; A e D condividono il deserto e gli eliobionti. Le combinazioni non sono ancora state esplorate.

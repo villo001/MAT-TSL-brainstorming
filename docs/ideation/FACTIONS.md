@@ -1,0 +1,258 @@
+---
+layout: page
+title: "Fazioni"
+permalink: /ideation/fazioni/
+---
+
+# Fazioni
+{:.no_toc}
+
+> **Documento esplorativo.** Registra il quadro delle fazioni del Delta di *Mediterranean Atomic Tales*, così come proposto e precisato dall'utente. Lo stato complessivo è **Candidato**: il quadro è dettagliato e coerente, ma non è ancora una decisione formale sulla direzione creativa né un canone chiuso. Le sedi e i concetti già approvati restano in [Esplorazioni — § 2.4]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#sedi-fazioni).
+
+## Indice
+{:.no_toc}
+
+* Indice
+{:toc}
+
+## Stato e avvertenze
+
+- **Sedi e concetti di base:** Approvati (vedi [Esplorazioni — § 2.4]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#sedi-fazioni)).
+- **Identità, gerarchie, risorse e rapporti tra fazioni:** Candidati (proposta dell'utente, registrata in questo documento).
+- **Vie all'egemonia, correnti interne e nodi critici:** Esplorativi, salvo diversa indicazione; sono proposte di lavoro da discutere.
+- **"Fremen"** è un'etichetta di lavoro derivata da *Dune*: non è utilizzabile nel prodotto finale. Anche **"sietch"** è solo un riferimento di lavoro.
+- **SNAM** è il nome di una società reale; **SNAMRA** è il nome in-world proposto dall'utente. Prima di un uso commerciale vanno verificati marchi e nomi.
+- **"Esarcato Neobizantino"** è un nome di lavoro; funziona come descrizione dell'identità ravennate, ma va verificato.
+
+## Quadro d'insieme
+
+Il Delta non è un semplice campo di battaglia per gli eliobionti: è una **catena di dipendenze**. Ogni fazione detiene un pezzo insostituibile e ha un punto fragile. I conflitti non ruotano solo sull'energia: contano anche acqua, religione, memoria, territorio, orgoglio, schiavitù, commercio, sopravvivenza e rivalità storiche.
+
+| Fazione | Sede | Potere principale | Debolezza principale | Via all'egemonia | Rapporti chiave |
+|---|---|---|---|---|---|
+| **Venezia** | Mappa separata; hub a Chioggia | Vetro, rotte del deserto, schiavi, ricchezza, marina | Tregua con i Fremen, corruzione, vulnerabilità nel deserto | Egemonia commerciale e del credito | Tregua occulta con i Fremen; commercia con tutti; Ravenna la vuole |
+| **Abbazia di Pomposa** | Terraferma | Medicina, ceppi puri, semi, erbari, tomi, chimica | Non vuole governare; il potere la corromperebbe | Protettorato morale o arbitro | Scambio con i Fremen; guerra totale con Ravenna |
+| **Porto Garibaldi** | Vecchia linea di costa | Campi di Comacchio, manufatti, esercito | Dipende da SNAMRA; campi e impianti centralizzati | Egemonia militare-industriale | Guerra totale con i Fremen; dipendenza da SNAMRA |
+| **Porto Corsini** | Confine sud; accesso a Ravenna | Rete occulta, mobilità nel deserto, SNAMRA, tute | Piccola, senza vera forza militare o produttiva; non si rende conto del proprio potere | Egemonia occulta; egemonia personale del giocatore | Lealtà assoluta ai Fremen; rapporti amichevoli o neutri con tutti |
+| **Ravenna — Esarcato Neobizantino** | Mappa separata; accesso da SNAMRA o Porto Corsini | Clero, mercenari appenninici, ceramica, controllo delle masse | Corruzione, mercenari inadatti al deserto, ostilità dell'Abbazia | Teocrazia espansionistica | Guerra totale con l'Abbazia; disprezzo con i Fremen; vuole Venezia |
+| **Fremen** (nome di lavoro) | Deserto Adriatico | Deserto, acqua, ceppi puri, tute, rotte | Pochi, isolati, refrattari al dominio | Veto sul deserto; egemonia difensiva se costretti | Rispetto con Abbazia e Porto Corsini; tregua armata con Venezia; guerra con Porto Garibaldi |
+| **SNAMRA** | Mappa propria; accesso da Porto Corsini o Ravenna | Raffinazione, chimica, farmaci, droghe, generatori off-grid | Non è una fazione; neutralità fragile | Non aspira: è leva di chi lo controlla | Formalmente Ravenna; occultamente Porto Corsini; mercato interno neutro |
+
+## Venezia
+
+- **Stato:** Candidata (proposta dell'utente).
+- **Identità:** eredi della Serenissima; Stato commerciale e schiavista.
+- **Potere:** controlla il **vetro** (Murano) e le rotte carovaniere del deserto verso i Balcani; traffica schiavi; è ricca e dispone di una marina.
+- **Chioggia:** è l'hub delle carovane. Da Chioggia si raggiunge Venezia con una **barca nel bacino interno inquinato** (trasporto rapido con dissolvenza verso la mappa di Venezia).
+- **Società:** nobili, uomini liberi, schiavi; la corruzione è abituale.
+- **Obiettivo:** controllo totale del mondo per liberare i commerci; commercia con tutti.
+- **Rapporti:**
+  - hanno subito un'unica sconfitta storica contro i Fremen;
+  - **tregua occulta con i Fremen**: rotte prefissate, pagamento di un pedaggio, sparizione delle carovane fuori rotta;
+  - gli altri la considerano una potenza utile ma inaffidabile.
+- **Debolezza:** dipende dalla stabilità delle rotte e dalla tregua; la corruzione erode il controllo; le carovane sono vulnerabili nel deserto.
+- **Via all'egemonia (esplorativa):** indebitare le altre fazioni, controllare vetro, trasporti, credito e assicurazione sui carichi; finanziare le guerre altrui; usare la tregua con i Fremen come copertura. Il traguardo è una rete di clienti e protettorati, non una conquista diretta.
+- **Correnti interne (esplorative):**
+  - patriziato e Consiglio: corrotti, divisi tra falchi anti-Fremen e colombe commerciali;
+  - carovanieri e barcaioli: convivono con la tregua, rispettano i Fremen e vogliono rotte sicure; sono il ponte segreto con il deserto;
+  - vetrai di Murano e artigiani: orgoglio di mestiere, diffidenza verso i nobili, possibili canali di rivolta;
+  - schiavi: reti clandestine, informazioni, vendette; sono merce e persone al tempo stesso.
+
+## Abbazia di Pomposa
+
+- **Stato:** Candidata (proposta dell'utente).
+- **Identità:** fazione religiosa e mistica cattolica; gerarchia di laici e monaci; fede sincera e forte morale; proselitismo sincero.
+- **Potere:** controlla l'entroterra, la **banca dei semi**, erbari, tomi, orti botanici, medicina, droghe e chimica.
+- **Rapporti:**
+  - **rispetto e scambio reciproco con i Fremen**: ceppi purissimi in cambio di cure;
+  - **conflitto religioso diretto con Ravenna**, che è anche guerra totale.
+- **Obiettivo:** non vuole apparentemente dominare; potrebbe farlo per eliminare Ravenna. Il proselitismo è sincero, non solo strumentale.
+- **Debolezza:** la morale può diventare rigidità; il potere temporale la corromperebbe; la sua autorità dipende dalla credibilità.
+- **Via all'egemonia (esplorativa):** diventare l'unica istituzione di cui tutti si fidano in una crisi — guerra, epidemia, carestia — e assumere un ruolo di arbitro o protettore. La medicina e i semi diventano leve politiche. Il rischio è scivolare dalla misericordia alla teocrazia dei "giusti".
+- **Correnti interne (esplorative):**
+  - monaci medicanti: contatto quotidiano con malati e forestieri, più pragmatici;
+  - zeloti della purezza: vogliono la crociata contro Ravenna e sono tentati dalla violenza in nome del bene;
+  - laici, erboristi e contadini: fede semplice, legami con il territorio e con il commercio minuto;
+  - dialoganti: influenzati dalla mistica dei Fremen o dall'amicizia con Porto Corsini, spingono a proteggerli.
+
+## Porto Garibaldi
+
+- **Stato:** Candidata (proposta dell'utente).
+- **Identità:** fazione militare e tecnologica. Il riferimento di tono è la Confraternita d'Acciaio di *Fallout 4*, ma non si tratta di un reskin: **niente armature atomiche o power armor**, al massimo **esoscheletri con protezioni in kevlar**; **nessuna mistica** della Confraternita. Gerarchia militare, democratica per competenze.
+- **Potere:**
+  - controlla i **campi biofotovoltaici di Comacchio**, gli unici funzionanti; alimentano il resto della regione, da Venezia a Ravenna;
+  - possiede gli **unici impianti industriali eliobiontici di alta qualità** (prebellici: pannelli, celle, nuclei, automazione);
+  - produce **manufatti**: nuclei, celle, esoscheletri, robot;
+  - dispone di un esercito.
+- **Rapporti:**
+  - **guerra aperta con i Fremen**, bloccata sulla costa;
+  - la raccolta di eliobionti è scarsa e di bassa qualità; non conosce la coltivazione pura;
+  - dipende dalle forniture di **SNAMRA**, che crede controllata da Ravenna ma che è in realtà autonoma da Ravenna e controllata occultamente da Porto Corsini.
+- **Obiettivo:** controllare Venezia, i Fremen e il deserto, Ravenna.
+- **Debolezza:** dipendenza da SNAMRA; campi e impianti centralizzati, vulnerabili a sabotaggio; logoramento nella guerra contro i Fremen.
+- **Via all'egemonia (esplorativa):** spezzare i Fremen con spedizioni sempre più pesanti, fortificare basi nel deserto, prendere il controllo di fatto di SNAMRA o di Porto Corsini, poi imporre le proprie condizioni a Venezia. In alternativa, un salto tecnologico: replicare la coltivazione dei ceppi puri o liberarsi dalla dipendenza da SNAMRA.
+- **Correnti interne (esplorative):**
+  - fronte del deserto: veterani che vogliono la rivincita contro i Fremen e l'escalation;
+  - officine e tecnici: vogliono liberarsi da SNAMRA; qualcuno è disposto a trattare con Ravenna o Porto Corsini;
+  - cittadini-operai: orgoglio civico, ma stanchezza per la guerra; vogliono prima mettere in sicurezza i campi;
+  - nuova tecnocrazia: giovani "competenti" che scivolano nell'elitarismo e possono essere manipolati da un demagogo.
+
+## Porto Corsini
+
+- **Stato:** Candidata (proposta dell'utente).
+- **Identità:** fazione anarchica e libertaria. Il riferimento di tono è Goodneighbor di *Fallout 4*, ma Porto Corsini è già distinta: egalitarismo interno, lealtà totale tra i membri, capo scelto per abilità nei traffici esterni.
+- **Potere:**
+  - rete di contatti, alleanze occulte e segreti;
+  - mercanti ambigui che procurano qualsiasi cosa: furti, corruzione, ricatti, sparizioni;
+  - mobilità nel deserto: possiede **tute distillanti proprie** e le sa usare;
+  - **controllo occulto di SNAMRA**;
+  - carovane su tutta la costa; nessuna rotta diretta con i Balcani o l'entroterra.
+- **Società:** lealtà interna totale; società egualitaria; il capo è il miglior trafficante esterno.
+- **Rapporti:**
+  - **lealtà assoluta ai Fremen** e rispetto reciproco: i Fremen li chiamano "eletti del deserto";
+  - rapporti amichevoli o neutri con tutti; nessuna guerra aperta;
+  - formalmente non controlla SNAMRA, ma la usa come leva.
+- **Obiettivo:** apparentemente non aspira al dominio. In realtà Porto Corsini **non si rende conto di poter già governare in modo occulto**; il capo attuale è l'unico a capirlo, ma non vuole farlo perché Porto Corsini è piccola e teme una reazione militare. Il giocatore può creare le condizioni perché la comunità intera se ne renda conto: a quel punto la conquista dell'egemonia diventa una spy story di sabotaggi, tradimenti, corruzione, ricatti e spionaggio, non una campagna militare.
+- **Debolezza:** è piccola; non ha vera forza produttiva né militare; la sua forza sono le relazioni, quindi è vulnerabile se esposta troppo presto; la lealtà ai Fremen è una linea rossa che può spaccarla.
+- **Via all'egemonia (esplorativa):** egemonia occulta senza trono. Il giocatore può far maturare la coscienza del potere nella comunità, proteggere i segreti, colpire senza guerra aperta. In alternativa, il giocatore può prendere direttamente la guida e trasformare Porto Corsini in uno strumento di **egemonia personale** (vedi sotto).
+- **Correnti interne (esplorative):**
+  - anziani del porto: vogliono restare piccoli e invisibili;
+  - giovani trafficanti: vogliono visibilità, rischio, affermazione; sono il terreno fertile per il giocatore e per Ravenna;
+  - protetti ed esuli: devono tutto a Porto Corsini, sono occhi e orecchie;
+  - "quelli che sanno": conoscono SNAMRA e il potere delle dipendenze; il capo frena, altri vorrebbero usarle;
+  - linea rossa: la lealtà ai Fremen unisce tutti; chi la viola provoca uno scisma.
+
+## SNAMRA — Impianto ex SNAM/ANIC
+
+- **Stato:** Candidata (proposta dell'utente).
+- **Nome:** deriva dal cartello prebellico **"SNAM RAVENNA"** con le ultime lettere cancellate dal tempo, come nel caso di "The Pitt" in *Fallout 3*. L'impianto SNAM reale si trova a Ravenna, nel luogo in cui il gioco lo colloca. **SNAM** resta un riferimento storico al polo chimico; il nome in-world è **SNAMRA**. Prima di un uso commerciale vanno verificati marchi e nomi.
+- **Identità:** non è una vera fazione. È il polo chimico formalmente di Ravenna, ma di fatto controllato occultamente da **Porto Corsini**. È un **porto franco / zona neutra con mappa propria**; vi si accede solo disarmati da Porto Corsini o da Ravenna; le difese esterne non sono smantellabili. L'interazione con il giocatore è minima: si limita al mercato interno.
+- **Funzione:**
+  - **raffinazione** degli eliobionti;
+  - produzione chimica: **medicinali, sostanze, droghe**;
+  - qualità inferiore a quella dei Fremen e dell'Abbazia, ma su scala industriale enorme.
+- **Energia:** è l'**unica realtà off-grid** della regione. Ha generatori propri prebellici che si alimentano raffinando eliobionti e richiedono periodicamente eliobionti freschi. Il resto della regione, da Venezia a Ravenna, è alimentato dai campi biofotovoltaici di Comacchio, controllati da Porto Garibaldi.
+- **Neutralità e controllo:** il mercato interno resta neutrale. Se l'Esarcato conquista Porto Corsini, finisce per controllare realmente anche SNAMRA; l'Esarca stesso capisce però che gli conviene mantenere neutrale almeno il mercato interno. La neutralità è anche una maschera e un terreno di corruzione: preti e funzionari possono eroderla dal basso.
+- **Ruolo negli esiti:** il controllo politico di SNAMRA cambia con gli esiti (Porto Corsini, Ravenna, il giocatore), mentre lo status di mercato interno neutro è dichiarato come invariante da verificare caso per caso. Non è una fazione che aspira all'egemonia: è una leva in mano a chi la controlla.
+- **Correnti interne (esplorative):** tecnici, burocrazia neutrale, mercato interno; è un terreno ideale per spie, corruzione e piccoli traffici.
+
+## Ravenna — Esarcato Neobizantino
+
+- **Stato:** Candidata (proposta dell'utente).
+- **Identità:** teocrazia in cui la religione è strumento di controllo delle masse; clero corrotto fino all'Esarca; popolo con una religione di facciata; truppe inadatte al deserto. È la nemica giurata dell'Abbazia.
+- **Potere:**
+  - controllo della Romagna;
+  - truppe mercenarie provenienti da città-stato dell'Appennino fuori mappa (Brisighella, San Leo, ecc.);
+  - ceramica di Faenza, fuori mappa;
+  - mappa separata accessibile solo da **SNAMRA** o da **Porto Corsini**.
+- **Rapporti:**
+  - **guerra totale con l'Abbazia**;
+  - disprezzo reciproco con i Fremen; pochi commerci;
+  - vuole Venezia per il vetro;
+  - vuole l'intera filiera.
+- **Obiettivo e catena (proposta dell'utente):** distruggere i Fremen usando le truppe di Porto Garibaldi e i mercenari addestrati ed equipaggiati da Porto Corsini; conquistare Venezia per il vetro. Per usare le conoscenze di Porto Corsini contro i Fremen, l'Esarcato deve prima **conquistare militarmente Porto Garibaldi** e poi, con le sue truppe, **conquistare Porto Corsini**. Effetto collaterale: SNAMRA torna realmente sotto controllo ravennate. A quel punto l'Esarcato avrebbe potenza militare e conoscenze per conquistare la Serenissima e distruggere i Fremen.
+- **Ruolo del giocatore:** la catena non è automatica. È il giocatore a creare le occasioni: sabotaggi e corruzioni che indeboliscono Porto Garibaldi fino a renderne impossibile la resistenza a un assalto frontale; convinzione dei giovani ambiziosi di Porto Corsini a spodestare il capo e a mettere al potere una persona controllata dall'Esarcato; e così via. Senza il giocatore, Ravenna non riesce a mettere in moto il piano.
+- **Debolezza:** corruzione diffusa; mercenari leali per denaro e orgoglio di corpo, non per fede; truppe inadatte al deserto; dipendenza da Porto Garibaldi; opposizione dell'Abbazia; popolo di facciata; la conquista di Porto Corsini rischia di prendere le case ma non la rete.
+- **Via all'egemonia (esplorativa):** teocrazia espansionistica, tramite la catena Porto Garibaldi → Porto Corsini → SNAMRA → Venezia → Fremen. Il rischio è l'eccessiva estensione e l'inaffidabilità dei mercenari.
+- **Correnti interne (esplorative):**
+  - clero minore e parrocchie: preti sinceri, devozione popolare; il consenso poggia su di loro;
+  - mercenari appenninici: leali per denaro e orgoglio di corpo, non per fede; possono cambiare padrone;
+  - popolo: religione di facciata, ma riti sentiti, tasse e corvée; possibile rivolta;
+  - zeloti di corte contro pragmatici: crociata contro l'Abbazia oppure semplice potere; l'Esarca deve bilanciare.
+
+## Fremen (nome di lavoro)
+
+- **Stato:** Candidata (proposta dell'utente); etichetta di lavoro da abbandonare.
+- **Identità:** modellati sui Fremen di *Dune*; mistici non religiosi; purezza del deserto; morale che porta a scelte anche autolesionistiche per il popolo.
+- **Potere:**
+  - conoscono il deserto e le sue rotte;
+  - hanno le **migliori tute distillanti**;
+  - sanno coltivare i **ceppi eliobiontici migliori** e in purezza;
+  - vivono nel Deserto Adriatico, tra relitti, dune e agglomerati sotterranei.
+- **Rapporti:**
+  - **rispetto e scambio con l'Abbazia**: ceppi purissimi in cambio di cure;
+  - **rispetto reciproco con Porto Corsini**, che considerano "eletti del deserto";
+  - **tregua armata con Venezia**;
+  - **disprezzo con Ravenna**, pochi commerci;
+  - **guerra totale con Porto Garibaldi**.
+- **Obiettivo:** difendere il deserto, l'acqua e i ceppi; non aspirano a governare le città.
+- **Debolezza:** pochi, isolati, refrattari al dominio; la loro morale può essere sfruttata; la purezza può diventare giudizio contro i propri stessi membri.
+- **Via all'egemonia (esplorativa):** **veto sul deserto** o egemonia difensiva, solo se costretti dalla guerra. Non un trono: la capacità di chiudere il deserto, negare il passaggio, imporre un patto su acqua, ceppi, rotte e cibo. Rischio: trasformare la purezza in dominio morale e scivolare nel prescelto o nel messia.
+- **Correnti interne (esplorative):**
+  - guide del vento e portatori d'acqua: autorità di competenza, difendono le rotte;
+  - coltivatori dei ceppi: custodi della purezza e del sapere, conservatori;
+  - giovani del fronte: vogliono la guerra totale contro Porto Garibaldi;
+  - aperti all'esterno: amicizia con Abbazia e Porto Corsini; qualcuno commercia con Venezia;
+  - tensione morale: la purezza può diventare giudizio contro i propri stessi membri.
+- **Nodo aperto — tute distillanti:** le tute distillanti sono il segno più riconoscibile di *Dune*. Servono a limitare ambientalmente la libera circolazione nel Deserto Adriatico, altrimenti l'equilibrio tattico non regge; ma vanno sostituite o rielaborate per evitare il reskin. Tra le alternative esplorative: scafandri da fondale riadattati, maschere e occhiali contro salsedine e quarzo, mantelli termici, cisterne e punti di condensa, conoscenza delle rotte e dei tempi. Il sapere del deserto resterebbe il vero monopolio di Fremen e Porto Corsini.
+
+## Territorio, acqua e mobilità
+
+- Il clima è caldissimo e arido: servono tute distillanti o equipaggiamento equivalente.
+- Le tute distillanti sono prodotte e usate correttamente **solo da Fremen e Porto Corsini**.
+- Venezia attraversa il deserto **solo di notte**, con carovane e molta acqua.
+- **Chioggia** è l'hub delle carovane; da lì una barca nel bacino interno inquinato porta a Venezia (trasporto rapido con dissolvenza).
+- **Ravenna** è raggiungibile solo da **SNAMRA** o da **Porto Corsini**.
+- **SNAMRA** ha una mappa propria; vi si accede solo disarmati da Porto Corsini o da Ravenna.
+- Il resto della regione dipende dai **campi biofotovoltaici di Comacchio** (Porto Garibaldi); SNAMRA è l'unica realtà off-grid.
+
+## Le vie all'egemonia
+
+Nessuna fazione è predestinata. Ogni fazione ha una via distinta, ma non tutte la desiderano: alcune vi sono costrette dalle circostanze. Le vie qui sotto sono proposte esplorative.
+
+| Fazione | Forma di egemonia | Come si costruisce | Rischio principale |
+|---|---|---|---|
+| **Venezia** | Egemonia commerciale e del credito | Indebitare le altre fazioni, controllare vetro, rotte, credito e assicurazioni, finanziare guerre altrui | Dipendere dalla stabilità e dalla tregua; essere svuotata dall'interno dalla corruzione |
+| **Abbazia di Pomposa** | Protettorato morale o arbitro | Diventare l'istituzione di fiducia in una crisi; usare medicina, semi e ceppi come leva; convocare un concilio delle comunità | Scivolare nel potere temporale e nella crociata |
+| **Porto Garibaldi** | Egemonia militare-industriale | Spezzare i Fremen, fortificare il deserto, controllare SNAMRA o Porto Corsini, imporre le proprie condizioni a Venezia; oppure liberarsi dalla dipendenza da SNAMRA con un salto tecnologico | Centralizzazione e sabotaggio; guerra di logoramento |
+| **Porto Corsini** | Egemonia occulta | Far maturare nella comunità la coscienza del potere; sabotaggi, corruzione, ricatti, spionaggio, alleanze; colpire senza guerra aperta | Esposizione precoce, coalizione contro, perdita della neutralità di SNAMRA |
+| **Ravenna — Esarcato** | Teocrazia espansionistica | Indebolire Porto Garibaldi, conquistarla, conquistare Porto Corsini, usare SNAMRA, poi Venezia e i Fremen | Eccessiva estensione; mercenari infidi; presa sulle case ma non sulla rete |
+| **Fremen** | Veto sul deserto / egemonia difensiva | Unire i clan, chiudere il deserto, controllare acqua, ceppi e rotte, imporre un patto alle città | Isolamento; purezza che diventa dominio morale; deriva messianica |
+| **SNAMRA** | Nessuna: è una leva | Chi la controlla può usarla come leva economica, chimica o energetica | La neutralità è fragile e corrompibile |
+
+## Il giocatore come motore dell'egemonia
+
+- **Senza intervento del giocatore, il Delta resta in stallo:** nessuna fazione riesce a raggiungere l'egemonia. Lo stallo non è pace: è una guerra fredda fatta di raid, commerci, spionaggio, piccoli tradimenti e piani che quasi riescono.
+- **Il giocatore rompe lo stallo.** Può decidere chi governa — kingmaker, eminenza grigia, agente di una fazione — oppure **governare lui stesso**.
+- **L'egemonia personale è il finale più difficile** e passa necessariamente attraverso il finale di Porto Corsini: il giocatore ne diventa il capo e, da lì, l'egemone occulto del Delta. Il finale di Porto Corsini si biforca: egemonia di Porto Corsini con il giocatore come eminenza grigia, oppure egemonia personale con il giocatore come capo.
+- **La via del giocatore è lo specchio di quella di Ravenna.** Entrambi sfruttano la stessa frattura: i giovani ambiziosi di Porto Corsini, la cautela del capo, il timore di una reazione militare. Ravenna vuole installare un burattino; il giocatore può prendere il potere in prima persona, oppure lasciare che Ravenna faccia il lavoro sporco e poi subentrare.
+- **Il finale personale è anche una prova morale.** Porto Corsini è egualitaria e legata ai Fremen: un capo che diventa egemone occulto contraddice i valori della comunità che lo ha scelto. Il giocatore dovrà gestire il consenso, nascondere la propria ambizione e decidere cosa fare del legame con i Fremen. Il più difficile non deve diventare automaticamente il finale "giusto".
+- **Perché il giocatore è l'unico a poterlo rompere:** la risposta non può essere "perché è il prescelto". Deve essere posizionale: il giocatore è l'unico senza appartenenza fissa, capace di attraversare reti e confini, o l'unico che conosce un segreto che le fazioni non sanno usare. Chi è il giocatore all'inizio resta una domanda aperta.
+- **Rischi del modello:** mondo passivo in attesa del giocatore; onnipotenza senza costi; finali tutti uguali (per esempio "indebolisci X, installa un fantoccio, vinci"); fazioni ridotte a pedine. Servono traiettorie autonome, reazioni e contromosse, soglie leggibili e costi irreversibili.
+
+## Filiera, energia e produzione
+
+| Ambito | Chi se ne occupa | Note | Stato |
+|---|---|---|---|
+| Raccolta e coltivazione eliobionti | Clan del deserto / Fremen; Porto Corsini per mobilità e commercio | Solo i Fremen sanno coltivare in purezza; raccolta scarsa per Porto Garibaldi e le altre fazioni | Candidata |
+| Raffinazione | **SNAMRA** (ex SNAM/ANIC) | Centro di raffinazione; produzione chimica: medicinali, sostanze, droghe | Candidata |
+| Produzione chimica | **SNAMRA** | Qualità inferiore a Fremen e Abbazia, ma scala industriale enorme | Candidata |
+| Produzione manufatti | **Porto Garibaldi** | Nuclei, celle, esoscheletri, robot; impianti prebellici di alta qualità | Candidata |
+| Artigianato | Venezia (vetro), Faenza (ceramica), artigiani locali | Dispositivi artigianali, meno potenti di quelli industriali | Candidata |
+| Energia | Campi biofotovoltaici di Comacchio (Porto Garibaldi) per la regione; generatori propri di SNAMRA per l'impianto | SNAMRA è l'unica realtà off-grid; i generatori richiedono periodicamente eliobionti freschi | Candidata |
+
+## Nodi aperti e criticità
+
+1. **La catena dell'Esarcato non è automatica.** Porto Garibaldi è il primo passo e il più difficile: è la fazione apparentemente più forte. Perché dovrebbe cadere? Servono ragioni interne o indotte dal giocatore: logoramento contro i Fremen, sabotaggio dei campi di Comacchio, crisi della democrazia delle competenze, patto con una parte dei tecnici, guerra combinata con Venezia. Altrimenti il piano resta un elenco di obiettivi.
+2. **Conquistare Porto Corsini non significa conquistarne la rete.** Un esercito può occupare la città, ma uomini, contatti, depositi e sapienti del deserto possono sparire, resistere o passare al deserto. Ravenna rischia di prendere le case e non il potere.
+3. **Il nodo dei Fremen.** La lealtà ai Fremen è la linea rossa di Porto Corsini. Un capo controllato da Ravenna è un traditore agli occhi della comunità. Il giocatore deve mascherare il tradimento, provocare uno scisma o rompere prima il legame con i Fremen. È il punto più drammatico della catena.
+4. **Le truppe di Porto Garibaldi non diventano fedeli all'Esarcato.** Una società meritocratica e armata è difficile da occupare; i mercenari romagnoli potrebbero dover presidiare una città ostile mentre il fronte con i Fremen resta aperto.
+5. **SNAMRA e la neutralità.** L'Esarca capisce che gli conviene mantenere neutrale il mercato interno, ma il clero corrotto e i funzionari possono eroderla dal basso. Inoltre, se il giocatore guida Porto Corsini, SNAMRA è sotto il suo controllo: la neutralità diventa una maschera. Il giocatore può mantenerla, usarla come arma o rivelarla.
+6. **Porto Corsini è troppo centrale?** Ha SNAMRA, i Fremen, la mobilità nel deserto e la via all'egemonia personale. È il fulcro, ma deve restare piccolo e vulnerabile: la sua centralità è anche la sua debolezza. Altrimenti le altre fazioni diventano comparse.
+7. **"Qualsiasi fazione può dominare" tra desiderio e capacità.** Alcune fazioni non vogliono il potere (Abbazia, Fremen, Porto Corsini). Se tutte devono poter arrivare all'egemonia, ognuna ha bisogno di una via distinta e di una ragione per essere spinta dalle circostanze.
+8. **Rischio reskin Dune/Fallout.** Fremen e tute distillanti sono vicini a *Dune*; Porto Garibaldi è vicino alla Confraternita d'Acciaio (ma con esoscheletri in kevlar, niente power armor, niente mistica); Porto Corsini è vicino a Goodneighbor solo come tono. Sono riferimenti di lavoro, non modelli da copiare.
+9. **SNAMRA e il nome.** SNAM è una società reale; SNAMRA è una trovata di narrazione ambientale (cartello eroso "SNAM RAVENNA"). Va verificato l'uso commerciale e valutato se storpiarlo ulteriormente.
+10. **Quattro mappe.** Mappa principale + Venezia + Ravenna + SNAMRA: è gestibile, ma è un costo di struttura da tenere presente.
+11. **Fazioni monolitiche.** Le alte gerarchie sono definite; le basse gerarchie e il popolo sono più fluide. Servono correnti interne per evitare il manicheismo e dare al giocatore appigli per l'influenza occulta.
+12. **Il ruolo del giocatore.** Resta da definire chi è il giocatore all'inizio, perché può muoversi tra le fazioni e perché è l'unico a poter rompere lo stallo. Lo stallo è un equilibrio statico o una guerra fredda erosiva? L'inazione è un finale a sé?
+13. **Lo stallo come scelta di design.** Se il mondo non si muove senza il giocatore, ogni sua azione pesa; ma le fazioni devono comunque avere piani e reazioni proprie, altrimenti il mondo sembra un'attesa forzata.
+
+## Riferimenti interni
+
+- [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) — decisioni approvate, proposte esplorative, criticità.
+- [Idee]({{ site.baseurl }}{% link ideation/IDEAS.md %}) — idee generali con stato.
+- [Possibili direzioni]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}) — direzioni creative a confronto.
+- [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %}) — domande irrisolte e domande chiuse di recente.
+- [Indice della sezione Ideazione]({{ site.baseurl }}{% link ideation/index.md %})
+
+

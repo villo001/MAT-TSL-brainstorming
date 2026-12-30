@@ -7,7 +7,7 @@ permalink: /ideation/
 # Ideazione
 {:.no_toc}
 
-> Sezione dedicata alla Fase 1 (Ideation / Discovery) di *Mediterranean Atomic Tales*. Raccoglie il materiale esplorativo del progetto: idee, direzioni possibili, questioni aperte e riferimenti. La documentazione è provvisoria e non costituisce un Game Design Document.
+> Sezione dedicata alla Fase 1 (Ideation / Discovery) di *Mediterranean Atomic Tales*. Raccoglie il materiale esplorativo del progetto: esplorazioni, fazioni, idee, direzioni possibili, questioni aperte e riferimenti. La documentazione è provvisoria e non costituisce un Game Design Document.
 
 ## Indice
 {:.no_toc}
@@ -18,6 +18,7 @@ permalink: /ideation/
 ## Documenti
 
 - [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) — il documento principale: punto di partenza, decisioni approvate, contesto reale, proposte esplorative, criticità, fonti.
+- [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) — quadro dettagliato delle fazioni, delle vie all'egemonia e del ruolo del giocatore.
 - [Idee]({{ site.baseurl }}{% link ideation/IDEAS.md %}) — idee generali ancora da esplorare, con stato.
 - [Possibili direzioni]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}) — direzioni creative confrontate qualitativamente.
 - [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %}) — domande irrisolte e domande chiuse di recente.

@@ -28,7 +28,7 @@ I riferimenti a opere esistenti servono a comprendere principi generali di desig
 - **Tipologia:** serie di videogiochi di ruolo.
 - **Sviluppatori:** Interplay Entertainment, Black Isle Studios, Obsidian Entertainment, Bethesda Game Studios (e altri, a seconda del capitolo).
 - **Aspetti interessanti:** grammatica dell'RPG post-apocalittico retro-futurista: prima persona, esplorazione, fazioni, umorismo nero, narrazione ambientale; il 2077 come cesura; il presente a 210 anni di distanza (Fallout 4 inizia nel 2287).
-- **Elementi di design da analizzare:** struttura dell'esplorazione, ruolo delle fazioni, equilibrio tra ironia e tragedia, tecnologia retro-futurista come motore dell'ambientazione.
+- **Elementi di design da analizzare:** struttura dell'esplorazione, ruolo delle fazioni, equilibrio tra ironia e tragedia, tecnologia retro-futurista come motore dell'ambientazione. In *Fallout 4*: Goodneighbor come esempio di comunità libertaria (riferimento di tono per Porto Corsini); Confraternita d'Acciaio come esempio di ordine militarizzato (riferimento di tono per Porto Garibaldi, da non riprodurre). In *Fallout 3*: The Pitt come esempio di toponimo derivato da un cartello prebellico eroso (riferimento per SNAMRA).
 - **Motivo dell'interesse:** familiarità cercata per il pubblico della saga.
 - **Possibili insegnamenti:** la familiarità nasce da struttura, ritmo e tono, non dalla riproduzione di nomi o fatti; la distanza tra mondo prebellico e presente è materia narrativa.
 - **Cautele:** nessun elemento protetto o canonico (Vault-Tec, Vault, Brotherhood of Steel, Super Mutanti, FEV, Deathclaw, Pip-Boy, S.P.E.C.I.A.L., Nuka-Cola, tappi di bottiglia come valuta, Enclave, ecc.); nessun nome o fatto della timeline di Fallout.
@@ -55,7 +55,7 @@ I riferimenti a opere esistenti servono a comprendere principi generali di desig
 - **Elementi di design da analizzare:** rapporto tra ambiente, risorse e cultura; lessico e riti; economia della scarsità.
 - **Motivo dell'interesse:** archetipo per il Deserto Adriatico e per i clan del deserto.
 - **Possibili insegnamenti:** un ambiente estremo è un sistema di regole; la cultura nasce dall'adattamento; la risorsa scarsa genera potere.
-- **Cautele:** evitare vermi giganti, spezia, profezia, messia, sietch e altri elementi distintivi; il riferimento è archetipico, non un modello da copiare.
+- **Cautele:** evitare vermi giganti, spezia, profezia, messia, sietch e altri elementi distintivi; anche le tute distillanti sono un segno troppo riconoscibile e vanno rielaborate o sostituite. Il riferimento è archetipico, non un modello da copiare.
 - **Fonti:** [Wikipedia — Dune (romanzo)](https://it.wikipedia.org/wiki/Dune_(romanzo)).
 
 ## Storia, progetti e luoghi reali
