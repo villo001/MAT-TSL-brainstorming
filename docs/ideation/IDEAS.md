@@ -83,11 +83,11 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 - **Idea:** il finale più difficile: il giocatore governa personalmente. Passa necessariamente da Porto Corsini, di cui diventa capo, e da lì costruisce un'egemonia occulta sul Delta. Il finale di Porto Corsini si biforca tra egemonia della fazione (giocatore eminenza grigia) ed egemonia personale (giocatore capo).
 - **Vedi:** [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Possibili direzioni — A]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}).
 
-### Stallo per inazione
+### Stallo per inazione: equilibrio oscillante
 
-- **Stato:** Approvata come parte della Direzione A; dettagli da esplorare.
-- **Idea:** senza intervento del giocatore, nessuna fazione raggiunge l'egemonia: il Delta resta in una guerra fredda di raid, commerci, spionaggio e piani che quasi riescono. Lo stallo dà peso a ogni azione del giocatore; resta da decidere se sia statico o erosivo e se l'inazione sia un finale a sé.
-- **Vedi:** [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %}).
+- **Stato:** Approvata come parte della Direzione A; modello dello stallo definito (equilibrio oscillante, non erosivo, senza finale d'inazione); dettagli da esplorare.
+- **Idea:** senza intervento del giocatore, nessuna fazione raggiunge l'egemonia: il Delta resta in una guerra fredda di raid, commerci, spionaggio e piani che quasi riescono. L'equilibrio è **oscillante**: una fazione può prevalere temporaneamente e un'altra la respinge, senza accumulo irreversibile. Le oscillazioni sono finestre di opportunità. **L'inazione non è un finale a sé**: nessun epilogo "nessun vincitore"; l'epilogo del Delta scatta solo per azione del giocatore. Lo stallo dà peso a ogni azione del giocatore, che deve essere spinto da motivi propri.
+- **Vedi:** [Esplorazioni — § 2.9]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#stallo) e [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}).
 
 ### Correnti interne delle fazioni
 
@@ -130,7 +130,7 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 ### Risveglio nel deserto, amnesia e identità contesa
 
 - **Stato:** Approvata; dettagli di scena aperti.
-- **Idea:** il protagonista si sveglia in un insediamento dei Fremen senza memoria, trovato vivo e svenuto sul luogo di un agguato di predoni a una carovana. L'amnesia è totale, causata dal trauma, e il tipo scelto è l'**identità contesa**: una verità nascosta, una memoria cancellata e versioni diverse offerte da fazioni e testimoni. In questa fase non è "il prescelto" né "uno di noi": è un'anomalia da capire.
+- **Idea:** il protagonista si sveglia in un insediamento dei Fremen senza memoria, trovato vivo e svenuto sul luogo di un agguato di predoni a una carovana. L'amnesia è totale, causata dal trauma, e il tipo scelto è l'**identità contesa**: una verità nascosta, una memoria cancellata e versioni diverse offerte da chi lo ricorda, predoni, documenti e indizi. Nessuno nel Delta sa che esiste un puzzle sulla sua identità sintetica. In questa fase non è "il prescelto" né "uno di noi": è un'anomalia da capire.
 - **Vedi:** [Protagonista, apertura e origini — § L'apertura nel deserto]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#apertura).
 
 ### Perché i Fremen lo tengono in vita
@@ -150,6 +150,12 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 - **Stato:** Approvata come identità segreta; dettagli tecnici, nome in-world e implicazioni di gameplay aperti.
 - **Idea:** il protagonista è un prototipo sintetico di Bologna, il primo indistinguibile da un umano; non sa di esserlo e nemmeno il giocatore lo sa all'inizio. È stato inviato come spia in un piccolo gruppo per contattare i Fremen e valutare gli eliobionti puri, con la copertura di agente commerciale; dopo l'agguato il trauma cancella la memoria e il corpo entra in stand-by, permettendogli di sopravvivere giorni nel deserto. Bologna ha già sintetici di basso livello percepiti come robot; il prototipo è segreto. HUD, percezione potenziata e reboot dopo la morte restano ipotesi esplorative, non decisioni.
 - **Vedi:** [Protagonista, apertura e origini — § Il protagonista]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#protagonista).
+
+### Motivazione del giocatore: motore a strati
+
+- **Stato:** Approvata come impianto; dettagli su diplomatici informati e parole d'ordine diplomatiche esplorativi.
+- **Idea:** la ricerca delle origini («chi sono?») è il motore dichiarato e apre le porte della politica; il debito con i Fremen lega le scelte a persone e luoghi; la costruzione di sé rende pensabile l'egemonia personale; la resa dei conti con Bologna e Ferrara rilegge tutto dopo la rivelazione. La verità sintetica è un puzzle diverso, che nessuno nel Delta sa di custodire: emerge piano piano da indizi sparsi. Possibile ipotesi esplorativa: uno o due diplomatici di alto rango nell'Esarcato e a Venezia conoscono il primo segreto o la natura sintetica e attendono parole d'ordine preconcordate; l'amnesia può essere scambiata per copertura.
+- **Vedi:** [Esplorazioni — § 2.10]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#motivazioni) e [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#struttura).
 
 ### Bologna e Ferrara, potenze di sfondo
 
