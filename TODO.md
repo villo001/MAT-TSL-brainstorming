@@ -26,8 +26,8 @@ Scaletta operativa della fase **Ideation / Discovery**. Elenca cosa approfondire
 - [ ] **2.5** Chiarire cosa spinge il giocatore a spostarsi tra delta, deserto, Venezia, Ravenna e SNAMRA.
 - [x] **2.6** Aggiornare `EXPLORATIONS.md`, `IDEAS.md` e `OPEN_QUESTIONS.md`. *(Fatto; aggiunto anche `PROTAGONIST.md`.)*
 - [x] **2.7** Chiarire perché il giocatore è l'unico a poter rompere lo stallo: posizione, mobilità, accesso a reti o segreti; evitare il "prescelto". *(Base posizionale definita: estraneo senza lealtà locali, passato conteso, corpo anomalo, origine esterna; credibilità da verificare.)*
-- [ ] **2.8** Decidere se lo stallo è un equilibrio statico o una guerra fredda erosiva e se l'inazione è un finale a sé.
-- [ ] **2.9** Definire la motivazione del giocatore a governare o a decidere chi governa. *(Motivazione iniziale definita: capire chi è; resta aperto perché entrare nel gioco di potere e perché scegliere chi governa.)*
+- [x] **2.8** Decidere se lo stallo è un equilibrio statico o una guerra fredda erosiva e se l'inazione è un finale a sé. *(Equilibrio oscillante, non erosivo: senza intervento del giocatore nessuna fazione raggiunge l'egemonia, ma una può prevalere temporaneamente e un'altra la respinge; l'inazione non è un finale a sé. Dettaglio in `EXPLORATIONS.md` § 2.9.)*
+- [x] **2.9** Definire la motivazione del giocatore a governare o a decidere chi governa. *(Motore a strati: ricerca delle origini (distinta dal puzzle nascosto della natura sintetica) → debito con i Fremen → costruzione di sé → resa dei conti con Bologna e Ferrara. Dettaglio in `EXPLORATIONS.md` § 2.10; diplomatici informati e parole d'ordine restano esplorativi.)*
 - [ ] **2.10** Precisare composizione, copertura, superstiti del gruppo di Bologna e cosa sanno i predoni dell'agguato.
 - [ ] **2.11** Definire la scena della rivelazione (dove, quando, chi la comunica) e gli indizi che la preparano; chiarire le crepe interne di Bologna e l'accoglienza di Ferrara.
 - [ ] **2.12** Dettagliare la parola d'ordine dell'avamposto di Bologna e il sistema di comunicazione dell'avamposto di Ferrara.

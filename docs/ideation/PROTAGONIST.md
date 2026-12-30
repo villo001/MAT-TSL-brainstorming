@@ -22,6 +22,7 @@ permalink: /ideation/protagonista/
 | Struttura A + D | D come apertura, A come sviluppo | **Approvata** come struttura dell'apertura (scelta dell'utente); D resta **Esplorativa** come direzione autonoma |
 | Apertura nel deserto | Risveglio in un insediamento dei Fremen, amnesia, agguato, clan diviso, tutorial, uscita verso il Delta | **Approvata**; dettagli di scena e missione da precisare |
 | Identità del protagonista | Sintetico prototipo di Bologna, spia in missione, inconsapevole della propria natura; sistema di sopravvivenza e stand-by | **Approvata**; dettagli tecnici e narrativi aperti |
+| Motivazione | Motore a strati: ricerca delle origini, debito con i Fremen, costruzione di sé, resa dei conti con Bologna e Ferrara | **Approvata** come impianto; diplomatici informati e parole d'ordine esplorativi |
 | Predoni | Briganti disperati, non una fazione, non automaticamente ostili | **Approvati**; dettagli aperti |
 | Bologna e Ferrara | Due potenze occidentali in guerra fredda, funzione di sfondo, due avamposti al margine ovest | **Approvate** come quadro generale; dettagli di lore rinviati a DLC o capitoli successivi |
 | Armi segrete | Bologna: sintetici (il protagonista è un prototipo); Ferrara: teletrasporto | **Approvate** come assegnazione e caratteristiche descritte; dettagli tecnici aperti |
@@ -34,7 +35,7 @@ permalink: /ideation/protagonista/
 
 La combinazione scelta tra **Direzione A — "Il Delta conteso"** e **Direzione D — "Il sole e la sabbia"** è la terza delle tre esplorate: **D come apertura, A come sviluppo**. Il gioco comincia nel deserto, con il protagonista che si sveglia in un insediamento dei Fremen senza memoria; da lì impara a conoscere il deserto e i clan, poi esce verso il Delta e il gioco di potere che ne costituisce il cuore.
 
-- **A resta la direzione portante.** L'egemonia dinamica sul Delta, il giocatore come motore, lo stallo per inazione e le vie delle fazioni restano il centro dell'esperienza.
+- **A resta la direzione portante.** L'egemonia dinamica sul Delta, il giocatore come motore, lo stallo come equilibrio oscillante per inazione e le vie delle fazioni restano il centro dell'esperienza.
 - **D fornisce l'apertura, il tutorial e la dimensione materiale del deserto.** Non è una seconda campagna: è il modo in cui il giocatore entra nel mondo, conosce i Fremen, tocca con mano acqua, rotte, calore e ceppi puri e matura un motivo concreto per andarsene.
 - **Vincolo di proporzione.** L'apertura deve restare un'apertura. Se il deserto e i clan prendono il sopravvento, il gioco scivola verso D e perde il baricentro di A; se è troppo breve o solo decorativo, l'innesto non aggiunge nulla. La misura va verificata in Concept Development.
 - **La Direzione D non è approvata come direzione autonoma.** Resta **Esplorativa** in [Possibili direzioni]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}#direzione-d). È stata scelta la sua funzione di apertura dentro A.
@@ -54,10 +55,11 @@ La combinazione scelta tra **Direzione A — "Il Delta conteso"** e **Direzione 
 
 Il tipo di amnesia scelto è l'**identità contesa**:
 
-- **Verità nascosta.** Il protagonista è un sintetico prototipo di Bologna, inviato come spia in una missione di esplorazione. La verità esiste, ma all'inizio non è accessibile né al giocatore né al personaggio.
+- **Verità nascosta.** Il protagonista è un sintetico prototipo di Bologna, inviato come spia in una missione di esplorazione. La verità esiste, ma all'inizio non è accessibile né al giocatore né al personaggio, e **nessuno nel Delta sa che esiste un puzzle da ricomporre**.
 - **Memoria cancellata.** Il trauma ha cancellato la memoria episodica; la sua copertura e le poche persone che lo avevano conosciuto non bastano a dirgli chi è.
-- **Versioni in conflitto.** Le fazioni, i predoni, i pochi che lo ricordano e i documenti possono offrire letture diverse: vittima, agente commerciale, spia, pedina, anomalia. Il giocatore sceglie a chi credere, cosa accettare e cosa diventare.
+- **Versioni in conflitto.** Le poche persone che lo ricordano, i predoni, i documenti e gli indizi sul corpo possono offrire letture diverse: vittima, agente commerciale, spia, pedina, anomalia. Nessuna fazione è depositaria di frammenti della verità sintetica: le tracce sono inerte e sparse. Il giocatore sceglie a chi credere, cosa accettare e cosa diventare.
 - **Il mistero non è fine a sé stesso.** L'amnesia serve a liberare il giocatore nella costruzione del ruolo, ma anche a renderlo un estraneo senza legami locali: perfetto per muoversi tra fazioni che non si fidano l'una dell'altra.
+- **Due domande diverse.** La ricerca delle origini («chi sono?») è il motore dichiarato di personaggio e giocatore; la verità sintetica è il puzzle nascosto che emerge piano piano da indizi sparsi e rilegge tutto il resto (vedi [Esplorazioni — § 2.10]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#motivazioni)).
 
 ### Perché i Fremen lo tengono in vita
 
@@ -93,6 +95,17 @@ Il motivo principale è **capire chi è**:
 - si aggiunge un motivo pratico, gradito all'utente: **il clan ha bisogno di qualcuno che non sia riconoscibile come Fremen**. Qualcuno che possa contattare l'Abbazia, Porto Corsini, una carovana o gli avamposti occidentali senza far suonare il nome del clan;
 - l'uscita non è un'eroica missione salvifica: è un incrocio tra bisogno personale e necessità del clan. Il giocatore può tornare, ma può anche tradire o rinunciare ai Fremen più avanti.
 
+### Perché entra nel gioco di potere
+
+Le motivazioni sono organizzate a **strati** (impianto approvato; dettaglio in [Esplorazioni — § 2.10]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#motivazioni)):
+
+1. **Ricerca delle origini.** «Chi sono?» è il motore dichiarato; la verità su di sé passa in parte da favori, accordi e accessi nel Delta. È un mistero diverso dal puzzle nascosto della natura sintetica, che nessuno sa di custodire.
+2. **Debito con i Fremen.** Lo hanno salvato e lui li conosce da dentro; un egemone ostile sarebbe una condanna per loro.
+3. **Costruzione di sé.** Senza memoria, passato e legami locali, può diventare chi vuole: il potere come modo di darsi un'identità. È la base dell'egemonia personale.
+4. **Resa dei conti con Bologna e Ferrara.** Dopo la rivelazione, la domanda diventa «di chi sono?» e porta agli avamposti come vera fine.
+
+Non sono fasi rigide: il primo apre il gioco, il secondo lega le scelte a persone e luoghi, il terzo rende pensabile l'egemonia personale, il quarto rilegge tutto dopo la rivelazione.
+
 ### La spedizione, la copertura e l'agguato
 
 - Prima dell'agguato il protagonista era una **spia di Bologna** in una missione esplorativa: capire la portata dell'uso degli **eliobionti puri** e delle relative tecnologie sulla costa, con l'eventuale prospettiva di un piano per il controllo militare della costa.
@@ -100,6 +113,14 @@ Il motivo principale è **capire chi è**:
 - La copertura era quella di un **agente commerciale di Bologna** in esplorazione per valutare l'apertura di canali commerciali. La copertura è plausibile perché Bologna non ha canali commerciali diretti nel Delta: in mezzo c'è Ferrara.
 - Le poche persone del Delta che lo avevano conosciuto, ora che si presenta in maniera diversa, o si sono dimenticate di lui oppure lo ricordano come un agente commerciale di Bologna.
 - Restano da precisare: composizione del gruppo, eventuali altri superstiti, cosa i predoni sanno e cosa hanno preso, chi ha ordinato la missione e quanto se ne sapeva a Bologna.
+
+#### Chi sa cosa (ipotesi esplorative)
+
+- **Livello pubblico:** chi lo ricorda conosce solo la copertura di agente commerciale di Bologna in esplorazione per valutare una rotta commerciale. Per tutti gli altri è uno sconosciuto.
+- **Primo livello segreto:** la missione era in realtà sotto copertura, per valutare le possibilità di intervento di Bologna nel Delta. Lo sanno forse una o due persone legate a Bologna per ragioni diverse.
+- **Possibile conoscenza della natura sintetica:** uno o due diplomatici di alto rango nell'**Esarcato** e a **Venezia** potrebbero saperlo, ma non se ne parla: il protagonista non fa nulla per entrare in quel discorso e loro attendono segnali preconcordati (ipotesi di parole d'ordine). L'amnesia può essere scambiata per una forma di copertura.
+- **Perché solo Esarcato e Venezia (ipotesi):** sono gli unici interlocutori diplomatici raggiungibili, perché Ferrara fa da schermo e verso le altre fazioni Bologna non ha ancora stabilito contatti.
+- Questi dettagli sono **esplorativi**, non ancora approvati; il principio approvato è che nessuno nel Delta sa che esiste un puzzle sulla sua identità sintetica (Fremen e Abbazia compresi).
 
 ## Il protagonista
 {#protagonista}
@@ -111,7 +132,7 @@ Il motivo principale è **capire chi è**:
 - Bologna possiede già **sintetici di basso livello**, la cui esistenza è risaputa; all'esterno vengono percepiti come robot, alla stregua dei robot di Ferrara, non come esseri con un principio di funzionamento diverso.
 - Il protagonista è un **segreto**: pochissime persone a Bologna sanno della sua esistenza e della sua natura. La missione sul Delta era anche un **test operativo** delle sue capacità.
 - Il corpo è progettato per affrontare condizioni peggiori di quelle umane. Dopo il trauma dell'agguato, il sistema è entrato in una sorta di **stand-by** che ha permesso la sopravvivenza per giorni nel deserto; il trauma ha causato anche l'amnesia totale.
-- **Nessuno nel Delta può saperlo**: né i Fremen né l'Abbazia né le fazioni locali. Viene percepito come una persona. La domanda "cosa penserebbe l'Abbazia dell'anima di un sintetico?" resta sullo sfondo e non è centrale nel gioco base.
+- **Nessuno nel Delta può saperlo**: né i Fremen né l'Abbazia né le fazioni locali. Viene percepito come una persona. Resta **esplorativa** l'eventuale eccezione di uno o due diplomatici di alto rango a Venezia e nell'Esarcato (vedi «Chi sa cosa»). La domanda "cosa penserebbe l'Abbazia dell'anima di un sintetico?" resta sullo sfondo e non è centrale nel gioco base.
 
 ### Perché non è un reskin di Fallout
 
@@ -248,6 +269,7 @@ La tensione può essere rafforzata dai commenti di un compagno (ipotesi **Candid
 14. **Autoconclusività e saga.** Se l'ingresso nell'avamposto apre DLC e capitoli futuri, il gioco base deve restare soddisfacente anche senza di essi; la rivelazione prima dell'epilogo aiuta, ma la soglia finale va dosata.
 15. **Perché il protagonista è l'unico a rompere lo stallo.** La sua posizione (estraneo senza lealtà locali, con un passato conteso e un corpo anomalo) è una base migliore del "prescelto", ma la credibilità va verificata.
 16. **Etichette di lavoro.** "Fremen", "sietch", "sintetico" e "VATS" non sono utilizzabili nel prodotto finale; servono nomi originali e verificati.
+17. **Diplomatici informati e parole d'ordine.** Chi sono, quanto sanno davvero, come si comportano e se esistono segnali preconcordati (parole d'ordine) presso l'Esarcato e Venezia; come l'amnesia viene interpretata da chi dovrebbe riconoscere il protagonista. Ipotesi esplorative, non ancora approvate.
 
 ## Riferimenti interni
 
