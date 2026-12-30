@@ -20,6 +20,8 @@ permalink: /
 ## Stato del progetto
 
 - **Fase corrente:** Fase 1 — Ideation / Discovery.
+- **Direzione creativa:** approvata — Direzione A, "Il Delta conteso" (egemonia dinamica guidata dal giocatore). Il quadro dettagliato delle fazioni resta Candidato; dettagli e nodi critici sono aperti.
+- **Apertura e protagonista:** approvati — il gioco comincia nel deserto (D come apertura, A come sviluppo); il protagonista è un sintetico prototipo di Bologna, spia con amnesia. Restano aperti scena della rivelazione, parola d'ordine e comunicazioni degli avamposti, soglia finale e alcuni dettagli di gameplay.
 - **Stato:** documentazione esplorativa in corso. Non esistono ancora GDD, specifiche tecniche, prototipi o codice di gioco.
 
 ## Documentazione
@@ -28,7 +30,8 @@ permalink: /
 
 - [Indice della sezione Ideazione]({{ site.baseurl }}{% link ideation/index.md %})
 - [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) — decisioni approvate, contesto reale, proposte non consolidate, criticità, fonti.
-- [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) — quadro delle fazioni, vie all'egemonia e ruolo del giocatore.
+- [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) — quadro delle fazioni, potenze esterne, vie all'egemonia e ruolo del giocatore.
+- [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}) — apertura nel deserto, identità del protagonista, Bologna e Ferrara, armi segrete, rivelazione, epilogo e avamposti.
 - [Idee]({{ site.baseurl }}{% link ideation/IDEAS.md %}) — idee generali con stato.
 - [Possibili direzioni]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}) — direzioni creative a confronto.
 - [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %}) — domande irrisolte e domande chiuse di recente.

@@ -48,7 +48,7 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 ### Il "trasporto rapido"
 
 - **Stato:** Esplorativa.
-- **Idea:** collega Chioggia a Venezia (ipotesi: barca nel bacino interno inquinato, con dissolvenza) e Ravenna a Porto Corsini o SNAMRA; SNAMRA ha una mappa propria con accesso solo disarmati. Tecnologia pre-guerra o coeva, linea contesa, filtro di accesso alle mappe.
+- **Idea:** collega Chioggia a Venezia (ipotesi: barca nel bacino interno inquinato, con dissolvenza) e Ravenna a Porto Corsini o SNAMRA; SNAMRA ha una mappa propria con accesso solo disarmati. Tecnologia pre-guerra o coeva, linea contesa, filtro di accesso alle mappe. Da non confondere con il **teletrasporto segreto di Ferrara** (vedi sotto), che è un'arma militare a stazioni fisse.
 - **Vedi:** [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Esplorazioni — § 4.5]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}).
 
 ## Mondo e società
@@ -73,19 +73,19 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 
 ### Egemonia dinamica sul Delta
 
-- **Stato:** Candidata (preferenza dell'utente per l'esito dinamico; da esplorare).
+- **Stato:** Approvata come direzione portante (Direzione A); dettagli e nodi critici da esplorare.
 - **Idea:** il dominio del Delta è un esito dinamico: qualsiasi fazione può arrivare a dominare il territorio, con una via distinta. Il giocatore è il motore dell'egemonia: può schierarsi con una fazione, decidere chi governa, restare un'eminenza grigia oppure governare lui stesso. Senza intervento del giocatore, il Delta resta in stallo.
 - **Vedi:** [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Possibili direzioni — A]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}).
 
 ### Egemonia personale del giocatore
 
-- **Stato:** Candidata (preferenza dell'utente).
+- **Stato:** Approvata come parte della Direzione A; dettagli da esplorare.
 - **Idea:** il finale più difficile: il giocatore governa personalmente. Passa necessariamente da Porto Corsini, di cui diventa capo, e da lì costruisce un'egemonia occulta sul Delta. Il finale di Porto Corsini si biforca tra egemonia della fazione (giocatore eminenza grigia) ed egemonia personale (giocatore capo).
 - **Vedi:** [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Possibili direzioni — A]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}).
 
 ### Stallo per inazione
 
-- **Stato:** Candidata (preferenza dell'utente).
+- **Stato:** Approvata come parte della Direzione A; dettagli da esplorare.
 - **Idea:** senza intervento del giocatore, nessuna fazione raggiunge l'egemonia: il Delta resta in una guerra fredda di raid, commerci, spionaggio e piani che quasi riescono. Lo stallo dà peso a ogni azione del giocatore; resta da decidere se sia statico o erosivo e se l'inazione sia un finale a sé.
 - **Vedi:** [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %}).
 
@@ -118,6 +118,62 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 - **Stato:** Esplorativa.
 - **Idea:** il controllo dell'acqua (del Po, delle falde, dei pannelli) come asse dei conflitti; il mare come arma.
 - **Vedi:** [Esplorazioni — § 4.3]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}).
+
+## Protagonista, apertura e origini
+
+### A + D: D come apertura, A come sviluppo
+
+- **Stato:** Approvata come struttura dell'apertura. La Direzione D resta Esplorativa come direzione autonoma.
+- **Idea:** il gioco comincia nel deserto, con il protagonista che si sveglia senza memoria in un insediamento dei Fremen; il deserto e i clan sono l'apertura e il tutorial. Poi il protagonista esce verso il Delta e il gioco di potere (Direzione A) diventa il cuore dell'esperienza.
+- **Vedi:** [Protagonista, apertura e origini — § Inquadramento]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#struttura) e [Possibili direzioni — D]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}#direzione-d).
+
+### Risveglio nel deserto, amnesia e identità contesa
+
+- **Stato:** Approvata; dettagli di scena aperti.
+- **Idea:** il protagonista si sveglia in un insediamento dei Fremen senza memoria, trovato vivo e svenuto sul luogo di un agguato di predoni a una carovana. L'amnesia è totale, causata dal trauma, e il tipo scelto è l'**identità contesa**: una verità nascosta, una memoria cancellata e versioni diverse offerte da fazioni e testimoni. In questa fase non è "il prescelto" né "uno di noi": è un'anomalia da capire.
+- **Vedi:** [Protagonista, apertura e origini — § L'apertura nel deserto]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#apertura).
+
+### Perché i Fremen lo tengono in vita
+
+- **Stato:** Approvata.
+- **Idea:** non per profezia, ma perché non capiscono come un uomo nudo, ferito e svenuto sia sopravvissuto giorni nel deserto mentre gli altri cadaveri sono rinsecchiti; ogni conoscenza è preziosa per sopravvivere. Il clan è diviso tra chi vuole curarlo, interrogarlo, espellerlo o teme che porti guai. La fase è anche il tutorial naturale del gioco.
+- **Vedi:** [Protagonista, apertura e origini — § L'apertura nel deserto]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#apertura).
+
+### Predoni disperati
+
+- **Stato:** Approvati come briganti disperati, non come fazione; dettagli aperti.
+- **Idea:** spinti dalla necessità, non dal male assoluto; non sono ostili a prescindere e possono diventare neutrali o amichevoli in base alle azioni del giocatore. Sono una risorsa di pettegolezzi, piccoli commerci e informazioni, e possono custodire tracce dell'agguato.
+- **Vedi:** [Fazioni — § Potenze esterne e predoni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#apertura).
+
+### Protagonista sintetico di Bologna
+
+- **Stato:** Approvata come identità segreta; dettagli tecnici, nome in-world e implicazioni di gameplay aperti.
+- **Idea:** il protagonista è un prototipo sintetico di Bologna, il primo indistinguibile da un umano; non sa di esserlo e nemmeno il giocatore lo sa all'inizio. È stato inviato come spia in un piccolo gruppo per contattare i Fremen e valutare gli eliobionti puri, con la copertura di agente commerciale; dopo l'agguato il trauma cancella la memoria e il corpo entra in stand-by, permettendogli di sopravvivere giorni nel deserto. Bologna ha già sintetici di basso livello percepiti come robot; il prototipo è segreto. HUD, percezione potenziata e reboot dopo la morte restano ipotesi esplorative, non decisioni.
+- **Vedi:** [Protagonista, apertura e origini — § Il protagonista]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#protagonista).
+
+### Bologna e Ferrara, potenze di sfondo
+
+- **Stato:** Approvate come quadro generale; dettagli di lore rinviati a DLC o capitoli successivi.
+- **Idea:** due città-stato dell'entroterra in guerra fredda fra loro, non fazioni del Delta. Bologna è un'oligarchia accademica (ricerca pura, università percepita come autorità benevola, sintetici di basso livello); Ferrara è un Ducato (ricerca applicata e militare, teletrasporto). In gioco compaiono solo con due piccoli avamposti al margine ovest e traspaiono da registrazioni, terminali, note e pochi personaggi. Non conquistano il Delta per deterrenza reciproca, paura dello scontro totale, difficoltà del Delta (con la possibile alleanza difensiva tra Venezia e Ravenna) e impossibilità politica di un'alleanza tra loro.
+- **Vedi:** [Protagonista, apertura e origini — § Bologna e Ferrara]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#bologna-ferrara) e [Fazioni — § Potenze esterne e predoni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}).
+
+### Le due armi segrete: sintetici e teletrasporto
+
+- **Stato:** Approvate come assegnazione e caratteristiche descritte; dettagli tecnici aperti.
+- **Idea:** Bologna sviluppa i sintetici (il protagonista è il prototipo indistinguibile, segreto, inviato anche come test operativo). Ferrara sviluppa il teletrasporto tra stazione trasmittente e ricevente, al massimo tre o quattro persone, almeno un giorno di ricarica, usato per merci molto preziose e piccoli gruppi sotto copertura; gli eliobionti puri potrebbero modificarlo o ampliarne il funzionamento. Entrambe sono segreto militare e nessuna città conosce la tecnologia dell'altra.
+- **Vedi:** [Protagonista, apertura e origini — § Le due armi segrete]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#armi-segrete).
+
+### Rivelazione prima dell'epilogo, post-game e avamposti come fine
+
+- **Stato:** Approvati; scena della rivelazione, parola d'ordine, protocollo dei messaggi, soglia ed epilogo breve aperti.
+- **Idea:** la natura sintetica del protagonista è un'informazione, non una scelta, rivelata prima dell'epilogo. Dopo l'epilogo del Delta si continua a giocare, senza level cap, in un mondo cambiato. La domanda sulla fedeltà (fazione, sé stesso, Bologna, Ferrara) resta irrisolta, eventualmente rafforzata dai commenti dei companion. Gli avamposti sono visitabili prima dell'epilogo solo nel cortile dei mercanti; la rotazione degli effettivi fa sì che nessuno conosca il protagonista. Per entrare nell'avamposto di Bologna serve una parola d'ordine; per quello di Ferrara bisogna mandare un messaggio tramite i sistemi di comunicazione. Dopo l'epilogo, entrare nell'avamposto scelto è la vera fine del gioco.
+- **Vedi:** [Protagonista, apertura e origini — § Rivelazione, epilogo e post-game]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#rivelazione).
+
+### HUD, percezione potenziata e reboot dopo la morte
+
+- **Stato:** Esplorativa / Aperta.
+- **Idea:** possibili giustificazioni diegetiche del corpo sintetico, non decise. L'HUD non ha bisogno di una spiegazione in-world; una percezione potenziata sarebbe possibile ma con identità propria, senza usare nome o funzionamento del VATS; il reboot dopo la morte è affascinante ma un contratto narrativo pesante per un RPG aperto e va eventualmente riservato a un evento raro o scriptato.
+- **Vedi:** [Protagonista, apertura e origini — § HUD, percezione potenziata, reboot]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#protagonista).
 
 ## Storia e tono
 
