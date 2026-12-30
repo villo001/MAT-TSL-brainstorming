@@ -78,6 +78,7 @@ Sono passati 210 anni dalla guerra nucleare del 2077. L'Europa, diventata presto
 - **Delta del Po:** occupa il terzo settentrionale della mappa e arriva fino a metà mappa.
 - **Terraferma attuale:** occupa il terzo occidentale della mappa.
 - **Resto della mappa:** Deserto Adriatico.
+- **Avamposti occidentali:** due piccoli avamposti, uno di Bologna e uno di Ferrara, al margine ovest della mappa. Prima dell'epilogo sono visitabili solo nel cortile con i mercanti; l'ingresso interno è la soglia finale del gioco (dettagli in [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#bologna-ferrara)).
 - **Venezia:** mappa a sé stante, raggiungibile da Chioggia; il trasporto rapido proposto è una barca nel bacino interno inquinato, con dissolvenza verso Venezia (Candidato).
 - **Ravenna:** mappa a sé stante, raggiungibile solo da Porto Corsini o da SNAMRA; è esplorabile solo la città.
 - **SNAMRA (ex SNAM/ANIC):** mappa propria, porto franco neutrale; accesso solo disarmati da Porto Corsini o da Ravenna (Candidata).
@@ -128,6 +129,31 @@ Nota: "Fremen" e "sietch" sono riferimenti di lavoro a Dune, utili per comunicar
 - Chi ha lanciato le tre testate **non lo conosceva**: il Delta del Po e la zona di raffinazione sono sopravvissuti perché il nemico ignorava il loro valore strategico.
 - Chi ha lanciato le testate può restare non detto.
 - Stato: **Approvata**.
+
+### 2.7 Direzione creativa: Il Delta conteso
+{#direzione}
+
+- **Direzione portante:** **A — "Il Delta conteso"**, incentrata sul conflitto per il dominio del Delta e delle sue risorse. La filiera degli eliobionti è una leva centrale di potere, non l'unico motore della storia. Dettaglio: [Possibili direzioni — A]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}#direzione-a).
+- **Egemonia dinamica:** nessuna fazione è predestinata; ogni fazione ha una via distinta all'egemonia, ma alcune la desiderano e altre vi sono costrette dalle circostanze.
+- **Giocatore come motore dell'egemonia:** il giocatore decide chi governa (kingmaker, eminenza grigia, agente di una fazione) oppure governa lui stesso. L'egemonia personale è il finale più difficile e passa necessariamente da Porto Corsini, di cui il giocatore diventa capo; il finale di Porto Corsini si biforca tra egemonia della fazione (giocatore come eminenza grigia) ed egemonia personale (giocatore come capo).
+- **Stallo per inazione:** senza intervento del giocatore nessuna fazione raggiunge l'egemonia; il Delta resta in una guerra fredda di raid, commerci, spionaggio e piani che quasi riescono.
+- **Catena dell'Esarcato non automatica:** Ravenna non vince automaticamente. Il giocatore crea le occasioni che rendono possibile la catena Porto Garibaldi → Porto Corsini → SNAMRA → Venezia → Fremen.
+- **Stato:** **Approvata** come direzione creativa portante. Restano **Candidati** il quadro dettagliato delle fazioni e i loro rapporti ([Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %})); restano **esplorativi e aperti** i dettagli, i rischi e i nodi critici (§ 4.7). Le direzioni B, C e D restano esplorative e non approvate, salvo l'innesto di D come apertura descritto in § 2.8.
+
+### 2.8 Apertura nel deserto, protagonista e origini
+{#apertura-protagonista}
+
+Dettaglio completo in [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}). Sintesi delle decisioni:
+
+- **A + D — D come apertura, A come sviluppo (Approvata come struttura dell'apertura).** Il gioco comincia nel deserto, con il protagonista che si sveglia in un insediamento dei Fremen senza memoria; il deserto e i clan sono l'apertura e il tutorial. Il cuore resta la Direzione A. La Direzione D resta **Esplorativa** come direzione autonoma.
+- **Risveglio e amnesia (Approvati).** Il protagonista si sveglia senza ricordi in un insediamento dei Fremen (nome di lavoro: "sietch"); è stato trovato vivo e svenuto sul luogo di un agguato di predoni a una carovana. Il tipo di amnesia scelto è l'**identità contesa**: una verità nascosta, una memoria cancellata dal trauma e versioni diverse offerte da fazioni e testimoni.
+- **Perché i Fremen lo tengono in vita (Approvato).** Non per profezia, ma perché non capiscono come un uomo nudo, ferito e svenuto sia sopravvissuto giorni nel deserto mentre gli altri cadaveri sono rinsecchiti. Il clan è diviso. In questa fase il protagonista **non è "il prescelto" né "uno di noi"**: è un mistero da capire, e ogni conoscenza è preziosa per sopravvivere. La fase è anche il tutorial naturale del gioco.
+- **Predoni (Approvati come briganti disperati).** Non sono una nuova fazione e non sono ostili a prescindere: sono spinti dalla necessità, possono diventare neutrali o amichevoli e sono una risorsa di pettegolezzi, piccoli commerci e informazioni.
+- **Uscita dal deserto (Approvata).** Il protagonista vuole capire chi è; in più il clan ha bisogno di qualcuno che non sia riconoscibile come Fremen.
+- **Identità del protagonista (Approvata).** È un **sintetico prototipo di Bologna**, il primo indistinguibile da un umano, e **non sa di esserlo**; nemmeno il giocatore lo sa all'inizio. Prima dell'agguato era una **spia di Bologna** in un piccolo gruppo che cercava di contattare i Fremen per valutare gli eliobionti puri; la copertura era quella di un agente commerciale in esplorazione per valutare canali commerciali. Il corpo è progettato per resistere a condizioni peggiori di quelle umane; dopo il trauma è entrato in stand-by, permettendogli di sopravvivere per giorni e causando l'amnesia. Nessuno nel Delta può saperlo.
+- **Bologna e Ferrara (Approvate come potenze di sfondo).** Due città-stato dell'entroterra in guerra fredda fra loro, non fazioni del gioco; compaiono solo con due piccoli avamposti al margine ovest e traspaiono da registrazioni, terminali, note e pochi personaggi. **Bologna:** oligarchia accademica, ricerca di base, università percepita come autorità benevola, sintetici di basso livello noti come robot. **Ferrara:** Ducato (riferimento all'antico ducato estense), oligarchia che controlla anche l'accademia, ricerca applicata e militare, teletrasporto. Non conquistano il Delta per deterrenza reciproca, paura dello scontro totale, difficoltà del Delta (anche per la possibile alleanza difensiva tra Venezia e Ravenna) e impossibilità politica di un'alleanza tra loro. Dettagli di lore rinviati a DLC o capitoli successivi.
+- **Armi segrete (Approvate come assegnazione e caratteristiche descritte).** **Bologna:** sintetici; il protagonista è il prototipo segreto, inviato anche come test operativo. **Ferrara:** teletrasporto tra stazione trasmittente e ricevente, al massimo tre o quattro persone, almeno un giorno di ricarica, usato per merci preziose e piccoli gruppi sotto copertura; gli eliobionti puri potrebbero modificarlo o ampliarne il funzionamento. Entrambe sono segreto militare e nessuna città conosce la tecnologia dell'altra. Il teletrasporto di Ferrara è distinto dal "trasporto rapido" di § 4.5.
+- **Rivelazione prima dell'epilogo, post-game e avamposti (Approvati).** La rivelazione sulla natura sintetica è un'informazione, non una scelta, e arriva **prima dell'epilogo** (superata l'ipotesi di collocarla dopo il finale). Dopo l'epilogo del Delta si continua a giocare, senza level cap, con un mondo che cambia. La domanda sulla fedeltà (fazione, sé stesso, Bologna, Ferrara) resta irrisolta, eventualmente rafforzata dai commenti dei companion. Gli avamposti sono visitabili, **prima dell'epilogo, solo nel cortile con i mercanti**; per la rotazione degli effettivi nessuno della guarnigione conosce il protagonista. Per entrare nell'avamposto di Bologna serve una **parola d'ordine**; per quello di Ferrara bisogna **mandare un messaggio tramite i sistemi di comunicazione**. Dopo l'epilogo, l'ingresso nell'avamposto scelto è la vera fine del gioco. Restano aperti scena della rivelazione, parola d'ordine, protocollo dei messaggi, soglia, eventuale epilogo breve, HUD/percezione/reboot e nome in-world dei sintetici.
 
 ---
 
@@ -180,7 +206,7 @@ Da definire (esplorativo):
 
 ### 4.3 Fazioni e società
 
-Sedi e concetti approvati: vedi § 2.4. Il quadro aggiornato delle fazioni — identità, gerarchie, risorse, rapporti, correnti interne e vie all'egemonia — è nel documento dedicato [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}). Stato complessivo: **Candidato** (proposta dell'utente, non ancora una decisione formale sulla direzione).
+Sedi e concetti approvati: vedi § 2.4. Il quadro aggiornato delle fazioni — identità, gerarchie, risorse, rapporti, correnti interne e vie all'egemonia — è nel documento dedicato [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}). Stato complessivo: **Candidato** (proposta dell'utente; la direzione è approvata, il quadro delle fazioni non è ancora una decisione formale).
 
 Sintesi:
 
@@ -201,7 +227,7 @@ Altre proposte esplorative precedenti, non ancora integrate nel quadro:
 
 Tema centrale proposto: **l'acqua come potere** e **il mare come arma** (chi vuole farlo tornare, a quale prezzo?).
 
-Preferenza dell'utente in esplorazione: l'esito del conflitto è **dinamico**; qualsiasi fazione può arrivare a dominare il territorio, con una via distinta. Il giocatore può schierarsi con una qualsiasi di esse, decidere chi governa oppure **governare lui stesso**: l'egemonia personale è il finale più difficile e passa necessariamente da Porto Corsini, di cui il giocatore diventa capo. Senza intervento del giocatore, il Delta resta in **stallo** e nessuna fazione raggiunge l'egemonia. La filiera degli eliobionti è una leva centrale di potere, non l'unico motivo di conflitto. Vedi [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Possibili direzioni — A]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}).
+La direzione creativa è **approvata** (§ 2.7): l'esito del conflitto è **dinamico**; qualsiasi fazione può arrivare a dominare il territorio, con una via distinta. Il giocatore decide chi governa oppure **governa lui stesso**: l'egemonia personale è il finale più difficile e passa necessariamente da Porto Corsini, di cui il giocatore diventa capo. Senza intervento del giocatore, il Delta resta in **stallo** e nessuna fazione raggiunge l'egemonia. La filiera degli eliobionti è una leva centrale di potere, non l'unico motivo di conflitto. Il quadro dettagliato delle fazioni resta **Candidato**. Vedi [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Possibili direzioni — A]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}#direzione-a).
 
 ### 4.4 Tono, estetica e riferimenti
 
@@ -219,6 +245,7 @@ Preferenza dell'utente in esplorazione: l'esito del conflitto è **dinamico**; q
 - **Ravenna:** raggiungibile solo da Porto Corsini o da SNAMRA; è esplorabile solo la città.
 - **SNAMRA:** mappa propria, porto franco neutrale; accesso solo disarmati da Porto Corsini o da Ravenna; difese esterne non smantellabili.
 - Da esplorare: natura e gestione del "trasporto rapido" (tecnologia pre-guerra? linea contesa? mezzo su rotaia, canale, funivia?), funzione come filtro di accesso alle mappe. Il dettaglio delle fazioni e degli accessi è in [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}).
+- **Da non confondere con il teletrasporto di Ferrara** (§ 2.8): il "trasporto rapido" è il collegamento ordinario tra le mappe; il teletrasporto è un'arma segreta militare a stazioni fisse, descritta in [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#armi-segrete).
 
 ### 4.6 La bioelettricità: eliobionti e tecnologia solare
 {#bioelettricita}
@@ -274,17 +301,14 @@ Nome proposto per i microorganismi: **eliobionti** (da *elio-*, "sole", e *-bion
 - **Rischio Dune.** "Eliobionti come spezia di Arrakis" è la somiglianza più pericolosa: differenza qualitativa da costruire (esseri viventi, valore energetico e militare, nessuna mistica né prescienza).
 - **Nome.** "Eliobionti" non risulta un termine affermato; il suffisso *-bionte* è attestato. "Nucleo" evoca il nucleare/fusione: può essere un'eco voluta o un fuorviante.
 
-### 4.7 Egemonia dinamica, giocatore e stallo
+### 4.7 Egemonia dinamica: dettagli e nodi aperti
 
-Preferenza dell'utente in esplorazione:
+La direzione è approvata (§ 2.7); restano esplorativi i dettagli e i nodi critici:
 
-- **Nessuna fazione è predestinata.** Ogni fazione può arrivare al dominio, con una via distinta; alcune la cercano, altre vi sono costrette dalle circostanze. Le vie sono in [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}).
-- **Il giocatore decide chi governa, oppure governa lui stesso.** Può essere kingmaker o eminenza grigia di una fazione, oppure costruire un potere proprio.
-- **L'egemonia personale è il finale più difficile** e passa necessariamente dal finale di Porto Corsini: il giocatore ne diventa il capo e, da lì, l'egemone occulto del Delta. Il finale di Porto Corsini si biforca tra egemonia della fazione con il giocatore come eminenza grigia ed egemonia personale del giocatore.
-- **Senza intervento del giocatore, il Delta resta in stallo:** nessuna fazione riesce a raggiungere l'egemonia. Lo stallo non è pace: è una guerra fredda di raid, commerci, spionaggio, piccoli tradimenti e piani che quasi riescono.
-- **La catena dell'Esarcato non è automatica:** il giocatore crea le occasioni (sabotaggi, corruzione, indebolimento di Porto Garibaldi, cambio di regime a Porto Corsini) che rendono possibile l'assalto frontale. Ravenna non vince perché è ambiziosa o cattiva.
-- **Rischi:** mondo passivo in attesa del giocatore; onnipotenza senza costi; finali tutti uguali; fazioni ridotte a pedine. Servono traiettorie autonome, reazioni e contromosse, soglie leggibili, costi irreversibili.
-- **Nodi aperti:** chi è il giocatore all'inizio e perché è l'unico a poter rompere lo stallo; se lo stallo sia un equilibrio statico o una guerra fredda erosiva; se l'inazione sia un finale a sé; come gestire le correnti interne.
+- **Dettagli da definire:** come si esercita concretamente l'egemonia (palese, occulta, mista; economica, infrastrutturale, informativa, politica, culturale); come si costruisce ciascuna via all'egemonia. L'identità di partenza del giocatore è ora definita (§ 2.8): resta da verificare la credibilità del suo ruolo di unico catalizzatore e da chiarire come la sua origine (Bologna, sintetico, spia) pesi sulle diverse vie all'egemonia.
+- **Catena dell'Esarcato:** perché Porto Garibaldi dovrebbe cadere; come si rendono credibili sabotaggi e corruzione; come si evita che conquistare Porto Corsini significhi prenderne le case e non la rete; come si gestisce la linea rossa della lealtà ai Fremen.
+- **Rischi:** mondo passivo in attesa del giocatore; onnipotenza senza costi; finali tutti uguali (per esempio "indebolisci X, installa un fantoccio, vinci"); fazioni ridotte a pedine. Servono traiettorie autonome, reazioni e contromosse, soglie leggibili, costi irreversibili.
+- **Nodi aperti:** se lo stallo sia un equilibrio statico o una guerra fredda erosiva; se l'inazione sia un finale a sé; come gestire le correnti interne; quanto ramificare gli esiti.
 
 ---
 
@@ -297,6 +321,8 @@ Preferenza dell'utente in esplorazione:
 | Mappa estesa a tutta la penisola | Visione "Fallout in Italia" su larga scala | Non scelta per ora: mappa locale di 4 × 4 km + Venezia, Ravenna e SNAMRA separate |
 | Deserto unico e uniforme | Semplicità | Superata dalla lettura batimetrica: tre fasce (candidate) |
 | Dune copiato direttamente (vermi, spezia, messia) | Riferimento forte | Da evitare: copia di elementi protetti e perdita di identità |
+| A + D con D come dimensione materiale di A (opzione 1) o come doppio binario (opzione 2) | Modi possibili di combinare le due direzioni | Non scelti: l'utente ha preferito l'opzione 3, **D come apertura e A come sviluppo** (§ 2.8) |
+| Rivelazione sulla natura del protagonista dopo il finale, come cliffhanger | Ipotesi iniziale per tenere aperta la fedeltà | Superata: la rivelazione è un'informazione **prima dell'epilogo**; il post-game continua e la vera fine è l'ingresso in un avamposto (§ 2.8) |
 
 ---
 
@@ -314,14 +340,19 @@ Preferenza dell'utente in esplorazione:
 10. **Scala della mappa.** 4 × 4 km è un'area densa più che vasta: va verificata la varietà di luoghi e la traversata. Le mappe separate di Venezia, Ravenna e SNAMRA possono dare respiro, ma vanno bilanciate.
 11. **Marchi e nomi.** "Mediterranean Atomic Tales", "The Sunken Lands", "eliobionti", "SNAMRA" ed "Esarcato Neobizantino" vanno verificati come marchi; esistono opere con titoli simili ("Atomic Tales" BBC, l'antologia "Radioactive Dreams"). "SNAM" è una società reale. "Dune", "Fremen", "sietch" non sono utilizzabili nel prodotto finale.
 12. **Tono e sensibilità.** Atlantropa ha radici coloniali e autoritarie; la cesura etica di Neo Atlantropa non cancella l'ambiguità dell'Unione (tecnocrazia, segreto militare, radici del progetto). La trasposizione va gestita con ambiguità critica, senza glorificazione.
-13. **Ruolo del giocatore e struttura di gioco.** Parzialmente definito: il giocatore è il catalizzatore dell'egemonia e può governare personalmente via Porto Corsini. Restano da definire identità di partenza, motivazioni e struttura.
+13. **Ruolo del giocatore e struttura di gioco.** L'identità di partenza è definita (§ 2.8): sintetico prototipo di Bologna, spia con amnesia, risvegliato nel deserto. Restano da definire le motivazioni successive (perché governare o scegliere chi governa), la struttura complessiva e il rapporto tra apertura e gioco di potere.
 14. **Moltiplicazione degli esiti.** Egemonia dinamica, giocatore come mente occulta, egemonia personale e stallo per inazione ampliano molto le varianti narrative: in Concept Development andrà verificato quanto ramificare e cosa mostrare davvero al giocatore.
 15. **Rischio reskin delle fazioni.** I Fremen e le tute distillanti sono vicini a *Dune*; Porto Garibaldi è vicino alla Confraternita d'Acciaio di *Fallout 4* (ma con esoscheletri in kevlar, niente power armor, niente mistica); Porto Corsini è vicino a Goodneighbor solo come tono. I riferimenti servono a comunicare l'idea, non a essere copiati. Per i Fremen va costruita un'identità più radicata nel "mare prosciugato": scafandri, rotte, cisterne, vento, relitti.
-16. **Il catalizzatore.** Perché il giocatore è l'unico a poter rompere lo stallo? La risposta non può essere il prescelto; deve essere posizionale (nessuna appartenenza fissa, mobilità tra reti e confini, conoscenza di segreti). Chi è il giocatore all'inizio resta aperto.
+16. **Il catalizzatore.** Perché il giocatore è l'unico a poter rompere lo stallo? La risposta non può essere il prescelto; deve essere posizionale. L'identità definita (§ 2.8) offre una base: è un estraneo senza lealtà locali, con un passato conteso, un corpo anomalo e un'origine esterna (Bologna). La credibilità e i limiti di questo ruolo restano da verificare.
 17. **Stallo e mondo passivo.** Se il mondo non si muove senza il giocatore, le fazioni rischiano di sembrare in attesa. Servono traiettorie autonome, reazioni e contromosse, piani che quasi riescono. Resta da decidere se lo stallo sia un equilibrio statico o una guerra fredda erosiva e se l'inazione sia un finale a sé.
 18. **Catena dell'Esarcato.** Il primo passo (Porto Garibaldi) è il più difficile e richiede ragioni interne o indotte; conquistare Porto Corsini non conquista la rete; la lealtà ai Fremen è una linea rossa; i mercenari sono infidi. La catena va resa credibile, non automatica.
 19. **Coerenza SNAMRA/Porto Garibaldi e mappe.** Ripartizione: SNAMRA raffinazione e chimica; Porto Garibaldi manufatti; SNAMRA unico off-grid; campi di Comacchio per il resto della regione. Quattro mappe (principale, Venezia, Ravenna, SNAMRA) sono un costo di struttura. La neutralità di SNAMRA è fragile, controllata occultamente e corrompibile.
 20. **Fazioni monolitiche.** Le alte gerarchie sono definite; basse gerarchie e popolo sono più fluidi. Servono correnti interne per evitare il manicheismo (Abbazia tutta sincera, Ravenna tutta corrotta) e dare al giocatore appigli per l'influenza occulta.
+21. **Bologna e Ferrara ai margini.** Devono restare potenze di sfondo, presenti con due avamposti, registrazioni, terminali e note. Se diventassero fazioni giocabili con mappe e questline, il gioco scivolare verso "Bologna contro Ferrara" e il Delta perderebbe centralità. I dettagli di lore sono rinviati a DLC o capitoli successivi.
+22. **Rischio "Dune mangia Fallout" nell'apertura.** L'apertura nel deserto deve restare un'apertura: presentare deserto e Fremen, insegnare la sopravvivenza, piantare agguato e amnesia, dare un motivo per uscire. Se si dilata, il baricentro si sposta da A a D.
+23. **Rischio "New Vegas".** Il risveglio senza memoria dopo un agguato ricorda *Fallout: New Vegas*. La differenza va costruita sull'amnesia totale, sul mistero dell'anomalia e sulla domanda "chi divento?", non sulla vendetta verso chi ha sparato.
+24. **Rivelazione, epilogo e soglia.** La rivelazione prima dell'epilogo deve essere ineludibile e preparata da indizi; il post-game deve mostrare un mondo realmente cambiato; l'ingresso nell'avamposto deve essere un atto volontario e chiaramente segnalato come punto di non ritorno. Restano aperti scena, parola d'ordine, protocollo dei messaggi ed eventuale epilogo breve distinto per Bologna e Ferrara.
+25. **Corpo sintetico e sopravvivenza.** Il corpo progettato per condizioni estreme e lo stand-by spiegano la sopravvivenza nel deserto, ma non devono annullare il valore della sopravvivenza durante il gioco. HUD, percezione potenziata e reboot sono ipotesi aperte, con il vincolo di non usare il nome o il funzionamento del VATS e di non promettere un contratto narrativo insostenibile.
 
 ---
 
@@ -337,6 +368,7 @@ Le questioni non ancora risolte sono raccolte e aggiornate in [Questioni aperte]
 
 - [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) — questo documento
 - [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) — quadro dettagliato delle fazioni, delle vie all'egemonia e del ruolo del giocatore
+- [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}) — apertura nel deserto, identità del protagonista, Bologna e Ferrara, armi segrete, rivelazione, epilogo e avamposti
 - [Idee]({{ site.baseurl }}{% link ideation/IDEAS.md %})
 - [Possibili direzioni]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %})
 - [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %})
@@ -377,6 +409,7 @@ Le questioni non ancora risolte sono raccolte e aggiornate in [Questioni aperte]
 - Definire il meccanismo climatico e il nome interno del fenomeno.
 - Precisare la mappa (confini esatti tra delta, terraferma e deserto; schema delle tre fasce adriatiche).
 - Definire il "trasporto rapido" e la funzione delle mappe separate; valutare il costo delle quattro mappe.
-- Esplorare ruolo del giocatore, apertura e struttura del gioco.
+- Approfondire l'apertura e il protagonista (vedi [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %})): dettagli dell'agguato, scena della rivelazione, parola d'ordine di Bologna, protocollo di comunicazione di Ferrara, soglia degli avamposti, HUD/reboot, calibrazione del corpo sintetico.
+- Chiarire le motivazioni successive del protagonista (perché governare o scegliere chi governa) e il passaggio dall'apertura nel deserto al gioco di potere del Delta.
 - Approfondire la bioelettricità: biologia e coltivazione degli eliobionti, funzionamento di nuclei/celle/pannelli, cronologia della scoperta, ruolo di SNAMRA e di Porto Garibaldi, sopravvivenza della tecnologia nel 2287.
 - Verificare marchi e nomi ("Mediterranean Atomic Tales", "The Sunken Lands", "eliobionti", "SNAMRA", "Esarcato Neobizantino").

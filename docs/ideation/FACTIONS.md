@@ -7,7 +7,7 @@ permalink: /ideation/fazioni/
 # Fazioni
 {:.no_toc}
 
-> **Documento esplorativo.** Registra il quadro delle fazioni del Delta di *Mediterranean Atomic Tales*, così come proposto e precisato dall'utente. Lo stato complessivo è **Candidato**: il quadro è dettagliato e coerente, ma non è ancora una decisione formale sulla direzione creativa né un canone chiuso. Le sedi e i concetti già approvati restano in [Esplorazioni — § 2.4]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#sedi-fazioni).
+> **Documento esplorativo.** Registra il quadro delle fazioni del Delta di *Mediterranean Atomic Tales*, così come proposto e precisato dall'utente. La **direzione creativa portante** — Direzione A, "Il Delta conteso", egemonia dinamica guidata dal giocatore — è **Approvata** (vedi [Esplorazioni — § 2.7]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#direzione)). Lo stato del quadro delle fazioni è invece **Candidato**: è dettagliato e coerente, ma non è ancora un canone chiuso. Le sedi e i concetti già approvati restano in [Esplorazioni — § 2.4]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#sedi-fazioni). **Bologna, Ferrara e i predoni non sono fazioni del Delta:** sono potenze esterne e briganti, descritti in [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#bologna-ferrara).
 
 ## Indice
 {:.no_toc}
@@ -18,6 +18,7 @@ permalink: /ideation/fazioni/
 ## Stato e avvertenze
 
 - **Sedi e concetti di base:** Approvati (vedi [Esplorazioni — § 2.4]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#sedi-fazioni)).
+- **Direzione portante:** Approvata — Direzione A, "Il Delta conteso" (egemonia dinamica guidata dal giocatore). Il quadro delle fazioni di questo documento resta **Candidato**.
 - **Identità, gerarchie, risorse e rapporti tra fazioni:** Candidati (proposta dell'utente, registrata in questo documento).
 - **Vie all'egemonia, correnti interne e nodi critici:** Esplorativi, salvo diversa indicazione; sono proposte di lavoro da discutere.
 - **"Fremen"** è un'etichetta di lavoro derivata da *Dune*: non è utilizzabile nel prodotto finale. Anche **"sietch"** è solo un riferimento di lavoro.
@@ -186,6 +187,25 @@ Il Delta non è un semplice campo di battaglia per gli eliobionti: è una **cate
   - tensione morale: la purezza può diventare giudizio contro i propri stessi membri.
 - **Nodo aperto — tute distillanti:** le tute distillanti sono il segno più riconoscibile di *Dune*. Servono a limitare ambientalmente la libera circolazione nel Deserto Adriatico, altrimenti l'equilibrio tattico non regge; ma vanno sostituite o rielaborate per evitare il reskin. Tra le alternative esplorative: scafandri da fondale riadattati, maschere e occhiali contro salsedine e quarzo, mantelli termici, cisterne e punti di condensa, conoscenza delle rotte e dei tempi. Il sapere del deserto resterebbe il vero monopolio di Fremen e Porto Corsini.
 
+## Potenze esterne e predoni
+
+Stato: **Approvato** come quadro generale; dettagli di lore **aperti** e rinviati a DLC o capitoli successivi. Il dettaglio completo è in [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#bologna-ferrara).
+
+### Bologna e Ferrara
+
+- Non sono fazioni del Delta e non rientrano tra i sette soggetti. Sono due città-stato potenti dell'entroterra, in **guerra fredda** tra loro (nessun attacco aperto, spionaggio), interessate alla costa e agli eliobionti puri.
+- **Bologna:** oligarchia accademica incentrata sull'università, percepita dalla popolazione come autorità benevola; ricerca di base e pura; produce sintetici di basso livello percepiti all'esterno come robot. È la città che ha creato il protagonista, prototipo sintetico segreto.
+- **Ferrara:** il **Ducato** (riferimento all'antico ducato estense), oligarchia che controlla anche l'accademia; ricerca applicata e militare; possiede robot e il **teletrasporto** segreto.
+- **Perché non conquistano il Delta:** deterrenza reciproca; paura dello scontro totale; il Delta non è una preda facile (anche perché Venezia e Ravenna, unite, sono più forti di una delle due città e potrebbero allearsi contro un aggressore esterno); un'alleanza tra Bologna e Ferrara sarebbe l'unico modo per una conquista aperta, ma è politicamente infattibile.
+- **Presenza in gioco:** solo due piccoli avamposti al margine ovest della mappa, visitabili prima dell'epilogo nel solo cortile dei mercanti; per il resto registrazioni, terminali, note e pochi personaggi. Devono restare sullo sfondo.
+- **Armi segrete:** Bologna — sintetici (il protagonista è il prototipo indistinguibile); Ferrara — teletrasporto tra stazioni fisse, 3–4 persone al massimo, almeno un giorno di ricarica, legato agli eliobionti puri. Nessuna delle due città conosce la tecnologia dell'altra.
+
+### Predoni
+
+- **Non sono una fazione:** sono briganti disperati spinti da fame, siccità e miseria.
+- Non sono ostili a prescindere come i predoni di *Fallout*: possono essere ostili, neutrali o amichevoli a seconda delle azioni del giocatore.
+- Sono una risorsa di intelligence informale (pettegolezzi, voci, piccoli commerci) e possono custodire tracce dell'agguato subito dal protagonista.
+
 ## Territorio, acqua e mobilità
 
 - Il clima è caldissimo e arido: servono tute distillanti o equipaggiamento equivalente.
@@ -217,7 +237,8 @@ Nessuna fazione è predestinata. Ogni fazione ha una via distinta, ma non tutte 
 - **L'egemonia personale è il finale più difficile** e passa necessariamente attraverso il finale di Porto Corsini: il giocatore ne diventa il capo e, da lì, l'egemone occulto del Delta. Il finale di Porto Corsini si biforca: egemonia di Porto Corsini con il giocatore come eminenza grigia, oppure egemonia personale con il giocatore come capo.
 - **La via del giocatore è lo specchio di quella di Ravenna.** Entrambi sfruttano la stessa frattura: i giovani ambiziosi di Porto Corsini, la cautela del capo, il timore di una reazione militare. Ravenna vuole installare un burattino; il giocatore può prendere il potere in prima persona, oppure lasciare che Ravenna faccia il lavoro sporco e poi subentrare.
 - **Il finale personale è anche una prova morale.** Porto Corsini è egualitaria e legata ai Fremen: un capo che diventa egemone occulto contraddice i valori della comunità che lo ha scelto. Il giocatore dovrà gestire il consenso, nascondere la propria ambizione e decidere cosa fare del legame con i Fremen. Il più difficile non deve diventare automaticamente il finale "giusto".
-- **Perché il giocatore è l'unico a poterlo rompere:** la risposta non può essere "perché è il prescelto". Deve essere posizionale: il giocatore è l'unico senza appartenenza fissa, capace di attraversare reti e confini, o l'unico che conosce un segreto che le fazioni non sanno usare. Chi è il giocatore all'inizio resta una domanda aperta.
+- **Chi è il giocatore all'inizio (Approvato):** un **sintetico prototipo di Bologna**, inviato come spia in missione esplorativa con la copertura di agente commerciale; dopo l'agguato dei predoni perde la memoria e si risveglia in un insediamento dei Fremen. Non sa di essere sintetico; nessuno nel Delta lo sa. Il dettaglio è in [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}).
+- **Perché il giocatore è l'unico a poterlo rompere:** la risposta non può essere "perché è il prescelto". Deve essere posizionale: è un estraneo senza lealtà locali, con un passato conteso, un corpo anomalo e un'origine esterna (Bologna), capace di attraversare reti e confini. La credibilità di questo ruolo resta da verificare.
 - **Rischi del modello:** mondo passivo in attesa del giocatore; onnipotenza senza costi; finali tutti uguali (per esempio "indebolisci X, installa un fantoccio, vinci"); fazioni ridotte a pedine. Servono traiettorie autonome, reazioni e contromosse, soglie leggibili e costi irreversibili.
 
 ## Filiera, energia e produzione
@@ -244,12 +265,15 @@ Nessuna fazione è predestinata. Ogni fazione ha una via distinta, ma non tutte 
 9. **SNAMRA e il nome.** SNAM è una società reale; SNAMRA è una trovata di narrazione ambientale (cartello eroso "SNAM RAVENNA"). Va verificato l'uso commerciale e valutato se storpiarlo ulteriormente.
 10. **Quattro mappe.** Mappa principale + Venezia + Ravenna + SNAMRA: è gestibile, ma è un costo di struttura da tenere presente.
 11. **Fazioni monolitiche.** Le alte gerarchie sono definite; le basse gerarchie e il popolo sono più fluide. Servono correnti interne per evitare il manicheismo e dare al giocatore appigli per l'influenza occulta.
-12. **Il ruolo del giocatore.** Resta da definire chi è il giocatore all'inizio, perché può muoversi tra le fazioni e perché è l'unico a poter rompere lo stallo. Lo stallo è un equilibrio statico o una guerra fredda erosiva? L'inazione è un finale a sé?
+12. **Il ruolo del giocatore.** L'identità di partenza è definita (sintetico prototipo di Bologna, spia con amnesia; [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %})). Restano da chiarire come la sua origine pesa sulle fazioni, perché governare o scegliere chi governa, e la credibilità del suo ruolo di unico catalizzatore. Lo stallo è un equilibrio statico o una guerra fredda erosiva? L'inazione è un finale a sé?
 13. **Lo stallo come scelta di design.** Se il mondo non si muove senza il giocatore, ogni sua azione pesa; ma le fazioni devono comunque avere piani e reazioni proprie, altrimenti il mondo sembra un'attesa forzata.
+14. **Bologna e Ferrara.** Non sono fazioni e devono restare ai margini; i dettagli di lore, la guerra fredda e il ruolo degli avamposti sono rinviati a DLC o capitoli successivi. Va verificato che la loro presenza non rubi centralità al Delta.
+15. **Predoni.** Devono restare briganti disperati, non una fazione né ostili per definizione; il loro valore sta nell'ambiguità, nei piccoli commerci e nelle informazioni.
 
 ## Riferimenti interni
 
 - [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) — decisioni approvate, proposte esplorative, criticità.
+- [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}) — apertura nel deserto, protagonista, Bologna e Ferrara, predoni, rivelazione e fine.
 - [Idee]({{ site.baseurl }}{% link ideation/IDEAS.md %}) — idee generali con stato.
 - [Possibili direzioni]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}) — direzioni creative a confronto.
 - [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %}) — domande irrisolte e domande chiuse di recente.

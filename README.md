@@ -16,7 +16,8 @@ La documentazione è pubblicata sul sito GitHub Pages: <https://villo001.github.
 
 - [Indice della sezione Ideazione](https://villo001.github.io/MAT-TSL-brainstorming/ideation/)
 - [Esplorazioni](https://villo001.github.io/MAT-TSL-brainstorming/ideation/esplorazioni/) — decisioni approvate, contesto reale, proposte non consolidate, criticità, fonti.
-- [Fazioni](https://villo001.github.io/MAT-TSL-brainstorming/ideation/fazioni/) — quadro delle fazioni, vie all'egemonia e ruolo del giocatore.
+- [Fazioni](https://villo001.github.io/MAT-TSL-brainstorming/ideation/fazioni/) — quadro delle fazioni, potenze esterne, vie all'egemonia e ruolo del giocatore.
+- [Protagonista, apertura e origini](https://villo001.github.io/MAT-TSL-brainstorming/ideation/protagonista/) — apertura nel deserto, identità del protagonista, Bologna e Ferrara, armi segrete, rivelazione, epilogo e avamposti.
 - [Idee](https://villo001.github.io/MAT-TSL-brainstorming/ideation/idee/) — idee generali ancora da esplorare, con stato.
 - [Possibili direzioni](https://villo001.github.io/MAT-TSL-brainstorming/ideation/direzioni/) — direzioni creative confrontate qualitativamente.
 - [Questioni aperte](https://villo001.github.io/MAT-TSL-brainstorming/ideation/domande/) — domande irrisolte e decisioni recenti.

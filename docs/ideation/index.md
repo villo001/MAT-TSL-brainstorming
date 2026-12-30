@@ -18,7 +18,8 @@ permalink: /ideation/
 ## Documenti
 
 - [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) — il documento principale: punto di partenza, decisioni approvate, contesto reale, proposte esplorative, criticità, fonti.
-- [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) — quadro dettagliato delle fazioni, delle vie all'egemonia e del ruolo del giocatore.
+- [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) — quadro dettagliato delle fazioni, potenze esterne e predoni, vie all'egemonia e ruolo del giocatore.
+- [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}) — apertura nel deserto, identità del protagonista, Bologna e Ferrara, armi segrete, rivelazione, epilogo e avamposti.
 - [Idee]({{ site.baseurl }}{% link ideation/IDEAS.md %}) — idee generali ancora da esplorare, con stato.
 - [Possibili direzioni]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}) — direzioni creative confrontate qualitativamente.
 - [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %}) — domande irrisolte e domande chiuse di recente.

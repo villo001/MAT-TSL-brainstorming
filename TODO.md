@@ -11,23 +11,31 @@ Scaletta operativa della fase **Ideation / Discovery**. Elenca cosa approfondire
 
 ## 1. Direzione creativa ed esperienza del giocatore
 
-- [ ] **1.1** Confrontare la versione revisionata di A (egemonia dinamica), B, C, D e almeno due combinazioni possibili (per esempio A+C, A+D), con criteri qualitativi espliciti.
-- [ ] **1.2** Scegliere la direzione portante, o la combinazione, come *Preferita* e poi eventualmente *Approvata*.
+- [ ] **1.1** Confrontare la versione revisionata di A (egemonia dinamica), B, C, D e almeno due combinazioni possibili (per esempio A+C, A+D), con criteri qualitativi espliciti. *(A+D esplorata e scelta come "D apertura, A sviluppo"; A+C non ancora esplorata.)*
+- [x] **1.2** Scegliere la direzione portante, o la combinazione, come *Preferita* e poi eventualmente *Approvata*. *(Direzione A — "Il Delta conteso" approvata come direzione portante; il quadro dettagliato delle fazioni resta Candidato.)*
 - [ ] **1.3** Scrivere una sintesi di mezza pagina: promessa dell'esperienza, 3 pilastri, 3 anti-pilastri, incluso il modello di egemonia dinamica (qualsiasi fazione può dominare; giocatore kingmaker, eminenza grigia o egemone personale; stallo per inazione).
 - [ ] **1.4** Verificare la coerenza tra direzione scelta, mappa, fazioni e bioelettricità; in particolare le quattro mappe e la ripartizione SNAMRA/Porto Garibaldi.
-- [ ] **1.5** Registrare la decisione in `EXPLORATIONS.md` e aggiornare `POSSIBLE_DIRECTIONS.md` e `OPEN_QUESTIONS.md`.
+- [x] **1.5** Registrare la decisione in `EXPLORATIONS.md` e aggiornare `POSSIBLE_DIRECTIONS.md` e `OPEN_QUESTIONS.md`. *(Fatto: § 2.7 di `EXPLORATIONS.md`, stato della Direzione A, domanda chiusa in `OPEN_QUESTIONS.md`.)*
 
 ## 2. Ruolo del giocatore, apertura e struttura
 
-- [ ] **2.1** Elaborare 3–4 schizzi di ruolo ed esperienza (per esempio viandante, cercatore d'acqua, artigiano, inviato di una fazione, kingmaker, eminenza grigia, egemone personale).
-- [ ] **2.2** Confrontarli su aggancio narrativo, libertà, compatibilità con la mappa 4 × 4 km, rapporto con le fazioni e motivazione a esplorare.
-- [ ] **2.3** Scegliere ruolo del protagonista, situazione iniziale e domanda/obiettivo che lo spinge ad agire.
+- [x] **2.1** Elaborare 3–4 schizzi di ruolo ed esperienza (per esempio viandante, cercatore d'acqua, artigiano, inviato di una fazione, kingmaker, eminenza grigia, egemone personale). *(Superato dalla scelta diretta dell'utente: sintetico prototipo di Bologna, spia con amnesia, risvegliato nel deserto.)*
+- [x] **2.2** Confrontarli su aggancio narrativo, libertà, compatibilità con la mappa 4 × 4 km, rapporto con le fazioni e motivazione a esplorare. *(Superato dalla scelta diretta; documentato in `PROTAGONIST.md`.)*
+- [x] **2.3** Scegliere ruolo del protagonista, situazione iniziale e domanda/obiettivo che lo spinge ad agire. *(Fatto: sintetico prototipo di Bologna, spia con copertura commerciale, amnesia dopo l'agguato; si risveglia in un insediamento dei Fremen; vuole capire chi è. Dettagli in `PROTAGONIST.md`.)*
 - [ ] **2.4** Definire a livello concettuale le attività principali e il ritmo (esplorazione, commercio, crafting, combattimento, diplomazia), senza specifiche di sistema.
 - [ ] **2.5** Chiarire cosa spinge il giocatore a spostarsi tra delta, deserto, Venezia, Ravenna e SNAMRA.
-- [ ] **2.6** Aggiornare `EXPLORATIONS.md`, `IDEAS.md` e `OPEN_QUESTIONS.md`.
-- [ ] **2.7** Chiarire perché il giocatore è l'unico a poter rompere lo stallo: posizione, mobilità, accesso a reti o segreti; evitare il "prescelto".
+- [x] **2.6** Aggiornare `EXPLORATIONS.md`, `IDEAS.md` e `OPEN_QUESTIONS.md`. *(Fatto; aggiunto anche `PROTAGONIST.md`.)*
+- [x] **2.7** Chiarire perché il giocatore è l'unico a poter rompere lo stallo: posizione, mobilità, accesso a reti o segreti; evitare il "prescelto". *(Base posizionale definita: estraneo senza lealtà locali, passato conteso, corpo anomalo, origine esterna; credibilità da verificare.)*
 - [ ] **2.8** Decidere se lo stallo è un equilibrio statico o una guerra fredda erosiva e se l'inazione è un finale a sé.
-- [ ] **2.9** Definire la motivazione del giocatore a governare o a decidere chi governa.
+- [ ] **2.9** Definire la motivazione del giocatore a governare o a decidere chi governa. *(Motivazione iniziale definita: capire chi è; resta aperto perché entrare nel gioco di potere e perché scegliere chi governa.)*
+- [ ] **2.10** Precisare composizione, copertura, superstiti del gruppo di Bologna e cosa sanno i predoni dell'agguato.
+- [ ] **2.11** Definire la scena della rivelazione (dove, quando, chi la comunica) e gli indizi che la preparano; chiarire le crepe interne di Bologna e l'accoglienza di Ferrara.
+- [ ] **2.12** Dettagliare la parola d'ordine dell'avamposto di Bologna e il sistema di comunicazione dell'avamposto di Ferrara.
+- [ ] **2.13** Decidere come segnalare la soglia degli avamposti e se mostrare un breve epilogo distinto per Bologna e Ferrara.
+- [ ] **2.14** Decidere HUD, percezione potenziata ed eventuale reboot; scegliere un nome in-world per i sintetici; evitare VATS e nomi di Fallout.
+- [ ] **2.15** Calibrare i limiti del corpo sintetico perché la sopravvivenza nel deserto resti significativa.
+- [ ] **2.16** Decidere se e come i companion commentano la rivelazione e la fedeltà.
+- [ ] **2.17** Approfondire Bologna e Ferrara solo quanto basta per il gioco base, rinviando il resto a DLC o capitoli successivi.
 
 ## 3. Storia e mondo: 2077–2287
 
