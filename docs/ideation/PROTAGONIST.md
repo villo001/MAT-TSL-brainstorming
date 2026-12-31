@@ -22,7 +22,7 @@ permalink: /ideation/protagonista/
 | Struttura A + D | D come apertura, A come sviluppo | **Approvata** come struttura dell'apertura (scelta dell'utente); D resta **Esplorativa** come direzione autonoma |
 | Apertura nel deserto | Risveglio in un insediamento dei Fremen, amnesia, agguato, clan diviso, tutorial, uscita verso il Delta | **Approvata**; dettagli di scena e missione da precisare |
 | Identità del protagonista | Sintetico prototipo di Bologna, spia in missione, inconsapevole della propria natura; sistema di sopravvivenza e stand-by | **Approvata**; dettagli tecnici e narrativi aperti |
-| Motivazione | Motore a strati: ricerca delle origini, debito con i Fremen, costruzione di sé, resa dei conti con Bologna e Ferrara | **Approvata** come impianto; diplomatici informati e parole d'ordine esplorativi |
+| Motivazione | Motore a strati: ricerca delle origini, debito con i Fremen, costruzione di sé, resa dei conti con Bologna e Ferrara | **Approvata** come impianto; quadro dei diplomatici informati **Approvato**; parole d'ordine e segnali preconcordati esplorativi |
 | Predoni | Briganti disperati, non una fazione, non automaticamente ostili | **Approvati**; dettagli aperti |
 | Bologna e Ferrara | Due potenze occidentali in guerra fredda, funzione di sfondo, due avamposti al margine ovest | **Approvate** come quadro generale; dettagli di lore rinviati a DLC o capitoli successivi |
 | Armi segrete | Bologna: sintetici (il protagonista è un prototipo); Ferrara: teletrasporto | **Approvate** come assegnazione e caratteristiche descritte; dettagli tecnici aperti |
@@ -46,7 +46,7 @@ La combinazione scelta tra **Direzione A — "Il Delta conteso"** e **Direzione 
 ### La situazione iniziale
 
 - Il giocatore **si sveglia in un insediamento dei Fremen** (nome di lavoro: "sietch") **senza alcuna memoria**. L'amnesia è totale ed è causata dal trauma subito durante l'agguato.
-- I Fremen lo hanno trovato **vivo e svenuto** sul luogo di un **agguato dei predoni a una carovana**. Era praticamente nudo, ferito e privato di tutto.
+- I Fremen lo hanno trovato **vivo e svenuto** sul luogo di un **agguato dei predoni a un piccolo gruppo di cinque bolognesi** (il protagonista e quattro compagni), con copertura commerciale. Era praticamente nudo, ferito e privato di tutto.
 - Sono passati **più giorni**: gli altri cadaveri sono rinsecchiti, lui no. È questo il mistero che spinge i Fremen a non abbandonarlo.
 - Il protagonista ricorda come si parla, come si cammina, come si accende un fuoco e le altre competenze di base, ma non chi è, da dove viene né cosa faceva prima.
 - In questa fase il giocatore è **un oggetto di studio, non un ospite venerato**: non è "il prescelto" e non diventa "uno di noi". È un'anomalia da capire.
@@ -55,7 +55,7 @@ La combinazione scelta tra **Direzione A — "Il Delta conteso"** e **Direzione 
 
 Il tipo di amnesia scelto è l'**identità contesa**:
 
-- **Verità nascosta.** Il protagonista è un sintetico prototipo di Bologna, inviato come spia in una missione di esplorazione. La verità esiste, ma all'inizio non è accessibile né al giocatore né al personaggio, e **nessuno nel Delta sa che esiste un puzzle da ricomporre**.
+- **Verità nascosta.** Il protagonista è un sintetico prototipo di Bologna, inviato come spia in una missione di esplorazione. La verità esiste, ma all'inizio non è accessibile né al giocatore né al personaggio, e **nessuno nel Delta sa che esiste un puzzle da ricomporre**, tranne i due ambasciatori bolognesi informati (vedi «Chi sa cosa»).
 - **Memoria cancellata.** Il trauma ha cancellato la memoria episodica; la sua copertura e le poche persone che lo avevano conosciuto non bastano a dirgli chi è.
 - **Versioni in conflitto.** Le poche persone che lo ricordano, i predoni, i documenti e gli indizi sul corpo possono offrire letture diverse: vittima, agente commerciale, spia, pedina, anomalia. Nessuna fazione è depositaria di frammenti della verità sintetica: le tracce sono inerte e sparse. Il giocatore sceglie a chi credere, cosa accettare e cosa diventare.
 - **Il mistero non è fine a sé stesso.** L'amnesia serve a liberare il giocatore nella costruzione del ruolo, ma anche a renderlo un estraneo senza legami locali: perfetto per muoversi tra fazioni che non si fidano l'una dell'altra.
@@ -99,7 +99,7 @@ Il motivo principale è **capire chi è**:
 
 Le motivazioni sono organizzate a **strati** (impianto approvato; dettaglio in [Esplorazioni — § 2.10]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#motivazioni)):
 
-1. **Ricerca delle origini.** «Chi sono?» è il motore dichiarato; la verità su di sé passa in parte da favori, accordi e accessi nel Delta. È un mistero diverso dal puzzle nascosto della natura sintetica, che nessuno sa di custodire.
+1. **Ricerca delle origini.** «Chi sono?» è il motore dichiarato; la verità su di sé passa in parte da favori, accordi e accessi nel Delta. È un mistero diverso dal puzzle nascosto della natura sintetica, che nessuno nel Delta sa di custodire tranne i due ambasciatori bolognesi informati.
 2. **Debito con i Fremen.** Lo hanno salvato e lui li conosce da dentro; un egemone ostile sarebbe una condanna per loro.
 3. **Costruzione di sé.** Senza memoria, passato e legami locali, può diventare chi vuole: il potere come modo di darsi un'identità. È la base dell'egemonia personale.
 4. **Resa dei conti con Bologna e Ferrara.** Dopo la rivelazione, la domanda diventa «di chi sono?» e porta agli avamposti come vera fine.
@@ -109,18 +109,18 @@ Non sono fasi rigide: il primo apre il gioco, il secondo lega le scelte a person
 ### La spedizione, la copertura e l'agguato
 
 - Prima dell'agguato il protagonista era una **spia di Bologna** in una missione esplorativa: capire la portata dell'uso degli **eliobionti puri** e delle relative tecnologie sulla costa, con l'eventuale prospettiva di un piano per il controllo militare della costa.
-- Viaggiava in un **piccolo gruppo** che cercava di contattare i Fremen; il gruppo è incappato nell'agguato dei predoni.
+- Viaggiava in un **piccolo gruppo di cinque bolognesi** (il protagonista e quattro compagni), con copertura commerciale, che cercava di contattare i Fremen; il gruppo è incappato nell'agguato dei predoni.
 - La copertura era quella di un **agente commerciale di Bologna** in esplorazione per valutare l'apertura di canali commerciali. La copertura è plausibile perché Bologna non ha canali commerciali diretti nel Delta: in mezzo c'è Ferrara.
 - Le poche persone del Delta che lo avevano conosciuto, ora che si presenta in maniera diversa, o si sono dimenticate di lui oppure lo ricordano come un agente commerciale di Bologna.
-- Restano da precisare: composizione del gruppo, eventuali altri superstiti, cosa i predoni sanno e cosa hanno preso, chi ha ordinato la missione e quanto se ne sapeva a Bologna.
+- Restano da precisare: se i quattro compagni siano tutti morti (e siano gli altri cadaveri rinsecchiti) o se qualcuno sia stato catturato; cosa i predoni sanno e cosa hanno preso; chi ha ordinato la missione e quanto se ne sapeva a Bologna.
 
-#### Chi sa cosa (ipotesi esplorative)
+#### Chi sa cosa (quadro approvato; parole d'ordine esplorative)
 
-- **Livello pubblico:** chi lo ricorda conosce solo la copertura di agente commerciale di Bologna in esplorazione per valutare una rotta commerciale. Per tutti gli altri è uno sconosciuto.
-- **Primo livello segreto:** la missione era in realtà sotto copertura, per valutare le possibilità di intervento di Bologna nel Delta. Lo sanno forse una o due persone legate a Bologna per ragioni diverse.
-- **Possibile conoscenza della natura sintetica:** uno o due diplomatici di alto rango nell'**Esarcato** e a **Venezia** potrebbero saperlo, ma non se ne parla: il protagonista non fa nulla per entrare in quel discorso e loro attendono segnali preconcordati (ipotesi di parole d'ordine). L'amnesia può essere scambiata per una forma di copertura.
-- **Perché solo Esarcato e Venezia (ipotesi):** sono gli unici interlocutori diplomatici raggiungibili, perché Ferrara fa da schermo e verso le altre fazioni Bologna non ha ancora stabilito contatti.
-- Questi dettagli sono **esplorativi**, non ancora approvati; il principio approvato è che nessuno nel Delta sa che esiste un puzzle sulla sua identità sintetica (Fremen e Abbazia compresi).
+- **Livello pubblico (copertura):** missione commerciale esplorativa. È la versione creduta dal resto delle delegazioni; per tutti gli altri è uno sconosciuto.
+- **Livello recon/sigint:** alcuni altri diplomatici bolognesi a **Ravenna** e **Venezia** conoscono il livello ricognitivo, per valutare un intervento militare nel Delta.
+- **Livello riservato (natura sintetica e vero scopo):** solo l'**ambasciatore bolognese a Ravenna** e quello a **Venezia** conoscono la natura sintetica del protagonista e il vero scopo della missione (test operativo del sintetico). Non se ne parla: il protagonista non fa nulla per entrare in quel discorso e loro attendono segnali preconcordati (**parole d'ordine**, ancora esplorative). L'amnesia può essere scambiata per una forma di copertura.
+- **Contatti di Bologna (Approvato):** contatti consolidati con l'**Esarcato** e la **Serenissima**, con ambasciatori stabili presso entrambi. **Nessun contatto diretto** con Porto Corsini, Porto Garibaldi, Abbazia e Fremen, perché Ferrara è frapposta.
+- Il quadro dei livelli e dei contatti è **Approvato**; restano **esplorativi** parole d'ordine e segnali preconcordati, e come l'amnesia venga interpretata da chi dovrebbe riconoscere il protagonista.
 
 ## Il protagonista
 {#protagonista}
@@ -132,7 +132,7 @@ Non sono fasi rigide: il primo apre il gioco, il secondo lega le scelte a person
 - Bologna possiede già **sintetici di basso livello**, la cui esistenza è risaputa; all'esterno vengono percepiti come robot, alla stregua dei robot di Ferrara, non come esseri con un principio di funzionamento diverso.
 - Il protagonista è un **segreto**: pochissime persone a Bologna sanno della sua esistenza e della sua natura. La missione sul Delta era anche un **test operativo** delle sue capacità.
 - Il corpo è progettato per affrontare condizioni peggiori di quelle umane. Dopo il trauma dell'agguato, il sistema è entrato in una sorta di **stand-by** che ha permesso la sopravvivenza per giorni nel deserto; il trauma ha causato anche l'amnesia totale.
-- **Nessuno nel Delta può saperlo**: né i Fremen né l'Abbazia né le fazioni locali. Viene percepito come una persona. Resta **esplorativa** l'eventuale eccezione di uno o due diplomatici di alto rango a Venezia e nell'Esarcato (vedi «Chi sa cosa»). La domanda "cosa penserebbe l'Abbazia dell'anima di un sintetico?" resta sullo sfondo e non è centrale nel gioco base.
+- **Nessuno nel Delta lo sa**: né i Fremen, né l'Abbazia, né le fazioni locali. L'unica eccezione sono i due ambasciatori bolognesi, uno a Ravenna e uno a Venezia, che conoscono la sua natura sintetica e il vero scopo della missione (vedi «Chi sa cosa»). Viene percepito come una persona. La domanda "cosa penserebbe l'Abbazia dell'anima di un sintetico?" resta sullo sfondo e non è centrale nel gioco base.
 
 ### Perché non è un reskin di Fallout
 
@@ -165,7 +165,7 @@ L'utente ha citato queste possibilità come **eventuali** implicazioni del corpo
 
 ### Posizione e funzione
 
-- **Non sono fazioni del gioco** e non rientrano tra i sette soggetti del Delta. Sono due città-stato potenti dell'entroterra, in guerra fredda tra loro.
+- **Non sono fazioni del gioco** e non rientrano tra i sette soggetti del Delta. Sono due città-stato potenti della **terraferma**, in guerra fredda tra loro.
 - Nella mappa compaiono solo con **due piccoli avamposti al margine ovest** della mappa principale: uno di Bologna, uno di Ferrara. Non ci sono mappe dedicate né questline complete nel gioco base.
 - La loro presenza deve **solo trasparire**, attraverso registrazioni audio, voci di terminali, note, pochi personaggi e la storia personale del protagonista. Serve a dare spessore al mondo e un retroterra all'apertura; il grosso dei dettagli è rinviato a DLC o capitoli successivi.
 - Entrambe sono società civili con popolazione, università, industria e vita quotidiana: non laboratori astratti né due "città-tech" indistinte.
@@ -188,11 +188,12 @@ L'utente ha citato queste possibilità come **eventuali** implicazioni del corpo
 ### La guerra fredda
 
 - Tra Bologna e Ferrara c'è **guerra fredda**: nessun attacco aperto, ma spionaggio e missioni sotto copertura.
+- **Bologna** ha contatti consolidati con l'**Esarcato** e la **Serenissima**, con ambasciatori stabili presso entrambi; **non** ha contatti diretti con Porto Corsini, Porto Garibaldi, Abbazia e Fremen, perché Ferrara è frapposta.
 - Entrambe sono militarmente potenti e interessate alla costa e agli eliobionti puri, ma **non possono conquistare il Delta**:
   1. **deterrenza reciproca:** una spedizione lascerebbe scoperta la città verso l'altra;
   2. **paura dello scontro totale:** una mossa palese romperebbe l'equilibrio e rischierebbe la guerra aperta;
   3. **il Delta non è una preda facile**, almeno finché non si riesce ad allearsi con una delle fazioni locali;
-  4. **Venezia e Ravenna**, pur militarmente meno potenti di una delle due città, unite valgono più di una di esse. Sono regimi pragmatici senza contrasti reali tra loro: di fronte a un aggressore esterno, un'alleanza militare non è campata in aria;
+  4. **Venezia e Ravenna**, pur militarmente meno potenti di una delle due città, sono le due potenze regionali di pari grado e sono **rivali**: Venezia controlla il commercio nel Triveneto, con i Balcani e nella pianura padana; l'Esarcato controlla territorialmente la Romagna e le rotte verso il centro Italia. L'Esarcato vuole le vetrerie e le rotte commerciali di Venezia; Venezia vuole le ceramiche e le rotte dell'Esarcato. Non confinano e sono separate dal cuscinetto Porto Garibaldi–Abbazia: una guerra aperta tra loro favorirebbe Porto Garibaldi. Di fronte a un aggressore esterno, però, un'alleanza militare difensiva fra gli attori del Delta è plausibile;
   5. l'unico modo per Bologna o Ferrara di condurre una campagna militare aperta sarebbe **allearsi tra loro**, cosa politicamente infattibile.
 - Ne segue che la costa resta un cuscinetto conteso: le due città mandano spie, finanziano e intrigano, ma non marciano. Questa è anche la cornice che spiega lo stallo del Delta.
 - **Nessuna delle due conosce la tecnologia dell'altra:** pochissime persone all'interno di ciascuna città sanno dell'esistenza dell'arma segreta corrispondente.
@@ -207,7 +208,7 @@ L'utente ha citato queste possibilità come **eventuali** implicazioni del corpo
 
 - Entrambe sono **segreto militare**; pochissime persone all'interno di ciascuna città ne sono a conoscenza.
 - Il teletrasporto **non è una scorciatoia di trama**: è un'infrastruttura pesante, rigida e vulnerabile. Il legame con gli eliobionti puri lo collega alla filiera e alla spedizione del protagonista.
-- Il **teletrasporto di Ferrara** è distinto dal "trasporto rapido" che collega Chioggia a Venezia e Ravenna a Porto Corsini o SNAMRA (vedi [Esplorazioni — § 4.5]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %})). Sono due cose diverse da non confondere.
+- Il **teletrasporto di Ferrara** è distinto dalle **transizioni tra le mappe** (già "trasporto rapido") che collegano Chioggia a Venezia, Porto Corsini/SNAMRA a Ravenna e Porto Corsini/Ravenna a SNAMRA (vedi [Esplorazioni — § 4.5]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %})). Sono due cose diverse da non confondere: le transizioni sono semplici passaggi di gioco, non una tecnologia in-world.
 - Restano aperti: consumo e modalità di ricarica, requisiti di coordinate e impianto, chi controlla le stazioni, come si difendono, e quanto il teletrasporto possa entrare in scena nel gioco base.
 
 ## Rivelazione, epilogo e post-game
@@ -242,6 +243,8 @@ La tensione può essere rafforzata dai commenti di un compagno (ipotesi **Candid
 ### Gli avamposti e la soglia finale
 
 - Al margine ovest della mappa ci sono **due piccoli avamposti**, uno di **Bologna** e uno di **Ferrara**.
+- **Avamposto di Bologna:** un piccolo campo all'angolo sudovest della mappa, gestito da alcuni umani e da vari sintetici di prima generazione, scambiati per robot.
+- **Avamposto di Ferrara:** una vecchia stazione di pompaggio eliobiontico in territorio dell'Abbazia, all'incirca alla stessa altezza dell'Abbazia; i ferraresi vi hanno installato di nascosto la stazione ricevente del teletrasporto.
 - **Prima dell'epilogo** gli avamposti si possono visitare **solo nel cortile con i mercanti**: una zona esterna di scambio, non un accesso alla struttura.
 - Per effetto della **rotazione degli effettivi**, la guarnigione cambia continuamente e **nessuno degli avamposti conosce il protagonista**: non viene riconosciuto, non ha contatti diretti all'interno.
 - **Avamposto di Bologna:** per entrare serve una **parola d'ordine**.
@@ -253,7 +256,7 @@ La tensione può essere rafforzata dai commenti di un compagno (ipotesi **Candid
 
 ## Nodi aperti e criticità
 
-1. **Dettagli dell'agguato.** Composizione del gruppo, copertura esatta, eventuali superstiti, cosa i predoni sanno e hanno preso, chi a Bologna ha ordinato la missione.
+1. **Dettagli dell'agguato.** Il gruppo era composto da cinque bolognesi (il protagonista e quattro compagni) con copertura commerciale. Restano aperti: se i quattro compagni siano tutti morti (e siano gli altri cadaveri rinsecchiti) o se qualcuno sia stato catturato; cosa i predoni sanno e hanno preso; chi a Bologna ha ordinato la missione.
 2. **La scena della rivelazione.** Chi la comunica, dove, quando, come si lega all'epilogo; quali indizi la preparano e come evitare che sia eludibile.
 3. **La crepa interna di Bologna.** Chi protegge il prototipo e chi lo considera un test sacrificabile; da dove nasce l'astio verso Bologna.
 4. **L'accoglienza di Ferrara.** Un prototipo sintetico di Bologna per Ferrara è un'opportunità, una minaccia o un oggetto di studio? Ferrara non conosce i sintetici avanzati di Bologna.
@@ -269,7 +272,7 @@ La tensione può essere rafforzata dai commenti di un compagno (ipotesi **Candid
 14. **Autoconclusività e saga.** Se l'ingresso nell'avamposto apre DLC e capitoli futuri, il gioco base deve restare soddisfacente anche senza di essi; la rivelazione prima dell'epilogo aiuta, ma la soglia finale va dosata.
 15. **Perché il protagonista è l'unico a rompere lo stallo.** La sua posizione (estraneo senza lealtà locali, con un passato conteso e un corpo anomalo) è una base migliore del "prescelto", ma la credibilità va verificata.
 16. **Etichette di lavoro.** "Fremen", "sietch", "sintetico" e "VATS" non sono utilizzabili nel prodotto finale; servono nomi originali e verificati.
-17. **Diplomatici informati e parole d'ordine.** Chi sono, quanto sanno davvero, come si comportano e se esistono segnali preconcordati (parole d'ordine) presso l'Esarcato e Venezia; come l'amnesia viene interpretata da chi dovrebbe riconoscere il protagonista. Ipotesi esplorative, non ancora approvate.
+17. **Parole d'ordine e segnali preconcordati.** Il quadro dei diplomatici informati è approvato (due ambasciatori bolognesi, uno a Ravenna e uno a Venezia; contatti consolidati con Esarcato e Serenissima; nessun contatto diretto con le altre fazioni). Restano esplorativi come funzionano parole d'ordine e segnali preconcordati, come si comportano i diplomatici e come l'amnesia viene interpretata da chi dovrebbe riconoscere il protagonista.
 
 ## Riferimenti interni
 

@@ -23,13 +23,13 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 
 ### Bioelettricità ed eliobionti
 
-- **Stato:** Candidata.
-- **Idea:** microorganismi mutati scoperti sui fondali emersi dell'Adriatico, capaci di produrre elettricità dalla luce solare; scoperta di Ferrara e Bologna con i tecnici SNAM/ANIC di Ravenna, dopo il fallimento di Neo Atlantropa e prima del 2077.
+- **Stato:** Approvata (i nomi in-world dei dispositivi restano da confermare).
+- **Idea:** microorganismi mutati scoperti sui fondali emersi dell'Adriatico, capaci di produrre elettricità dalla luce solare; scoperta di Ferrara e Bologna con i tecnici SNAM/ANIC di Ravenna nel 2061–2063 circa, dopo il fallimento di Neo Atlantropa (2060) e prima del 2077.
 - **Vedi:** [Esplorazioni — § 4.6]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#bioelettricita).
 
 ### Nuclei, celle e pannelli eliobiontici
 
-- **Stato:** Candidata.
+- **Stato:** Candidata (nomi e specifiche; la tecnologia di base è approvata).
 - **Idea:** nuclei ricaricabili al sole, celle usa-e-getta per armi ad energia (la scarica uccide i microorganismi), pannelli che producono elettricità e ricaricano i nuclei.
 - **Vedi:** [Esplorazioni — § 4.6]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#bioelettricita).
 
@@ -45,11 +45,11 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 - **Idea:** SNAMRA raffina eliobionti e produce chimica, farmaci, sostanze e droghe su scala industriale; Porto Garibaldi produce manufatti (nuclei, celle, esoscheletri, robot) negli impianti prebellici di alta qualità. SNAMRA è l'unica realtà off-grid; il resto della regione è alimentato dai campi di Comacchio.
 - **Vedi:** [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Esplorazioni — § 4.6]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#bioelettricita).
 
-### Il "trasporto rapido"
+### Transizioni tra le mappe (già "trasporto rapido")
 
-- **Stato:** Esplorativa.
-- **Idea:** collega Chioggia a Venezia (ipotesi: barca nel bacino interno inquinato, con dissolvenza) e Ravenna a Porto Corsini o SNAMRA; SNAMRA ha una mappa propria con accesso solo disarmati. Tecnologia pre-guerra o coeva, linea contesa, filtro di accesso alle mappe. Da non confondere con il **teletrasporto segreto di Ferrara** (vedi sotto), che è un'arma militare a stazioni fisse.
-- **Vedi:** [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Esplorazioni — § 4.5]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}).
+- **Stato:** Approvata come chiarimento: non è una tecnologia in-world.
+- **Idea:** semplici passaggi di gioco tra mappe. Venezia si raggiunge solo da Chioggia, con una barca nel bacino interno inquinato e dissolvenza/caricamento. Ravenna si raggiunge da Porto Corsini, da SNAMRA e da un varco all'estremo sud della mappa controllato dall'Esarcato; SNAMRA si raggiunge da Porto Corsini o da Ravenna, solo disarmati. Per Ravenna e SNAMRA si passa da una zona fra mura controllata da un corpo di guardia, con dissolvenza/caricamento. Da non confondere con il **teletrasporto segreto di Ferrara** (vedi sotto), che è un'arma militare a stazioni fisse.
+- **Vedi:** [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Esplorazioni — § 2.3 e § 4.5]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}).
 
 ## Mondo e società
 
@@ -61,13 +61,13 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 
 ### I clan del deserto
 
-- **Stato:** Approvata (concetto); identità da costruire (Aperta).
+- **Stato:** Concetto **Approvato** (esistenza, ruolo di coltivatori/raccoglitori, monopolio dei ceppi puri); profilo culturale **Candidato** ([Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %})); nome, cultura e riti originali **Aperti**.
 - **Idea:** discendenti di pescatori e portuali, agglomerati sotterranei, lessico marinaresco applicato al deserto, acqua sacra; unici a coltivare gli eliobionti in purezza.
-- **Vedi:** [Esplorazioni — § 4.3]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}).
+- **Vedi:** [Esplorazioni — § 4.3]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) e [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}).
 
 ### Le fazioni del Delta
 
-- **Stato:** Candidata (proposta dell'utente, da confermare come direzione).
+- **Stato:** Candidata come quadro complessivo (singole precisazioni approvate: autonomia di SNAMRA, tregua armata pubblica Venezia–Fremen, rivalità Venezia–Ravenna, accessi, contatti di Bologna).
 - **Idea:** sette soggetti intrecciati da una catena di dipendenze: Venezia (vetro, rotte, schiavi), Abbazia di Pomposa (medicina, semi, ceppi), Porto Garibaldi (campi di Comacchio, manufatti, esercito), Porto Corsini (rete occulta, deserto, SNAMRA), Ravenna/Esarcato Neobizantino (clero, mercenari, ceramica), clan del deserto/Fremen (deserto, acqua, ceppi puri, tute), SNAMRA (raffinazione, chimica, off-grid). La filiera degli eliobionti è una leva centrale, non l'unico motivo di conflitto.
 - **Vedi:** [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Esplorazioni — § 4.3]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}).
 
@@ -97,8 +97,8 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 
 ### SNAMRA e il cartello eroso
 
-- **Stato:** Candidata (proposta dell'utente).
-- **Idea:** il polo chimico ex SNAM/ANIC di Ravenna si chiama SNAMRA dal cartello prebellico "SNAM RAVENNA" eroso dal tempo. Non è una fazione: è un porto franco neutrale con mappa propria, controllato occultamente da Porto Corsini; raffina eliobionti, produce chimica e farmaci, ed è l'unica realtà off-grid grazie a generatori prebellici.
+- **Stato:** Candidata come nome e identità complessiva; **Approvati** autonomia di fatto (rete energetica propria, difese proprie impenetrabili, burocrazia propria), influenza occulta di Porto Corsini (ricatti, corruzione), accesso solo disarmati da Porto Corsini o Ravenna, mappa propria non esplorabile nella mappa principale.
+- **Idea:** il polo chimico ex SNAM/ANIC di Ravenna si chiama SNAMRA dal cartello prebellico "SNAM RAVENNA" eroso dal tempo. Non è una fazione: è un porto franco neutrale con mappa propria, formalmente di Ravenna ma di fatto autonomo e influenzato occultamente da Porto Corsini; raffina eliobionti, produce chimica e farmaci, ed è l'unica realtà off-grid grazie a generatori prebellici.
 - **Vedi:** [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Esplorazioni — § 4.6]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#bioelettricita).
 
 ### Tute distillanti e identità del deserto
@@ -130,7 +130,7 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 ### Risveglio nel deserto, amnesia e identità contesa
 
 - **Stato:** Approvata; dettagli di scena aperti.
-- **Idea:** il protagonista si sveglia in un insediamento dei Fremen senza memoria, trovato vivo e svenuto sul luogo di un agguato di predoni a una carovana. L'amnesia è totale, causata dal trauma, e il tipo scelto è l'**identità contesa**: una verità nascosta, una memoria cancellata e versioni diverse offerte da chi lo ricorda, predoni, documenti e indizi. Nessuno nel Delta sa che esiste un puzzle sulla sua identità sintetica. In questa fase non è "il prescelto" né "uno di noi": è un'anomalia da capire.
+- **Idea:** il protagonista si sveglia in un insediamento dei Fremen senza memoria, trovato vivo e svenuto sul luogo di un agguato di predoni a un piccolo gruppo di cinque bolognesi (lui e quattro compagni), con copertura commerciale. L'amnesia è totale, causata dal trauma, e il tipo scelto è l'**identità contesa**: una verità nascosta, una memoria cancellata e versioni diverse offerte da chi lo ricorda, predoni, documenti e indizi. Nessuno nel Delta sa che esiste un puzzle sulla sua identità sintetica, tranne i due ambasciatori bolognesi informati. In questa fase non è "il prescelto" né "uno di noi": è un'anomalia da capire.
 - **Vedi:** [Protagonista, apertura e origini — § L'apertura nel deserto]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#apertura).
 
 ### Perché i Fremen lo tengono in vita
@@ -153,14 +153,14 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 
 ### Motivazione del giocatore: motore a strati
 
-- **Stato:** Approvata come impianto; dettagli su diplomatici informati e parole d'ordine diplomatiche esplorativi.
-- **Idea:** la ricerca delle origini («chi sono?») è il motore dichiarato e apre le porte della politica; il debito con i Fremen lega le scelte a persone e luoghi; la costruzione di sé rende pensabile l'egemonia personale; la resa dei conti con Bologna e Ferrara rilegge tutto dopo la rivelazione. La verità sintetica è un puzzle diverso, che nessuno nel Delta sa di custodire: emerge piano piano da indizi sparsi. Possibile ipotesi esplorativa: uno o due diplomatici di alto rango nell'Esarcato e a Venezia conoscono il primo segreto o la natura sintetica e attendono parole d'ordine preconcordate; l'amnesia può essere scambiata per copertura.
+- **Stato:** Approvata come impianto; quadro dei diplomatici informati **Approvato**; parole d'ordine e segnali preconcordati esplorativi.
+- **Idea:** la ricerca delle origini («chi sono?») è il motore dichiarato e apre le porte della politica; il debito con i Fremen lega le scelte a persone e luoghi; la costruzione di sé rende pensabile l'egemonia personale; la resa dei conti con Bologna e Ferrara rilegge tutto dopo la rivelazione. La verità sintetica è un puzzle diverso, che nessuno nel Delta sa di custodire (eccezione: i due ambasciatori bolognesi informati): emerge piano piano da indizi sparsi. Livelli di conoscenza: copertura pubblica (missione commerciale esplorativa, creduta dalle delegazioni); livello recon/sigint (alcuni diplomatici bolognesi a Ravenna e Venezia); livello riservato (solo l'ambasciatore bolognese a Ravenna e quello a Venezia conoscono la natura sintetica e il vero scopo). Bologna ha contatti consolidati con Esarcato e Serenissima, ma non con Porto Corsini, Porto Garibaldi, Abbazia e Fremen perché Ferrara è frapposta. Parole d'ordine e segnali preconcordati restano esplorativi; l'amnesia può essere scambiata per copertura.
 - **Vedi:** [Esplorazioni — § 2.10]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#motivazioni) e [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#struttura).
 
 ### Bologna e Ferrara, potenze di sfondo
 
 - **Stato:** Approvate come quadro generale; dettagli di lore rinviati a DLC o capitoli successivi.
-- **Idea:** due città-stato dell'entroterra in guerra fredda fra loro, non fazioni del Delta. Bologna è un'oligarchia accademica (ricerca pura, università percepita come autorità benevola, sintetici di basso livello); Ferrara è un Ducato (ricerca applicata e militare, teletrasporto). In gioco compaiono solo con due piccoli avamposti al margine ovest e traspaiono da registrazioni, terminali, note e pochi personaggi. Non conquistano il Delta per deterrenza reciproca, paura dello scontro totale, difficoltà del Delta (con la possibile alleanza difensiva tra Venezia e Ravenna) e impossibilità politica di un'alleanza tra loro.
+- **Idea:** due città-stato della **terraferma** in guerra fredda fra loro, non fazioni del Delta. Bologna è un'oligarchia accademica (ricerca pura, università percepita come autorità benevola, sintetici di basso livello) e ha contatti consolidati con Esarcato e Serenissima, ma non con Porto Corsini, Porto Garibaldi, Abbazia e Fremen perché Ferrara è frapposta; Ferrara è un Ducato (ricerca applicata e militare, teletrasporto). In gioco compaiono solo con due piccoli avamposti al margine ovest (a Bologna all'angolo sudovest, a Ferrara una stazione di pompaggio eliobiontico in territorio dell'Abbazia con ricevitore nascosto) e traspaiono da registrazioni, terminali, note e pochi personaggi. Non conquistano il Delta per deterrenza reciproca, paura dello scontro totale, difficoltà del Delta (Venezia e Ravenna sono rivali, ma di fronte a un aggressore esterno un'alleanza difensiva è plausibile) e impossibilità politica di un'alleanza tra loro.
 - **Vedi:** [Protagonista, apertura e origini — § Bologna e Ferrara]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#bologna-ferrara) e [Fazioni — § Potenze esterne e predoni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}).
 
 ### Le due armi segrete: sintetici e teletrasporto
@@ -183,10 +183,10 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 
 ## Storia e tono
 
-### Il segreto di Neo Atlantropa
+### Il segreto sulla bioelettricità
 
 - **Stato:** Approvata (esito); narrativa da sviluppare.
-- **Idea:** il segreto militare sulla bioelettricità, noto solo all'interno dell'UE, ha salvato il Delta dal bombardamento.
+- **Idea:** il segreto militare sulla bioelettricità, noto solo all'interno dell'Unione federale (UE), ha salvato il Delta dal bombardamento.
 - **Vedi:** [Esplorazioni — § 2.6]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}).
 
 ### I 210 anni tra il 2077 e il 2287
@@ -219,3 +219,5 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 ## Idee scartate o superate
 
 Le alternative considerate e non scelte (fan project nell'universo Fallout, timeline di Fallout con nomi cambiati, mappa estesa a tutta la penisola, deserto uniforme, copia diretta di Dune) sono registrate in [Esplorazioni — § 5]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}).
+
+Superata anche l'idea del **"trasporto rapido" come tecnologia in-world**: le transizioni tra le mappe sono semplici passaggi di gioco (vedi [Esplorazioni — § 2.3 e § 4.5]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %})).

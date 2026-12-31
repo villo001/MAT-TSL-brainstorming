@@ -38,12 +38,12 @@ permalink: /ideation/esplorazioni/
 
 | Nome | Uso | Stato |
 |---|---|---|
-| *Mediterranean Atomic Tales* | Titolo della proprietà intellettuale | Preferita (nome proposto dall'utente; verifica marchi da fare) |
-| *The Sunken Lands* | Sottotitolo / nome del primo capitolo, ambientato nell'Adriatico prosciugato | Candidata (da confermare) |
+| *Mediterranean Atomic Tales* | Nome della saga e della proprietà intellettuale | Approvata (verifica marchi ancora da fare) |
+| *The Sunken Lands* | Nome del primo capitolo, ambientato nell'Adriatico prosciugato | Approvata (verifica marchi ancora da fare) |
 
 ### Visione in sintesi
 
-Sono passati 210 anni dalla guerra nucleare del 2077. L'Europa, diventata presto uno Stato federale, aveva tentato di realizzare **Neo Atlantropa**, il rilancio del progetto per abbassare il Mediterraneo e ricavarne energia e terre, in rottura con l'Atlantropa originale. Sui fondali emersi dell'Adriatico, secondo una proposta ancora *candidata*, era stata scoperta la **bioelettricità** (eliobionti). Oggi l'Adriatico settentrionale è un deserto di dune, il Po si esaurisce prima del vecchio delta e l'Italia è un mosaico di rovine, rifugi e società nuove. Il gioco è un RPG in prima persona ambientato in una mappa di 4 × 4 km attorno al delta del Po, con Venezia, Ravenna e SNAMRA come mappe separate: un lato "Fallout" sulla terraferma e un lato "Dune" nel mare prosciugato.
+Sono passati 210 anni dalla guerra nucleare del 2077. Dopo la Seconda guerra mondiale l'integrazione europea aveva portato alla formazione di un nucleo federale, mentre la **Comunità Europea** restava il quadro continentale più ampio. L'Unione federale aveva tentato di realizzare **Neo Atlantropa**, il rilancio del progetto per abbassare il Mediterraneo e ricavarne energia e terre, in rottura con l'Atlantropa originale. Sui fondali emersi dell'Adriatico era stata scoperta la **bioelettricità** (eliobionti). Oggi l'Adriatico settentrionale è un deserto di dune, il Po si esaurisce prima del vecchio delta e l'Italia è un mosaico di rovine, rifugi e società nuove. Il gioco è un RPG in prima persona ambientato in una mappa di 4 × 4 km attorno al delta del Po, con Venezia, Ravenna e SNAMRA come mappe separate: un lato "Fallout" sulla terraferma e un lato "Dune" nel mare prosciugato.
 
 ---
 
@@ -60,28 +60,35 @@ Sono passati 210 anni dalla guerra nucleare del 2077. L'Europa, diventata presto
 
 | Momento | Evento | Stato |
 |---|---|---|
-| Dopo la Seconda guerra mondiale | L'Europa diverge dalla nostra storia: l'integrazione europea porta rapidamente a un vero e proprio Stato federale | Approvata |
-| Dopo la Seconda guerra mondiale | L'Unione federale rilancia il progetto di Sörgel con il nome **Neo Atlantropa**, segnando una cesura politica ed etica con l'Atlantropa originale e con il suo legame con la Germania nazista e l'Italia fascista (vedi § 2.5) | Approvata |
-| Crisi energetiche (data da definire) | L'Unione Europea decide di rendere reale **Neo Atlantropa**, il progetto per abbassare il Mediterraneo | Approvata |
-| Fino al 2077 | **Neo Atlantropa** è realizzato solo in parte: le dighe sono costruite e funzionanti, ma la carenza di energia impedisce di realizzare tutte le infrastrutture di produzione e trasporto dell'energia. L'Unione si impantana nelle guerre per le risorse e fallisce | Approvata |
-| Dopo il fallimento di Neo Atlantropa, prima del 2077 (date da definire) | Ricercatori dell'Università di Ferrara e dell'Università di Bologna, con i tecnici dell'impianto SNAM/ANIC di Ravenna, scoprono sui fondali emersi i microorganismi **eliobionti** e sviluppano la tecnologia bioelettrica. Raccolta, raffinazione e industrializzazione diventano segreto militare; alla popolazione arrivano solo le tecnologie civili e informazioni generiche | Candidata (scoperta e tecnologia; il punto sul segreto è Approvato, § 2.6) |
-| 23 ottobre 2077 | Guerra nucleare tra Cina e Stati Uniti | Approvata |
-| 2077 | L'Italia è colpita da **tre testate** di piccola/media potenza: **Milano** (capitale finanziaria), **Roma** (capitale politica), **Napoli** (capitale militare-industriale, con industrie legate alla difesa). La radioattività non è un problema reale. **Il Delta del Po e la zona di raffinazione non vengono colpiti: il segreto era noto solo all'interno dell'UE e il nemico ignorava il loro valore strategico** (§ 2.6). Chi le ha lanciate può restare non detto | Approvata |
+| Dopo la Seconda guerra mondiale | L'Europa diverge dalla nostra storia: l'integrazione europea porta alla formazione di un **nucleo federale**, mentre la **Comunità Europea** (European Commonwealth) è il quadro continentale più ampio. L'Unione rilancia il progetto di Sörgel con il nome **Neo Atlantropa**, segnando una cesura politica ed etica con l'Atlantropa originale e con il suo legame con la Germania nazista e l'Italia fascista (vedi § 2.5) | Approvata |
+| Fine anni '40 – 2051 | I lavori di **Neo Atlantropa** entrano nella fase decisiva; ci si rende conto che le risorse energetiche non basteranno a completare dighe e infrastrutture accessorie | Approvata |
+| Aprile 2052 | Scoppia la **guerra Euro-Mediorientale**, prima fase delle Resource Wars: la Comunità Europea interviene militarmente in Medio Oriente per il petrolio. Tra maggio e luglio l'ONU si discioglie | Approvata |
+| 2052–2060 | La guerra si logora; nel 2054 scambi nucleari limitati in Medio Oriente | Approvata |
+| 2060 | I giacimenti mediorientali si esauriscono; la guerra finisce senza vincitori; la **Comunità Europea si discioglie** in stati in lotta fra loro. **Neo Atlantropa fallisce**: restano le dighe funzionanti, mancano le infrastrutture per produrre e trasportare l'energia | Approvata |
+| 2061–2063 (date indicative) | Ricercatori dell'Università di Ferrara e dell'Università di Bologna, con i tecnici dell'impianto SNAM/ANIC di Ravenna, scoprono sui fondali emersi i microorganismi **eliobionti** e sviluppano la tecnologia bioelettrica. L'**Unione federale**, nucleo superstite della federazione europea, custodisce il segreto militare; alla popolazione arrivano solo le tecnologie civili e informazioni generiche | Approvata |
+| 2063–2069 (date indicative) | Primi impianti pilota e prime ricadute civili della bioelettricità; raccolta, raffinazione e industrializzazione restano segrete | Approvata |
+| Anni '70 | L'Unione sceglie di non riprendere Neo Atlantropa: la priorità è riavviare la filiera industriale con l'energia eliobiontica. Il progetto resta incompiuto | Approvata |
+| 2066–2077 | Guerra sino-americana. Nel 2066 negli USA viene presentata la prima cella a fusione, ma la diffusione è lenta e concentrata; in Europa la bioelettricità resta una via regionale, artigianale e complementare | Approvata (contesto canonico) |
+| 23 ottobre 2077 | **Grande Guerra**: guerra nucleare tra Cina e Stati Uniti | Approvata |
+| 2077 | L'Italia è colpita da **tre testate** di piccola/media potenza: **Milano** (capitale finanziaria), **Roma** (capitale politica), **Napoli** (capitale militare-industriale, con industrie legate alla difesa). La radioattività non è un problema reale. L'**Unione federale viene distrutta**; **Neo Atlantropa finisce definitivamente come progetto politico**. **Il Delta del Po e la zona di raffinazione non vengono colpiti: il segreto era noto solo all'interno dell'Unione e il nemico ignorava il loro valore strategico** (§ 2.6). Chi le ha lanciate può restare non detto | Approvata |
 | 2077–2287 | 210 anni: un cambiamento climatico rende arido il Nord Italia; l'Adriatico diventa un deserto caldissimo di dune, plasmato dalla bora e da altri venti; il Po si riduce a un rigagnolo e si prosciuga prima del vecchio delta | Approvata |
 | 2287 | Presente del gioco, attorno al delta del Po | Approvata |
+
+> **Nota di terminologia.** La **Comunità Europea** (European Commonwealth) è il quadro continentale che si discioglie nel 2060, come nel canone di *Fallout*. L'**Unione federale** (chiamata anche **UE**) è il nucleo che sopravvive al 2060 come Stato successore, custodisce bioelettricità e Neo Atlantropa e viene distrutta dalla Grande Guerra nel 2077. Le due entità non vanno confuse.
 
 ### 2.3 Mappa e geografia
 
 - **Mappa principale:** 4 × 4 km (16 km²), attorno al delta del Po.
 - **Confine settentrionale:** Chioggia.
-- **Confine meridionale:** Porto Corsini, con l'attuale zona dell'impianto SNAM/ANIC.
+- **Confine meridionale:** Porto Corsini, con un varco controllato dall'Esarcato all'estremo sud.
 - **Delta del Po:** occupa il terzo settentrionale della mappa e arriva fino a metà mappa.
 - **Terraferma attuale:** occupa il terzo occidentale della mappa.
 - **Resto della mappa:** Deserto Adriatico.
-- **Avamposti occidentali:** due piccoli avamposti, uno di Bologna e uno di Ferrara, al margine ovest della mappa. Prima dell'epilogo sono visitabili solo nel cortile con i mercanti; l'ingresso interno è la soglia finale del gioco (dettagli in [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#bologna-ferrara)).
-- **Venezia:** mappa a sé stante, raggiungibile da Chioggia; il trasporto rapido proposto è una barca nel bacino interno inquinato, con dissolvenza verso Venezia (Candidato).
-- **Ravenna:** mappa a sé stante, raggiungibile solo da Porto Corsini o da SNAMRA; è esplorabile solo la città.
-- **SNAMRA (ex SNAM/ANIC):** mappa propria, porto franco neutrale; accesso solo disarmati da Porto Corsini o da Ravenna (Candidata).
+- **SNAMRA (ex SNAM/ANIC):** la zona dell'impianto **non è esplorabile nella mappa principale**. SNAMRA ha una mappa propria, porto franco neutrale, accessibile con una transizione da Porto Corsini o da Ravenna; l'accesso è solo disarmati (Approvato; dettagli del porto franco Candidati).
+- **Avamposti occidentali:** due piccoli avamposti, uno di Bologna e uno di Ferrara, al margine ovest della mappa. Quello di **Ferrara** è una vecchia stazione di pompaggio eliobiontico in territorio dell'Abbazia, all'incirca alla stessa altezza dell'Abbazia; i ferraresi vi hanno installato di nascosto una stazione ricevente del teletrasporto. Quello di **Bologna** è un piccolo campo all'angolo sudovest, gestito da alcuni umani e da vari sintetici di prima generazione, scambiati per robot. Prima dell'epilogo sono visitabili solo nel cortile con i mercanti; l'ingresso interno è la soglia finale del gioco (dettagli in [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#bologna-ferrara)).
+- **Venezia:** mappa a sé stante, raggiungibile **solo da Chioggia** con una transizione: barca nel bacino interno inquinato, dissolvenza e caricamento della mappa di Venezia.
+- **Ravenna:** mappa a sé stante, raggiungibile da **Porto Corsini**, da **SNAMRA** e da un **varco all'estremo sud della mappa principale** controllato dall'Esarcato; è esplorabile solo la città.
+- **Transizioni tra le mappe (già "trasporto rapido"):** non sono una tecnologia di teletrasporto né una risorsa di lore, ma semplici passaggi di gioco tra mappe: per Venezia sono una barca con dissolvenza; per Ravenna e SNAMRA una zona tra mura controllata da un corpo di guardia, con dissolvenza e caricamento. Le uniche eccezioni sono il teletrasporto segreto di Ferrara (§ 2.8) e i varchi descritti sopra.
 
 Schema concettuale della mappa principale (non in scala; i confini esatti sono da precisare):
 
@@ -94,12 +101,12 @@ Schema concettuale della mappa principale (non in scala; i confini esatti sono d
         |               metà mappa)                |
         |                                          |
         +----------------+-------------------------+
-        |                |                         |
-        |   TERRAFERMA   |    DESERTO ADRIATICO    |
-        |  (terzo ovest) |    (resto della mappa)  |
+ OVEST  |                |                         |
+ AVAMP. |   TERRAFERMA   |    DESERTO ADRIATICO    |
+ BO/FE  |  (terzo ovest) |    (resto della mappa)  |
         |                |                         |
         +----------------+-------------------------+
-                        SUD (Porto Corsini / SNAM-ANIC)
+              SUD (Porto Corsini; varco Esarcato)
 ```
 
 ### 2.4 Sedi delle fazioni
@@ -107,25 +114,25 @@ Schema concettuale della mappa principale (non in scala; i confini esatti sono d
 
 | Sede | Posizione | Note | Stato |
 |---|---|---|---|
-| Venezia | Mappa separata, da Chioggia | Eredi della Serenissima; controlla Chioggia, hub delle carovane | Approvata (sede e controllo); identità Candidata |
+| Venezia | Mappa separata, solo da Chioggia | Eredi della Serenissima; controlla Chioggia, hub delle carovane | Approvata (sede e controllo); identità Candidata |
 | Abbazia di Pomposa | Terraferma | Fazione religiosa e mistica cattolica; medicina, semi, erbari, tomi | Approvata (sede); identità Candidata |
 | Porto Garibaldi | Vecchia linea di costa | Fazione militare e tecnologica; campi di Comacchio, manufatti, esercito | Approvata (sede); identità Candidata |
-| Porto Corsini | Vecchia linea di costa; confine sud | Fazione libertaria; rete occulta, mobilità nel deserto, controllo occulto di SNAMRA; accesso a Ravenna e SNAMRA | Approvata (sede); identità Candidata |
-| Ravenna | Mappa separata, da Porto Corsini o SNAMRA | Esarcato Neobizantino; esplorabile solo la città; accesso solo da Porto Corsini o SNAMRA | Approvata (sede); identità Candidata |
-| SNAMRA (ex SNAM/ANIC) | Mappa propria, accesso da Porto Corsini o Ravenna | Polo chimico e di raffinazione; porto franco neutrale; controllato occultamente da Porto Corsini | Candidata (sede e funzione) |
-| Deserto Adriatico | Resto della mappa | Clan "Fremen" con agglomerati sotterranei, analoghi ai sietch di Dune | Approvata (concetto); identità Candidata |
+| Porto Corsini | Vecchia linea di costa; confine sud | Fazione libertaria; rete occulta, mobilità nel deserto, influenza occulta su SNAMRA; accesso a Ravenna e SNAMRA | Approvata (sede); identità Candidata |
+| Ravenna | Mappa separata, da Porto Corsini, SNAMRA o varco sud | Esarcato Neobizantino; esplorabile solo la città; accesso da Porto Corsini, SNAMRA e varco all'estremo sud della mappa principale | Approvata (sede); identità Candidata |
+| SNAMRA (ex SNAM/ANIC) | Mappa propria, accesso da Porto Corsini o Ravenna; non esplorabile nella mappa principale | Polo chimico e di raffinazione; formalmente Ravenna, autonomo e occultamente influenzato da Porto Corsini; porto franco neutrale | Approvata (sede e funzione); dettagli Candidati |
+| Deserto Adriatico | Resto della mappa | Clan "Fremen" con agglomerati sotterranei, analoghi ai sietch di Dune | Approvata (concetto); profilo culturale Candidato; identità originale Aperta |
 
 Nota: "Fremen" e "sietch" sono riferimenti di lavoro a Dune, utili per comunicare l'idea; non sono nomi utilizzabili nel prodotto finale.
 
 ### 2.5 Neo Atlantropa: nome e cesura politico-etica
 
 - Il progetto originale di Herman Sörgel si chiama **Atlantropa**; storicamente Sörgel ne cercò il sostegno anche presso Mussolini e Hitler (§ 3).
-- Nella nostra storia l'Unione Europea federale non lo adotta come tale: lo rilancia con il nome **Neo Atlantropa**, per marcare una **cesura politica ed etica** con il progetto originale e con il suo legame con la Germania nazista e l'Italia fascista. La continuità tecnica resta (dighe, abbassamento del Mediterraneo).
+- Nella nostra storia l'Unione federale non lo adotta come tale: lo rilancia con il nome **Neo Atlantropa**, per marcare una **cesura politica ed etica** con il progetto originale e con il suo legame con la Germania nazista e l'Italia fascista. La continuità tecnica resta (dighe, abbassamento del Mediterraneo).
 - Stato: **Approvata**.
 
 ### 2.6 Il segreto militare e il mancato bombardamento del Delta
 
-- Il segreto sulla bioelettricità (raccolta, raffinazione, industrializzazione) era noto **solo all'interno dell'UE**.
+- Il segreto sulla bioelettricità (raccolta, raffinazione, industrializzazione) era noto **solo all'interno dell'Unione federale (UE)**.
 - Chi ha lanciato le tre testate **non lo conosceva**: il Delta del Po e la zona di raffinazione sono sopravvissuti perché il nemico ignorava il loro valore strategico.
 - Chi ha lanciato le testate può restare non detto.
 - Stato: **Approvata**.
@@ -146,13 +153,13 @@ Nota: "Fremen" e "sietch" sono riferimenti di lavoro a Dune, utili per comunicar
 Dettaglio completo in [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}). Sintesi delle decisioni:
 
 - **A + D — D come apertura, A come sviluppo (Approvata come struttura dell'apertura).** Il gioco comincia nel deserto, con il protagonista che si sveglia in un insediamento dei Fremen senza memoria; il deserto e i clan sono l'apertura e il tutorial. Il cuore resta la Direzione A. La Direzione D resta **Esplorativa** come direzione autonoma.
-- **Risveglio e amnesia (Approvati).** Il protagonista si sveglia senza ricordi in un insediamento dei Fremen (nome di lavoro: "sietch"); è stato trovato vivo e svenuto sul luogo di un agguato di predoni a una carovana. Il tipo di amnesia scelto è l'**identità contesa**: una verità nascosta, una memoria cancellata dal trauma e versioni diverse offerte da chi lo ricorda, predoni, documenti e indizi. Nessuno nel Delta sa che esiste un puzzle sulla sua identità sintetica (§ 2.10).
+- **Risveglio e amnesia (Approvati).** Il protagonista si sveglia senza ricordi in un insediamento dei Fremen (nome di lavoro: "sietch"); è stato trovato vivo e svenuto sul luogo di un agguato di predoni a un piccolo gruppo di cinque bolognesi, non una carovana. Il tipo di amnesia scelto è l'**identità contesa**: una verità nascosta, una memoria cancellata dal trauma e versioni diverse offerte da chi lo ricorda, predoni, documenti e indizi. Le fazioni non sanno di custodire pezzi di un puzzle sulla sua identità; l'unica eccezione sono i due ambasciatori bolognesi descritti in § 2.10.
 - **Perché i Fremen lo tengono in vita (Approvato).** Non per profezia, ma perché non capiscono come un uomo nudo, ferito e svenuto sia sopravvissuto giorni nel deserto mentre gli altri cadaveri sono rinsecchiti. Il clan è diviso. In questa fase il protagonista **non è "il prescelto" né "uno di noi"**: è un mistero da capire, e ogni conoscenza è preziosa per sopravvivere. La fase è anche il tutorial naturale del gioco.
-- **Predoni (Approvati come briganti disperati).** Non sono una nuova fazione e non sono ostili a prescindere: sono spinti dalla necessità, possono diventare neutrali o amichevoli e sono una risorsa di pettegolezzi, piccoli commerci e informazioni.
+- **Predoni (Approvati come briganti disperati).** Non sono una nuova fazione e non sono ostili a prescindere: sono spinti dalla necessità, possono diventare neutrali o amichevoli e sono una risorsa di pettegolezzi, piccoli commerci e informazioni. Possono custodire tracce dell'agguato.
 - **Uscita dal deserto (Approvata).** Il protagonista vuole capire chi è; in più il clan ha bisogno di qualcuno che non sia riconoscibile come Fremen.
-- **Identità del protagonista (Approvata).** È un **sintetico prototipo di Bologna**, il primo indistinguibile da un umano, e **non sa di esserlo**; nemmeno il giocatore lo sa all'inizio. Prima dell'agguato era una **spia di Bologna** in un piccolo gruppo che cercava di contattare i Fremen per valutare gli eliobionti puri; la copertura era quella di un agente commerciale in esplorazione per valutare canali commerciali. Il corpo è progettato per resistere a condizioni peggiori di quelle umane; dopo il trauma è entrato in stand-by, permettendogli di sopravvivere per giorni e causando l'amnesia. Nessuno nel Delta può saperlo (Fremen, Abbazia e fazioni locali compresi; resta esplorativa l'eventuale eccezione di uno o due diplomatici di alto rango a Venezia e nell'Esarcato, § 2.10).
-- **Bologna e Ferrara (Approvate come potenze di sfondo).** Due città-stato dell'entroterra in guerra fredda fra loro, non fazioni del gioco; compaiono solo con due piccoli avamposti al margine ovest e traspaiono da registrazioni, terminali, note e pochi personaggi. **Bologna:** oligarchia accademica, ricerca di base, università percepita come autorità benevola, sintetici di basso livello noti come robot. **Ferrara:** Ducato (riferimento all'antico ducato estense), oligarchia che controlla anche l'accademia, ricerca applicata e militare, teletrasporto. Non conquistano il Delta per deterrenza reciproca, paura dello scontro totale, difficoltà del Delta (anche per la possibile alleanza difensiva tra Venezia e Ravenna) e impossibilità politica di un'alleanza tra loro. Dettagli di lore rinviati a DLC o capitoli successivi.
-- **Armi segrete (Approvate come assegnazione e caratteristiche descritte).** **Bologna:** sintetici; il protagonista è il prototipo segreto, inviato anche come test operativo. **Ferrara:** teletrasporto tra stazione trasmittente e ricevente, al massimo tre o quattro persone, almeno un giorno di ricarica, usato per merci preziose e piccoli gruppi sotto copertura; gli eliobionti puri potrebbero modificarlo o ampliarne il funzionamento. Entrambe sono segreto militare e nessuna città conosce la tecnologia dell'altra. Il teletrasporto di Ferrara è distinto dal "trasporto rapido" di § 4.5.
+- **Identità del protagonista (Approvata).** È un **sintetico prototipo di Bologna**, il primo indistinguibile da un umano, e **non sa di esserlo**; nemmeno il giocatore lo sa all'inizio. Prima dell'agguato era una **spia di Bologna** in un piccolo gruppo che cercava di contattare i Fremen per valutare gli eliobionti puri; la copertura era quella di un agente commerciale in esplorazione per valutare canali commerciali. Il corpo è progettato per resistere a condizioni peggiori di quelle umane; dopo il trauma è entrato in stand-by, permettendogli di sopravvivere per giorni e causando l'amnesia. **Nessuno nel Delta può saperlo**, né i Fremen né l'Abbazia né le fazioni locali; l'unica eccezione sono i due ambasciatori bolognesi, uno a Ravenna e uno a Venezia, che conoscono la natura sintetica e il vero scopo della missione (§ 2.10).
+- **Bologna e Ferrara (Approvate come potenze di sfondo).** Due città-stato della **terraferma** in guerra fredda fra loro, non fazioni del gioco; compaiono solo con due piccoli avamposti al margine ovest e traspaiono da registrazioni, terminali, note e pochi personaggi. **Bologna:** oligarchia accademica, ricerca di base, università percepita come autorità benevola, sintetici di basso livello noti come robot; il suo avamposto è un piccolo campo all'angolo sudovest della mappa, gestito da alcuni umani e da vari sintetici di prima generazione scambiati per robot. **Ferrara:** Ducato (riferimento all'antico ducato estense), oligarchia che controlla anche l'accademia, ricerca applicata e militare, teletrasporto; il suo avamposto è una vecchia stazione di pompaggio eliobiontico in territorio dell'Abbazia, con un ricevitore del teletrasporto installato di nascosto. Non conquistano il Delta per deterrenza reciproca, paura dello scontro totale, difficoltà del Delta (Venezia e Ravenna sono rivali, ma di fronte a un aggressore esterno un'alleanza difensiva è probabile) e impossibilità politica di un'alleanza tra loro. Dettagli di lore rinviati a DLC o capitoli successivi.
+- **Armi segrete (Approvate come assegnazione e caratteristiche descritte).** **Bologna:** sintetici; il protagonista è il prototipo segreto, inviato anche come test operativo. **Ferrara:** teletrasporto tra stazione trasmittente e ricevente, al massimo tre o quattro persone, almeno un giorno di ricarica, usato per merci preziose e piccoli gruppi sotto copertura; gli eliobionti puri potrebbero modificarlo o ampliarne il funzionamento. Entrambe sono segreto militare e nessuna città conosce la tecnologia dell'altra. Il teletrasporto di Ferrara è distinto dalle transizioni tra mappe di § 4.5.
 - **Rivelazione prima dell'epilogo, post-game e avamposti (Approvati).** La rivelazione sulla natura sintetica è un'informazione, non una scelta, e arriva **prima dell'epilogo** (superata l'ipotesi di collocarla dopo il finale). Dopo l'epilogo del Delta si continua a giocare, senza level cap, con un mondo che cambia. La domanda sulla fedeltà (fazione, sé stesso, Bologna, Ferrara) resta irrisolta, eventualmente rafforzata dai commenti dei companion. Gli avamposti sono visitabili, **prima dell'epilogo, solo nel cortile con i mercanti**; per la rotazione degli effettivi nessuno della guarnigione conosce il protagonista. Per entrare nell'avamposto di Bologna serve una **parola d'ordine**; per quello di Ferrara bisogna **mandare un messaggio tramite i sistemi di comunicazione**. Dopo l'epilogo, l'ingresso nell'avamposto scelto è la vera fine del gioco. Restano aperti scena della rivelazione, parola d'ordine, protocollo dei messaggi, soglia, eventuale epilogo breve, HUD/percezione/reboot e nome in-world dei sintetici.
 
 ### 2.9 Stallo e inazione: equilibrio oscillante
@@ -170,7 +177,7 @@ Dettaglio completo in [Protagonista, apertura e origini]({{ site.baseurl }}{% li
 ### 2.10 Motivazioni del protagonista: motore a strati
 {#motivazioni}
 
-> **Stato:** impianto **Approvato** (decisione dell'utente); i dettagli su diplomatici informati e parole d'ordine diplomatiche restano **esplorativi**.
+> **Stato:** impianto **Approvato** (decisione dell'utente); il quadro dei diplomatici informati è definito (Approvato); le parole d'ordine e i segnali preconcordati restano **esplorativi**.
 
 #### Due domande diverse, non un unico puzzle
 
@@ -183,9 +190,9 @@ Dettaglio completo in [Protagonista, apertura e origini]({{ site.baseurl }}{% li
 
 1. **La ricerca delle origini apre le porte della politica (Approvato, con precisazioni).**
    - Il protagonista vuole capire chi è. **Pochissimi lo ricordano**, e chi lo ricorda conosce solo l'identità fittizia: **agente commerciale di Bologna in esplorazione per valutare una rotta commerciale**. Per tutti gli altri è uno sconosciuto.
-   - Esiste un **primo livello segreto**: la missione era in realtà **sotto copertura**, per valutare le possibilità di intervento di Bologna nel Delta. Lo sanno forse **una o due persone** legate a Bologna per ragioni diverse.
-   - **Ipotesi esplorativa:** uno o due diplomatici di alto rango nell'**Esarcato** e a **Venezia** potrebbero conoscere anche la **natura sintetica** del protagonista. Non se ne parla: il protagonista non fa nulla per entrare in quel discorso, e loro attendono segnali preconcordati (ipotesi di **parole d'ordine**). L'amnesia può essere scambiata per una forma di copertura, così la verità resta nascosta finché il discorso non viene aperto.
-   - **Perché solo Esarcato e Venezia (ipotesi esplorativa):** sono i soli interlocutori diplomatici raggiungibili, perché Ferrara fa da schermo e verso le altre fazioni Bologna non ha ancora stabilito contatti.
+   - **Secondo livello (recon/sigint):** la missione era in realtà **sotto copertura**, per valutare le possibilità di intervento militare di Bologna nel Delta. Lo sanno **alcuni altri diplomatici bolognesi** a Ravenna e Venezia; il resto delle delegazioni crede alla copertura pubblica.
+   - **Terzo livello (natura sintetica e vero scopo):** solo l'**ambasciatore bolognese a Ravenna** e quello a **Venezia** conoscono la natura sintetica del protagonista e il vero scopo della missione (test operativo del sintetico). Non se ne parla: il protagonista non fa nulla per entrare in quel discorso, e loro attendono segnali preconcordati (ipotesi di **parole d'ordine**). L'amnesia può essere scambiata per una forma di copertura, così la verità resta nascosta finché il discorso non viene aperto.
+   - **Perché solo Esarcato e Venezia (Approvato):** Bologna ha contatti consolidati con l'Esarcato e la Serenissima, con ambasciatori stabili presso entrambi. Non ha contatti diretti con Porto Corsini, Porto Garibaldi, Abbazia e Fremen perché Ferrara è frapposta.
    - La domanda personale diventa politica perché per muoversi nel Delta servono favori, accordi, reputazione, accessi. Il mistero resta personale e il mondo non gira intorno al giocatore.
 2. **Il debito con i Fremen (Approvato).** Lo hanno salvato e lui li conosce da dentro; un egemone ostile sarebbe una condanna per loro. È il motore morale e relazionale, e resta ambiguo perché i Fremen non sono "i buoni" per definizione.
 3. **La costruzione di sé (Approvato).** Senza memoria, senza passato e senza legami locali, il protagonista può diventare chi vuole: il potere come modo per darsi un'identità. È il motore che sostiene meglio l'egemonia personale; dopo la verità sintetica acquista un senso più letterale, perché non ha davvero un posto dove tornare.
@@ -199,7 +206,7 @@ Dettaglio completo in [Protagonista, apertura e origini]({{ site.baseurl }}{% li
 
 #### Nodi aperti
 
-- Chi sono i diplomatici informati, quanto sanno e come si comportano; se e come funzionano le parole d'ordine diplomatiche (distinte dalla parola d'ordine dell'avamposto di Bologna, § 2.8).
+- Se e come funzionano le parole d'ordine e i segnali preconcordati tra i due ambasciatori informati e il protagonista (distinti dalla parola d'ordine dell'avamposto di Bologna, § 2.8), e come si comportano i diplomatici informati.
 - Quali tracce concrete distinguono il livello pubblico da quello sotto copertura e da quello sintetico.
 - Come l'amnesia venga interpretata da chi dovrebbe riconoscere il protagonista (copertura, amnesia vera, follia, simulazione).
 
@@ -218,7 +225,7 @@ Informazioni verificate sulle fonti (vedi § 8):
 - Dettaglio utile: Sörgel prevedeva di **preservare la Laguna di Venezia come lago**, collegato al nuovo mare da un canale. La città sarebbe diventata una "città-lago".
 - Il progetto perse slancio nel secondo dopoguerra; l'Istituto Atlantropa lo dichiarò superato nel 1958 e fu sciolto nel 1960.
 
-**Nella nostra storia:** l'Unione Europea federale riprende il progetto con il nome **Neo Atlantropa** — continuità tecnica, rottura politica ed etica con Atlantropa — e lo realizza in parte: le dighe esistono e funzionano, ma non tutte le infrastrutture di produzione e trasporto dell'energia vengono completate. Da qui la crisi energetica e il fallimento dell'Unione nelle guerre per le risorse.
+**Nella nostra storia:** l'Unione federale riprende il progetto con il nome **Neo Atlantropa** — continuità tecnica, rottura politica ed etica con Atlantropa — e lo realizza in parte: le dighe esistono e funzionano, ma non tutte le infrastrutture di produzione e trasporto dell'energia vengono completate. Da qui la crisi energetica e il fallimento dell'Unione nelle guerre per le risorse.
 
 ---
 
@@ -258,13 +265,13 @@ Sedi e concetti approvati: vedi § 2.4. Il quadro aggiornato delle fazioni — i
 
 Sintesi:
 
-- **Venezia:** eredi della Serenissima, Stato commerciale e schiavista; vetro, rotte verso i Balcani, schiavi; Chioggia è l'hub delle carovane. Tregua occulta con i Fremen; commercia con tutti.
+- **Venezia:** eredi della Serenissima, Stato commerciale e schiavista; vetro, schiavi; controlla il commercio nel Triveneto, con i Balcani e nella pianura padana; Chioggia è l'hub delle carovane. **Rivale dell'Esarcato**, ma non confinano: il cuscinetto Porto Garibaldi–Abbazia li separa. **Tregua armata pubblica** con i Fremen (dazi e tracciati prestabiliti, sparizione di chi esce dai tracciati); commercia con tutti.
 - **Abbazia di Pomposa:** fazione religiosa e mistica cattolica; banca dei semi, erbari, tomi, orti botanici, medicina, droghe, chimica. Rispetto e scambio con i Fremen; guerra totale con Ravenna.
 - **Porto Garibaldi:** fazione militare e tecnologica; campi di Comacchio, manufatti (nuclei, celle, esoscheletri, robot), esercito; gerarchia militare democratica per competenze. Guerra aperta con i Fremen; dipende da SNAMRA.
-- **Porto Corsini:** fazione anarchica e libertaria; rete occulta, mobilità nel deserto, tute distillanti, controllo occulto di SNAMRA. Lealtà assoluta ai Fremen; rapporti amichevoli o neutri con tutti.
-- **Ravenna — Esarcato Neobizantino:** teocrazia; clero corrotto, mercenari appenninici, ceramica di Faenza; guerra totale con l'Abbazia. Vuole l'intera filiera.
-- **SNAMRA (ex SNAM/ANIC):** non è una vera fazione; polo chimico e di raffinazione, unica realtà off-grid; formalmente Ravenna, occultamente Porto Corsini; porto franco neutrale con mappa propria.
-- **I clan del deserto ("Fremen", nome di lavoro):** discendenti di pescatori e portuali di un mare morto da 210 anni; conservano un lessico marinaresco applicato al deserto (la "nave" è il relitto, il "porto" è una conca tra le dune, "pescare" è scavare relitti); vivono in agglomerati sotterranei; l'acqua è sacra; navigano con la bora; scavano relitti e rovine affiorate. Sanno coltivare i ceppi eliobiontici migliori e hanno le tute distillanti migliori. Nomi di lavoro: *Pescatori di Sabbia*, *Arenai*, *Figli della Bora*.
+- **Porto Corsini:** fazione anarchica e libertaria; rete occulta, mobilità nel deserto, tute distillanti; influenza occultamente SNAMRA con ricatti, corruzione e simili. Lealtà assoluta ai Fremen; rapporti amichevoli o neutri con tutti.
+- **Ravenna — Esarcato Neobizantino:** teocrazia; clero corrotto, mercenari appenninici, ceramica di Faenza; controlla territorialmente la Romagna e le rotte verso il centro Italia; guerra totale con l'Abbazia. Vuole la filiera, le vetrerie e le rotte commerciali di Venezia, e le ceramiche e le rotte dell'Esarcato sono ambite da Venezia.
+- **SNAMRA (ex SNAM/ANIC):** non è una vera fazione; polo chimico e di raffinazione, unica realtà off-grid; **formalmente Ravenna ma di fatto autonoma** (rete energetica propria, difese proprie impenetrabili, burocrazia propria in grado di gestire tutto); Porto Corsini la influenza occultamente; porto franco neutrale con mappa propria. L'Esarcato sospetta l'influenza di Porto Corsini ma non ha prove, perché gli Inquisitori non hanno potere dentro l'Impianto.
+- **I clan del deserto ("Fremen", nome di lavoro):** **concetto Approvato** (esistenza, ruolo di coltivatori/raccoglitori, monopolio dei ceppi puri); **profilo culturale Candidato** ([Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %})); **nome, cultura e riti originali Aperti**. Discendenti di pescatori e portuali di un mare morto da 210 anni; conservano un lessico marinaresco applicato al deserto (la "nave" è il relitto, il "porto" è una conca tra le dune, "pescare" è scavare relitti); vivono in agglomerati sotterranei; l'acqua è sacra; navigano con la bora; scavano relitti e rovine affiorate. Sanno coltivare i ceppi eliobiontici migliori e hanno le tute distillanti migliori. Nomi di lavoro: *Pescatori di Sabbia*, *Arenai*, *Figli della Bora*.
 
 Altre proposte esplorative precedenti, non ancora integrate nel quadro:
 
@@ -288,17 +295,18 @@ La direzione creativa è **approvata** (§ 2.7): l'esito del conflitto è **dina
 ### 4.5 Struttura e accessi
 
 - **Mappa principale:** 4 × 4 km attorno al delta del Po.
-- **Mappe separate:** Venezia, Ravenna e **SNAMRA** (ex SNAM/ANIC), per un totale di quattro mappe (Candidato).
-- **Venezia:** raggiungibile da Chioggia tramite "trasporto rapido"; l'ipotesi proposta è una barca nel bacino interno inquinato, con dissolvenza verso Venezia (Candidata).
-- **Ravenna:** raggiungibile solo da Porto Corsini o da SNAMRA; è esplorabile solo la città.
-- **SNAMRA:** mappa propria, porto franco neutrale; accesso solo disarmati da Porto Corsini o da Ravenna; difese esterne non smantellabili.
-- Da esplorare: natura e gestione del "trasporto rapido" (tecnologia pre-guerra? linea contesa? mezzo su rotaia, canale, funivia?), funzione come filtro di accesso alle mappe. Il dettaglio delle fazioni e degli accessi è in [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}).
-- **Da non confondere con il teletrasporto di Ferrara** (§ 2.8): il "trasporto rapido" è il collegamento ordinario tra le mappe; il teletrasporto è un'arma segreta militare a stazioni fisse, descritta in [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#armi-segrete).
+- **Mappe separate:** Venezia, Ravenna e **SNAMRA** (ex SNAM/ANIC), per un totale di quattro mappe (Approvato).
+- **Venezia:** raggiungibile **solo da Chioggia** con una transizione: barca nel bacino interno inquinato da Chioggia, dissolvenza e caricamento della mappa di Venezia (Approvato).
+- **Ravenna:** raggiungibile da **Porto Corsini**, da **SNAMRA** e da un **varco all'estremo sud della mappa principale** controllato dall'Esarcato; alla transizione si passa per una zona fra mura controllata da un corpo di guardia, con dissolvenza e caricamento; è esplorabile solo la città (Approvato).
+- **SNAMRA:** mappa propria, porto franco neutrale, **non esplorabile nella mappa principale**; vi si accede da Porto Corsini o da Ravenna con una transizione che passa per una zona fra mura controllata da un corpo di guardia, con dissolvenza e caricamento; accesso solo disarmati; difese esterne non smantellabili (Approvato; dettagli Candidati).
+- **Porto Corsini** dà accesso a Ravenna e SNAMRA.
+- **Le transizioni tra le mappe** sono semplici passaggi di gioco, non una tecnologia né una risorsa di lore: non esiste un "trasporto rapido" come sistema in-world. Il dettaglio delle fazioni e degli accessi è in [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}).
+- **Da non confondere con il teletrasporto di Ferrara** (§ 2.8): il teletrasporto è un'arma segreta militare a stazioni fisse, descritta in [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#armi-segrete). Restano da valutare il costo di struttura delle quattro mappe e i dettagli del varco sud.
 
 ### 4.6 La bioelettricità: eliobionti e tecnologia solare
 {#bioelettricita}
 
-> Stato complessivo: **Candidata.** È la proposta dell'utente per un'alternativa europea/italiana alla microfusione nucleare di Fallout. Fanno parte del quadro approvato il segreto noto solo all'interno dell'UE e il mancato bombardamento del Delta (vedi § 2.6).
+> Stato complessivo: **Approvata** (decisione dell'utente). È la proposta dell'utente per un'alternativa europea/italiana alla microfusione nucleare di Fallout. Fanno parte del quadro approvato anche il segreto noto solo all'interno dell'Unione federale (UE) e il mancato bombardamento del Delta (vedi § 2.6). I **nomi in-world dei dispositivi** restano da confermare (Candidati).
 
 #### 4.6.1 L'idea
 
@@ -310,15 +318,15 @@ Nome proposto per i microorganismi: **eliobionti** (da *elio-*, "sole", e *-bion
 
 | Oggetto | Funzione | Note | Stato |
 |---|---|---|---|
-| **Nucleo eliobiontico** (nucleo bioelettrico) | Accumulatore ricaricabile; una volta scarico si ricarica esponendolo al sole per una giornata | Sostituisce il concetto di "nucleo di fusione" | Candidata |
-| **Cella eliobiontica** (cella bioelettrica) | Munizione per armi ad energia; la scarica è così violenta e istantanea da uccidere i microorganismi | Usa e getta; può essere fabbricata | Candidata |
-| **Pannello / impianto eliobiontico** (biofotovoltaico) | Produce elettricità con l'esposizione al sole, alimenta utenze e ricarica i nuclei | Senza corrispettivo diretto in Fallout | Candidata |
+| **Nucleo eliobiontico** (nucleo bioelettrico) | Accumulatore ricaricabile; una volta scarico si ricarica esponendolo al sole per una giornata | Sostituisce il concetto di "nucleo di fusione" | Candidata (nome e specifiche) |
+| **Cella eliobiontica** (cella bioelettrica) | Munizione per armi ad energia; la scarica è così violenta e istantanea da uccidere i microorganismi | Usa e getta; può essere fabbricata | Candidata (nome e specifiche) |
+| **Pannello / impianto eliobiontico** (biofotovoltaico) | Produce elettricità con l'esposizione al sole, alimenta utenze e ricarica i nuclei | Senza corrispettivo diretto in Fallout | Candidata (nome e specifiche) |
 
 #### 4.6.2 Collocazione nella timeline
 
-- La scoperta avviene **dopo il fallimento di Neo Atlantropa** e **prima del 2077**. La sequenza è vincolante: se fosse avvenuta prima, avrebbe potuto rilanciare Neo Atlantropa; se non fosse arrivata dopo il fallimento, il progetto lo avrebbe reso inutile.
+- La scoperta avviene **dopo il fallimento di Neo Atlantropa (2060)** e **prima del 2077**: attorno al **2061–2063** (date indicative), seguita dai primi impianti pilota e ricadute civili nel **2063–2069**. La sequenza è vincolante: se fosse avvenuta prima, avrebbe potuto rilanciare Neo Atlantropa; se non fosse arrivata dopo il fallimento, il progetto lo avrebbe reso inutile.
 - Il ritiro del mare è **precedente** alla scoperta (le dighe funzionano già); l'aridità e il caldo estremo sono **successivi** alla guerra del 2077.
-- Le date precise (fallimento di Neo Atlantropa, scoperta, industrializzazione) sono ancora da definire: vedi [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %}).
+- Negli anni '70 l'Unione sceglie di non riprendere Neo Atlantropa: la priorità è riavviare la filiera industriale con l'energia eliobiontica. La bioelettricità resta una via regionale, artigianale e complementare, non un'energia infinita.
 
 #### 4.6.3 Una tecnologia accessibile: livelli di qualità
 
@@ -336,9 +344,9 @@ Nome proposto per i microorganismi: **eliobionti** (da *elio-*, "sole", e *-bion
 
 #### 4.6.5 Segreto militare e geografia politica
 
-- L'Unione Europea è uno Stato federale politicamente coeso: la scoperta è a disposizione di tutti gli stati membri, non solo dell'Italia.
+- L'**Unione federale**, nucleo superstite della federazione europea dopo lo scioglimento della Comunità Europea nel 2060, è uno Stato federale politicamente coeso: la scoperta è a disposizione di tutte le sue componenti, non solo dell'Italia.
 - Diventa però **immediatamente segreto industriale e militare**: alla popolazione arrivano lentamente le tecnologie civili e informazioni generiche sulla bioelettricità; **raccolta, raffinazione e industrializzazione** restano segreti, in mano a centri di ricerca e imprese selezionate legate alla difesa, in un'ottica simile alla microfusione in Nord America.
-- Per questo il Delta del Po e la zona di raffinazione **non vengono colpiti** dalle tre testate: il segreto era noto solo all'interno dell'UE e il nemico ignorava il valore strategico della zona (vedi § 2.6).
+- Per questo il Delta del Po e la zona di raffinazione **non vengono colpiti** dalle tre testate: il segreto era noto solo all'interno dell'Unione federale (UE) e il nemico ignorava il valore strategico della zona (vedi § 2.6).
 - Nel 2287 il segreto è in parte caduto: i clan sanno coltivare, SNAMRA raffina e produce chimica, Porto Garibaldi produce manufatti industriali, gli artigiani costruiscono. Il sapere è diventato conteso.
 
 #### 4.6.6 Note critiche (non decisioni)
@@ -379,12 +387,12 @@ La direzione è approvata (§ 2.7); restano esplorativi i dettagli e i nodi crit
 1. **Rischio "Dune cosplay".** I clan del deserto nascono come analoghi dei Fremen e i loro insediamenti come sietch. Serve un'identità originale (nomi, riti, lingua, economia) e nessun elemento distintivo di Dune.
 2. **Rischio "Dune mangia Fallout".** Se il deserto diventa la parte più forte, la terraferma rischia di essere un contorno. Il gioco dovrebbe vivere su entrambi i poli e sul loro confine (il delta).
 3. **Coerenza del clima.** "La guerra ha cambiato il clima" deve diventare un meccanismo interno chiaro, anche semplice, e restare coerente in tutta la timeline.
-4. **Coerenza di Neo Atlantropa.** Le dighe funzionano: perché il mare non è tornato? Perché l'Unione fallisce nonostante le dighe e, dopo, nonostante la bioelettricità? Le risposte (infrastrutture di produzione e trasporto mancanti, scoperta tardiva, segreto militare, guerre per le risorse) vanno sviluppate e rese visibili nel mondo. Chi gestisce oggi dighe e impianti è fuori dal gioco attuale ed è rinviato a lavori successivi.
-5. **Le tre testate.** Se la radioattività non è un problema, la rovina italiana deriva da guerra, clima, crollo istituzionale e guerre per le risorse. Serve chiarezza su cosa ha distrutto cosa. Il mancato bombardamento del Delta ha ora una motivazione approvata (segreto noto solo in UE, nemico ignaro); resta aperta l'identità di chi ha lanciato.
+4. **Coerenza di Neo Atlantropa.** La timeline approvata (§ 2.2) risponde: le risorse energetiche non bastano a completare le infrastrutture; la guerra Euro-Mediorientale (2052–2060) si logora; nel 2060 la Comunità Europea si discioglie e Neo Atlantropa fallisce (restano le dighe, mancano le infrastrutture); la bioelettricità è scoperta dopo (2061–2063), resta segreta, regionale e complementare; la Grande Guerra del 2077 distrugge l'Unione federale. Resta il compito di rendere visibili nel mondo queste ragioni. Chi gestisce oggi dighe e impianti è fuori dal gioco attuale ed è rinviato a lavori successivi.
+5. **Le tre testate.** Se la radioattività non è un problema, la rovina italiana deriva da guerra, clima, crollo istituzionale e guerre per le risorse. Serve chiarezza su cosa ha distrutto cosa. Il mancato bombardamento del Delta ha ora una motivazione approvata (segreto noto solo all'Unione federale, nemico ignaro); resta aperta l'identità di chi ha lanciato.
 6. **Rischio "reskin" della microfusione.** Nuclei eliobiontici, celle eliobiontiche e pannelli ricalcano nuclei di fusione, celle e reattori di Fallout: l'originalità va giocata su coltivazione, purezza, raffinazione, ricarica solare e crafting, non sulla mappatura 1:1 dei nomi.
 7. **Plausibilità della bioelettricità.** Il biofotovoltaico reale è debolissimo (circa 0,5–0,8 W/m² in laboratorio) e inadatto a industria pesante e trasporti. Il mondo di gioco deve dichiarare quanto i ceppi mutati e l'ingegnerizzazione SNAM/ANIC siano più efficienti, oppure adottare il modello accumulo/scarica.
 8. **Acqua e umidità.** I pannelli biofotovoltaici reali richiedono un ambiente umido. Nel deserto arido l'acqua è sacra e scarsa: il vincolo può diventare un tema forte, ma va deciso.
-9. **Il "trasporto rapido".** È un elemento dato per assunto: va definito (in-world e di gameplay) perché collega le mappe e pone un filtro di accesso.
+9. **Transizioni tra le mappe (già "trasporto rapido").** Non sono una tecnologia né una risorsa di lore: sono semplici passaggi di gioco con dissolvenza e caricamento (barca per Venezia da Chioggia; zona fra mura controllata da un corpo di guardia per Ravenna e SNAMRA). Resta da valutare il costo di struttura di quattro mappe.
 10. **Scala della mappa.** 4 × 4 km è un'area densa più che vasta: va verificata la varietà di luoghi e la traversata. Le mappe separate di Venezia, Ravenna e SNAMRA possono dare respiro, ma vanno bilanciate.
 11. **Marchi e nomi.** "Mediterranean Atomic Tales", "The Sunken Lands", "eliobionti", "SNAMRA" ed "Esarcato Neobizantino" vanno verificati come marchi; esistono opere con titoli simili ("Atomic Tales" BBC, l'antologia "Radioactive Dreams"). "SNAM" è una società reale. "Dune", "Fremen", "sietch" non sono utilizzabili nel prodotto finale.
 12. **Tono e sensibilità.** Atlantropa ha radici coloniali e autoritarie; la cesura etica di Neo Atlantropa non cancella l'ambiguità dell'Unione (tecnocrazia, segreto militare, radici del progetto). La trasposizione va gestita con ambiguità critica, senza glorificazione.
@@ -394,7 +402,7 @@ La direzione è approvata (§ 2.7); restano esplorativi i dettagli e i nodi crit
 16. **Il catalizzatore.** Perché il giocatore è l'unico a poter rompere lo stallo? La risposta non può essere il prescelto; deve essere posizionale. L'identità definita (§ 2.8) offre una base: è un estraneo senza lealtà locali, con un passato conteso, un corpo anomalo e un'origine esterna (Bologna). La credibilità e i limiti di questo ruolo restano da verificare.
 17. **Stallo e mondo passivo.** Lo stallo approvato è un **equilibrio oscillante**: senza il giocatore nessuna fazione raggiunge l'egemonia, ma una può prevalere temporaneamente e un'altra la rispinge; non c'è erosione cumulativa e l'inazione non è un finale a sé (§ 2.9). Il rischio residuo è che le oscillazioni sembrino rumore o che il mondo sembri comunque in attesa: vanno rese leggibili come finestre di opportunità, con traiettorie autonome, reazioni e contromosse, piani che quasi riescono.
 18. **Catena dell'Esarcato.** Il primo passo (Porto Garibaldi) è il più difficile e richiede ragioni interne o indotte; conquistare Porto Corsini non conquista la rete; la lealtà ai Fremen è una linea rossa; i mercenari sono infidi. La catena va resa credibile, non automatica.
-19. **Coerenza SNAMRA/Porto Garibaldi e mappe.** Ripartizione: SNAMRA raffinazione e chimica; Porto Garibaldi manufatti; SNAMRA unico off-grid; campi di Comacchio per il resto della regione. Quattro mappe (principale, Venezia, Ravenna, SNAMRA) sono un costo di struttura. La neutralità di SNAMRA è fragile, controllata occultamente e corrompibile.
+19. **Coerenza SNAMRA/Porto Garibaldi e mappe.** Ripartizione: SNAMRA raffinazione e chimica; Porto Garibaldi manufatti; SNAMRA unico off-grid; campi di Comacchio per il resto della regione. Quattro mappe (principale, Venezia, Ravenna, SNAMRA) sono un costo di struttura. SNAMRA è formalmente di Ravenna ma di fatto autonoma (rete energetica propria, difese proprie impenetrabili, burocrazia propria): Porto Corsini la influenza occultamente con ricatti e corruzione; l'Esarcato sospetta ma non ha prove perché gli Inquisitori non hanno potere nell'Impianto; la sua presa su SNAMRA, dopo Porto Corsini, sarà controllo politico e indiretto di leve e rifornimenti, non un assalto militare. La neutralità di SNAMRA resta fragile e corrompibile.
 20. **Fazioni monolitiche.** Le alte gerarchie sono definite; basse gerarchie e popolo sono più fluidi. Servono correnti interne per evitare il manicheismo (Abbazia tutta sincera, Ravenna tutta corrotta) e dare al giocatore appigli per l'influenza occulta.
 21. **Bologna e Ferrara ai margini.** Devono restare potenze di sfondo, presenti con due avamposti, registrazioni, terminali e note. Se diventassero fazioni giocabili con mappe e questline, il gioco scivolare verso "Bologna contro Ferrara" e il Delta perderebbe centralità. I dettagli di lore sono rinviati a DLC o capitoli successivi.
 22. **Rischio "Dune mangia Fallout" nell'apertura.** L'apertura nel deserto deve restare un'apertura: presentare deserto e Fremen, insegnare la sopravvivenza, piantare agguato e amnesia, dare un motivo per uscire. Se si dilata, il baricentro si sposta da A a D.
@@ -457,8 +465,8 @@ Le questioni non ancora risolte sono raccolte e aggiornate in [Questioni aperte]
 - Scegliere un'identità originale per i clan del deserto e sostituire o rielaborare le tute distillanti; verificare la distanza da Dune e Fallout.
 - Definire il meccanismo climatico e il nome interno del fenomeno.
 - Precisare la mappa (confini esatti tra delta, terraferma e deserto; schema delle tre fasce adriatiche).
-- Definire il "trasporto rapido" e la funzione delle mappe separate; valutare il costo delle quattro mappe.
-- Approfondire l'apertura e il protagonista (vedi [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %})): dettagli dell'agguato, scena della rivelazione, parola d'ordine di Bologna, protocollo di comunicazione di Ferrara, soglia degli avamposti, HUD/reboot, calibrazione del corpo sintetico.
-- Sviluppare il motore a strati delle motivazioni (§ 2.10): definire chi sono i diplomatici informati e come funzionano le parole d'ordine, quali tracce distinguono i tre livelli (copertura pubblica, missione sotto copertura, natura sintetica) e come il protagonista passa dall'apertura nel deserto al gioco di potere del Delta.
-- Approfondire la bioelettricità: biologia e coltivazione degli eliobionti, funzionamento di nuclei/celle/pannelli, cronologia della scoperta, ruolo di SNAMRA e di Porto Garibaldi, sopravvivenza della tecnologia nel 2287.
+- Valutare il costo e il bilanciamento delle quattro mappe; raffinate gli accessi (varco sud, zona fra mura).
+- Approfondire l'apertura e il protagonista (vedi [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %})): dettagli dell'agguato (destino dei quattro compagni, cosa sanno i predoni), scena della rivelazione, parola d'ordine di Bologna, protocollo di comunicazione di Ferrara, soglia degli avamposti, HUD/reboot, calibrazione del corpo sintetico.
+- Sviluppare il motore a strati delle motivazioni (§ 2.10): definire come funzionano parole d'ordine e segnali preconcordati tra i due ambasciatori informati, quali tracce distinguono i tre livelli (copertura pubblica, missione sotto copertura, natura sintetica) e come il protagonista passa dall'apertura nel deserto al gioco di potere del Delta.
+- Approfondire la bioelettricità: biologia e coltivazione degli eliobionti, funzionamento di nuclei/celle/pannelli, nomi in-world dei dispositivi, ruolo di SNAMRA e di Porto Garibaldi, sopravvivenza della tecnologia nel 2287.
 - Verificare marchi e nomi ("Mediterranean Atomic Tales", "The Sunken Lands", "eliobionti", "SNAMRA", "Esarcato Neobizantino").
