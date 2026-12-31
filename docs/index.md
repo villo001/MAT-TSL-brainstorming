@@ -7,7 +7,7 @@ permalink: /
 # Mediterranean Atomic Tales
 {:.no_toc}
 
-**Mediterranean Atomic Tales** (MAT-TSL) è un progetto di RPG in prima persona post-apocalittico e retro-futurista ambientato in Italia, 210 anni dopo la guerra nucleare del 2077. Il primo capitolo, *The Sunken Lands* (titolo di lavoro), è ambientato nel 2287 tra il delta del Po e il Deserto Adriatico, il mare prosciugato in seguito al progetto *Neo Atlantropa*.
+**Mediterranean Atomic Tales** (MAT-TSL) è un progetto di RPG in prima persona post-apocalittico e retro-futurista ambientato in Italia, 210 anni dopo la guerra nucleare del 2077. Il primo capitolo, *The Sunken Lands*, è ambientato nel 2287 tra il delta del Po e il Deserto Adriatico, il mare prosciugato in seguito al progetto *Neo Atlantropa*.
 
 > **Documentazione in fase di Ideation / Discovery.** I contenuti sono esplorativi e provvisori: solo ciò che è indicato come *Approvato* è una decisione.
 

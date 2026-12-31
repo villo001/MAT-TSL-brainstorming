@@ -28,7 +28,7 @@ Scaletta operativa della fase **Ideation / Discovery**. Elenca cosa approfondire
 - [x] **2.7** Chiarire perché il giocatore è l'unico a poter rompere lo stallo: posizione, mobilità, accesso a reti o segreti; evitare il "prescelto". *(Base posizionale definita: estraneo senza lealtà locali, passato conteso, corpo anomalo, origine esterna; credibilità da verificare.)*
 - [x] **2.8** Decidere se lo stallo è un equilibrio statico o una guerra fredda erosiva e se l'inazione è un finale a sé. *(Equilibrio oscillante, non erosivo: senza intervento del giocatore nessuna fazione raggiunge l'egemonia, ma una può prevalere temporaneamente e un'altra la respinge; l'inazione non è un finale a sé. Dettaglio in `EXPLORATIONS.md` § 2.9.)*
 - [x] **2.9** Definire la motivazione del giocatore a governare o a decidere chi governa. *(Motore a strati: ricerca delle origini (distinta dal puzzle nascosto della natura sintetica) → debito con i Fremen → costruzione di sé → resa dei conti con Bologna e Ferrara. Dettaglio in `EXPLORATIONS.md` § 2.10; diplomatici informati e parole d'ordine restano esplorativi.)*
-- [ ] **2.10** Precisare composizione, copertura, superstiti del gruppo di Bologna e cosa sanno i predoni dell'agguato.
+- [ ] **2.10** Precisare composizione, copertura, superstiti del gruppo di Bologna e cosa sanno i predoni dell'agguato. *(Composizione e copertura definite: cinque bolognesi, copertura commerciale. Restano aperti: superstiti, cosa sanno e hanno preso i predoni, mandante.)*
 - [ ] **2.11** Definire la scena della rivelazione (dove, quando, chi la comunica) e gli indizi che la preparano; chiarire le crepe interne di Bologna e l'accoglienza di Ferrara.
 - [ ] **2.12** Dettagliare la parola d'ordine dell'avamposto di Bologna e il sistema di comunicazione dell'avamposto di Ferrara.
 - [ ] **2.13** Decidere come segnalare la soglia degli avamposti e se mostrare un breve epilogo distinto per Bologna e Ferrara.
@@ -40,21 +40,21 @@ Scaletta operativa della fase **Ideation / Discovery**. Elenca cosa approfondire
 ## 3. Storia e mondo: 2077–2287
 
 - [ ] **3.1** Definire 4–6 ere o grandi snodi tra il 2077 e il 2287 (crollo, migrazioni, ripresa delle dighe, nascita delle fazioni, diffusione degli eliobionti).
-- [ ] **3.2** Fissare, anche in modo provvisorio, le date di crisi energetica, fallimento di Neo Atlantropa, scoperta degli eliobionti, industrializzazione e 2077.
-- [ ] **3.3** Chiarire perché l'Unione fallisce nonostante le dighe e, dopo, nonostante la bioelettricità.
+- [x] **3.2** Fissare, anche in modo provvisorio, le date di crisi energetica, fallimento di Neo Atlantropa, scoperta degli eliobionti, industrializzazione e 2077. *(Timeline 2052–2077 approvata in `EXPLORATIONS.md` § 2.2.)*
+- [x] **3.3** Chiarire perché l'Unione fallisce nonostante le dighe e, dopo, nonostante la bioelettricità. *(Spiegazione nella timeline approvata: risorse insufficienti, guerra 2052–2060, scioglimento della Comunità Europea nel 2060, bioelettricità successiva e complementare, Grande Guerra del 2077.)*
 - [ ] **3.4** Definire il meccanismo del cambiamento climatico e dell'aridità del Nord Italia.
 - [ ] **3.5** Chiarire perché il mare non è tornato, per quanto serve al gioco attuale (senza affrontare chi gestisce oggi dighe e impianti, tema rinviato).
 - [ ] **3.6** Decidere se il mare può tornare e quale ruolo ha la Chiesa del Ritorno.
 - [ ] **3.7** Decidere se esistono rifugi e che tipo di rifugi sono.
-- [ ] **3.8** Inserire la timeline aggiornata in `EXPLORATIONS.md` e chiudere le domande corrispondenti in `OPEN_QUESTIONS.md`.
+- [x] **3.8** Inserire la timeline aggiornata in `EXPLORATIONS.md` e chiudere le domande corrispondenti in `OPEN_QUESTIONS.md`. *(Fatto.)*
 
 ## 4. Fazioni e luoghi
 
 - [x] **4.1** Compilare una matrice delle fazioni: sede, risorsa controllata, obiettivo, rapporto con acqua ed energia, memoria di Neo Atlantropa, conflitti con le altre. *(Fatta in `docs/ideation/FACTIONS.md`; stato Candidato.)*
-- [x] **4.2** Caratterizzare le sedi ancora indefinite (Pomposa, Porto Garibaldi, Porto Corsini e Ravenna). *(Identità registrate come Candidato in `FACTIONS.md`; da confermare come direzione.)*
-- [ ] **4.3** Costruire l'identità originale dei clan del deserto (nomi, riti, economia, lessico), senza elementi distintivi di Dune; rielaborare o sostituire le tute distillanti.
-- [x] **4.4** Chiarire il ruolo di Venezia, Chioggia e Ravenna e i rapporti tra le mappe. *(Ruoli e accessi registrati come Candidato; restano da definire i dettagli del trasporto rapido e il costo delle quattro mappe.)*
-- [ ] **4.5** Definire il "trasporto rapido" a livello concettuale e come filtro di accesso alle mappe.
+- [x] **4.2** Caratterizzare le sedi ancora indefinite (Pomposa, Porto Garibaldi, Porto Corsini e Ravenna). *(Identità registrate come Candidato in `FACTIONS.md`; la direzione portante è approvata, il quadro delle fazioni resta Candidato.)*
+- [ ] **4.3** Costruire l'identità originale dei clan del deserto (nomi, riti, economia, lessico), senza elementi distintivi di Dune; rielaborare o sostituire le tute distillanti. *(Concetto approvato; profilo culturale Candidato; nome, cultura e riti Aperti.)*
+- [x] **4.4** Chiarire il ruolo di Venezia, Chioggia e Ravenna e i rapporti tra le mappe. *(Ruoli, accessi e transizioni chiariti; restano il costo/bilanciamento delle quattro mappe e i dettagli del varco sud.)*
+- [x] **4.5** Definire il "trasporto rapido" a livello concettuale e come filtro di accesso alle mappe. *(Chiarito: non è una tecnologia in-world ma una transizione di gioco tra mappe; accessi approvati in `EXPLORATIONS.md` § 2.3 e § 4.5.)*
 - [ ] **4.6** Abbozzare la geografia delle tre fasce del Deserto Adriatico e i luoghi di interesse principali.
 - [ ] **4.7** Scegliere 1–2 fazioni da approfondire e verificarne la coerenza con la direzione scelta.
 - [ ] **4.8** Rendere credibile la catena dell'Esarcato (Porto Garibaldi → Porto Corsini → SNAMRA → Venezia → Fremen), con il giocatore come catalizzatore.
@@ -64,9 +64,9 @@ Scaletta operativa della fase **Ideation / Discovery**. Elenca cosa approfondire
 
 ## 5. Bioelettricità e tecnologia
 
-- [ ] **5.1** Decidere se la bioelettricità resta *Candidata* o diventa *Approvata* e quanto è "hard" la scienza (efficienza, mutazioni, limiti).
+- [x] **5.1** Decidere se la bioelettricità resta *Candidata* o diventa *Approvata* e quanto è "hard" la scienza (efficienza, mutazioni, limiti). *(Bioelettricità **Approvata**; restano aperti i dettagli su quanto è "hard" la scienza, in § 5.2.)*
 - [ ] **5.2** Fissare i vincoli: acqua/umidità, scala, cosa può alimentare e cosa no.
-- [x] **5.3** Chiarire coltivazione, purezza, raffinazione e filiera Delta–SNAMRA–Porto Garibaldi. *(Ripartizione registrata come Candidato in `FACTIONS.md` e `EXPLORATIONS.md`; da confermare come direzione.)*
+- [x] **5.3** Chiarire coltivazione, purezza, raffinazione e filiera Delta–SNAMRA–Porto Garibaldi. *(Ripartizione registrata come Candidato in `FACTIONS.md` e `EXPLORATIONS.md`; quadro ancora Candidato.)*
 - [ ] **5.4** Definire cosa è noto e cosa è segreto nel 2287 e chi controlla la tecnologia.
 - [ ] **5.5** Scegliere i nomi in-world di dispositivi e tecnologia.
 - [ ] **5.6** Verificare che la bioelettricità non sia un reskin della microfusione di Fallout e che non ripeta la "spezia" di Dune.
@@ -77,7 +77,7 @@ Scaletta operativa della fase **Ideation / Discovery**. Elenca cosa approfondire
 - [ ] **6.2** Scegliere i riferimenti visivi guida (infrastrutture, razionalismo, design italiano, cinema di genere).
 - [ ] **6.3** Redigere una lista di elementi da evitare (Fallout, Dune, folklore italiano da cartolina).
 - [ ] **6.4** Verificare che nomi, fazioni e tecnologia non riproducano elementi protetti di altre opere.
-- [ ] **6.5** Decidere se *The Sunken Lands* resta il sottotitolo ufficiale.
+- [x] **6.5** Decidere se *The Sunken Lands* resta il sottotitolo ufficiale. *(Approvato come nome del primo capitolo; verifica marchi ancora da fare, § 7.1.)*
 
 ## 7. Nomi e verifiche esterne
 
