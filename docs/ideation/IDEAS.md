@@ -160,7 +160,8 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 ### Spostamenti tra le aree
 
 - **Stato:** Esplorativa (matrice di lavoro per il punto 2.5).
-- **Idea:** ogni area del gioco offre un motivo esclusivo, un motivo ripetibile e un filtro o costo d'accesso; nessuna area è un distributore di servizi o un corridoio, nessuna dipende da una sola quest. Deserto, Delta e terraferma, Venezia, Ravenna e SNAMRA hanno pesi diversi nel percorso e nel post-game.
+- **Idea:** ogni area del gioco offre almeno un motivo esclusivo, un motivo ripetibile e un filtro o costo d'accesso, oltre a una pressione a uscire. I motivi si distribuiscono su tre livelli (personali, politici, materiali) e si legano al motore a strati del protagonista. Tornare in un'area deve cambiare qualcosa. Il dettaglio include schede per Deserto, Delta e terraferma, Venezia, Ravenna, SNAMRA e avamposti occidentali, rotte e snodi, tipi di filtro, finestre di opportunità e nodi aperti su ordine, time sensitivity, attrattiva degli avamposti e imbuto di Porto Corsini.
+- **Decisioni approvate:** l'accesso alle mappe separate richiede permessi, reputazione o un lasciapassare. Non esiste un lasciapassare unico: permessi e lasciapassare sono emessi fazione per fazione e non valgono automaticamente altrove. Ripartizione approvata: Serenissima a Chioggia per Venezia; Porto Corsini e SNAMRA ai rispettivi varchi; Esarcato per l'ingresso in città a Ravenna; burocrazia interna di SNAMRA. Il metodo Porto Corsini consente di ottenere un lasciapassare anche con corruzione e/o ricatto. Restano esplorativi requisiti, durata, revoca, costi e contromisure; tra le altre vie possibili figurano mediazione, commercio, servizio, conoscenze e inganno.
 - **Vedi:** [Esplorazioni, § 4.10]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#spostamenti).
 
 ### Progressione senza level cap
