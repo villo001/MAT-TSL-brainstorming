@@ -61,17 +61,17 @@ Sono passati 210 anni dalla guerra nucleare del 2077. Dopo la Seconda guerra mon
 | Momento | Evento | Stato |
 |---|---|---|
 | Dopo la Seconda guerra mondiale | L'Europa diverge dalla nostra storia: l'integrazione europea porta alla formazione di un **nucleo federale**, mentre la **Comunità Europea** (European Commonwealth) è il quadro continentale più ampio. L'Unione rilancia il progetto di Sörgel con il nome **Neo Atlantropa**, segnando una cesura politica ed etica con l'Atlantropa originale e con il suo legame con la Germania nazista e l'Italia fascista (vedi § 2.5) | Approvata |
-| Fine anni '40 del XXI secolo – 2051 | I lavori di **Neo Atlantropa** entrano nella fase decisiva; ci si rende conto che le risorse energetiche non basteranno a completare dighe e infrastrutture accessorie | Approvata |
+| Fine anni '40 del XXI secolo-2051 | I lavori di **Neo Atlantropa** entrano nella fase decisiva; ci si rende conto che le risorse energetiche non basteranno a completare dighe e infrastrutture accessorie | Approvata |
 | Aprile 2052 | Scoppia la **guerra Euro-Mediorientale**, prima fase delle Resource Wars: la Comunità Europea interviene militarmente in Medio Oriente per il petrolio. Tra maggio e luglio l'ONU si discioglie | Approvata |
-| 2052–2060 | La guerra si logora; nel 2054 scambi nucleari limitati in Medio Oriente | Approvata |
+| 2052-2060 | La guerra si logora; nel 2054 scambi nucleari limitati in Medio Oriente | Approvata |
 | 2060 | I giacimenti mediorientali si esauriscono; la guerra finisce senza vincitori; la **Comunità Europea si discioglie** in stati in lotta fra loro. **Neo Atlantropa fallisce**: restano le dighe funzionanti, mancano le infrastrutture per produrre e trasportare l'energia | Approvata |
-| 2061–2063 (date indicative) | Ricercatori dell'Università di Ferrara e dell'Università di Bologna, con i tecnici dell'impianto SNAM/ANIC di Ravenna, scoprono sui fondali emersi i microorganismi **eliobionti** e sviluppano la tecnologia bioelettrica. L'**Unione federale**, nucleo superstite della federazione europea, custodisce il segreto militare; alla popolazione arrivano solo le tecnologie civili e informazioni generiche | Approvata |
-| 2063–2069 (date indicative) | Primi impianti pilota e prime ricadute civili della bioelettricità; raccolta, raffinazione e industrializzazione restano segrete | Approvata |
+| 2061-2063 (date indicative) | Ricercatori dell'Università di Ferrara e dell'Università di Bologna, con i tecnici dell'impianto SNAM/ANIC di Ravenna, scoprono sui fondali emersi i microorganismi **eliobionti** e sviluppano la tecnologia bioelettrica. L'**Unione federale**, nucleo superstite della federazione europea, custodisce il segreto militare; alla popolazione arrivano solo le tecnologie civili e informazioni generiche | Approvata |
+| 2063-2069 (date indicative) | Primi impianti pilota e prime ricadute civili della bioelettricità; raccolta, raffinazione e industrializzazione restano segrete | Approvata |
 | Anni '70 | L'Unione sceglie di non riprendere Neo Atlantropa: la priorità è riavviare la filiera industriale con l'energia eliobiontica. Il progetto resta incompiuto | Approvata |
-| 2066–2077 | Guerra sino-americana. Nel 2066 negli USA viene presentata la prima cella a fusione, ma la diffusione è lenta e concentrata; in Europa la bioelettricità resta una via regionale, artigianale e complementare | Approvata (contesto canonico) |
+| 2066-2077 | Guerra sino-americana. Nel 2066 negli USA viene presentata la prima cella a fusione, ma la diffusione è lenta e concentrata; in Europa la bioelettricità resta una via regionale, artigianale e complementare | Approvata (contesto canonico) |
 | 23 ottobre 2077 | **Grande Guerra**: guerra nucleare tra Cina e Stati Uniti | Approvata |
 | 2077 | L'Italia è colpita da **tre testate** di piccola/media potenza: **Milano** (capitale finanziaria), **Roma** (capitale politica), **Napoli** (capitale militare-industriale, con industrie legate alla difesa). La radioattività non è un problema reale. L'**Unione federale viene distrutta**; **Neo Atlantropa finisce definitivamente come progetto politico**. **Il Delta del Po e la zona di raffinazione non vengono colpiti: il segreto era noto solo all'interno dell'Unione e il nemico ignorava il loro valore strategico** (§ 2.6). Chi le ha lanciate può restare non detto | Approvata |
-| 2077–2287 | 210 anni: un cambiamento climatico rende arido il Nord Italia; l'Adriatico diventa un deserto caldissimo di dune, plasmato dalla bora e da altri venti; il Po si riduce a un rigagnolo e si prosciuga prima del vecchio delta | Approvata |
+| 2077-2287 | 210 anni: un cambiamento climatico rende arido il Nord Italia; l'Adriatico diventa un deserto caldissimo di dune, plasmato dalla bora e da altri venti; il Po si riduce a un rigagnolo e si prosciuga prima del vecchio delta | Approvata |
 | 2287 | Presente del gioco, attorno al delta del Po | Approvata |
 
 > **Nota di terminologia.** La **Comunità Europea** (European Commonwealth) è il quadro continentale che si discioglie nel 2060, come nel canone di *Fallout*. L'**Unione federale** (chiamata anche **UE**) è il nucleo che sopravvive al 2060 come Stato successore, custodisce bioelettricità e Neo Atlantropa e viene distrutta dalla Grande Guerra nel 2077. Le due entità non vanno confuse.
@@ -90,6 +90,7 @@ Sono passati 210 anni dalla guerra nucleare del 2077. Dopo la Seconda guerra mon
 - **Ravenna:** mappa a sé stante, raggiungibile **solo da Porto Corsini o da SNAMRA**, attraverso varchi diplomatici e commerciali; sul lato Delta sono controllati da Porto Corsini e dall'Impianto stesso, non dall'Esarcato, e non sono teste di ponte militari. È esplorabile solo la città.
 - **Transizioni tra le mappe (già "trasporto rapido"):** non sono una tecnologia di teletrasporto né una risorsa di lore, ma semplici passaggi di gioco tra mappe: per Venezia sono una barca con dissolvenza; per Ravenna e SNAMRA una zona tra mura controllata da un corpo di guardia, con dissolvenza e caricamento. Le uniche eccezioni sono il teletrasporto segreto di Ferrara (§ 2.8) e i varchi diplomatici e commerciali descritti sopra, non militari.
 - **Ruolo e scala delle quattro mappe:** la mappa principale è la regione aperta; Venezia e Ravenna sono mappe urbane dense; SNAMRA è un'enclave industriale compatta con mercato, burocrazia e tecnici, non solo un banco di scambio. Le mappe separate non hanno tutte la stessa scala.
+- **Deserto e celle interne (decisione dell'utente, stato Approvata):** il Deserto Adriatico non è una zona vuota; densità, luoghi ed ecologia sono in § 4.8. Gli interni complessi (agglomerati dei clan, edifici della terraferma) sono celle interne caricate con una transizione e non aggiungono mappe principali alle quattro.
 
 Schema concettuale della mappa principale (non in scala; i confini esatti sono da precisare):
 
@@ -141,11 +142,11 @@ Nota: "Fremen" e "sietch" sono riferimenti di lavoro a Dune, utili per comunicar
 ### 2.7 Direzione creativa: Il Delta conteso
 {#direzione}
 
-- **Direzione portante:** **A — "Il Delta conteso"**, incentrata sul conflitto per il dominio del Delta e delle sue risorse. La filiera degli eliobionti è una leva centrale di potere, non l'unico motore della storia. Dettaglio: [Possibili direzioni — A]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}#direzione-a).
+- **Direzione portante:** **A, "Il Delta conteso"**, incentrata sul conflitto per il dominio del Delta e delle sue risorse. La filiera degli eliobionti è una leva centrale di potere, non l'unico motore della storia. Dettaglio: [Possibili direzioni, A]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}#direzione-a).
 - **Egemonia dinamica:** nessuna fazione è predestinata; ogni fazione ha una via distinta all'egemonia, ma alcune la desiderano e altre vi sono costrette dalle circostanze.
 - **Giocatore come motore dell'egemonia:** il giocatore decide chi governa (kingmaker, eminenza grigia, agente di una fazione) oppure governa lui stesso. L'egemonia personale è il finale più difficile e passa necessariamente da Porto Corsini, di cui il giocatore diventa capo; il finale di Porto Corsini si biforca tra egemonia della fazione (giocatore come eminenza grigia) ed egemonia personale (giocatore come capo).
 - **Stallo per inazione (Approvato): equilibrio oscillante, non erosivo.** Senza intervento del giocatore nessuna fazione raggiunge l'egemonia e il Delta resta in equilibrio. L'equilibrio non è immobile: una fazione può guadagnare un vantaggio temporaneo, poi un'altra la respinge; i vantaggi non si accumulano in modo irreversibile. Le oscillazioni sono finestre di opportunità che si aprono e si richiudono. Non c'è erosione cumulativa del Delta e **l'inazione non è un finale a sé**: nessun epilogo "nessun vincitore", nessun game over; l'epilogo del Delta scatta solo per azione del giocatore. Vedi [§ 2.9](#stallo).
-- **Catena dell'Esarcato non automatica:** Ravenna non vince automaticamente. Il giocatore crea le occasioni che rendono possibile la catena Porto Garibaldi → Porto Corsini → SNAMRA → Venezia → Fremen.
+- **Catena dell'Esarcato non automatica:** Ravenna non vince automaticamente. Il giocatore crea le occasioni che rendono possibile la catena Porto Garibaldi, Porto Corsini, SNAMRA, Venezia e Fremen.
 - **Stato:** **Approvata** come direzione creativa portante. Restano **Candidati** il quadro dettagliato delle fazioni e i loro rapporti ([Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %})); restano **esplorativi e aperti** i dettagli, i rischi e i nodi critici (§ 4.7). Le direzioni B, C e D restano esplorative e non approvate, salvo l'innesto di D come apertura descritto in § 2.8.
 
 ### 2.8 Apertura nel deserto, protagonista e origini
@@ -153,7 +154,7 @@ Nota: "Fremen" e "sietch" sono riferimenti di lavoro a Dune, utili per comunicar
 
 Dettaglio completo in [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}). Sintesi delle decisioni:
 
-- **A + D — D come apertura, A come sviluppo (Approvata come struttura dell'apertura).** Il gioco comincia nel deserto, con il protagonista che si sveglia in un insediamento dei Fremen senza memoria; il deserto e i clan sono l'apertura e il tutorial. Il cuore resta la Direzione A. La Direzione D resta **Esplorativa** come direzione autonoma.
+- **A + D: D come apertura, A come sviluppo (Approvata come struttura dell'apertura).** Il gioco comincia nel deserto, con il protagonista che si sveglia in un insediamento dei Fremen senza memoria; il deserto e i clan sono l'apertura e il tutorial. Il cuore resta la Direzione A. La Direzione D resta **Esplorativa** come direzione autonoma.
 - **Risveglio e amnesia (Approvati).** Il protagonista si sveglia senza ricordi in un insediamento dei Fremen (nome di lavoro: "sietch"); è stato trovato vivo e svenuto sul luogo di un agguato di predoni a un piccolo gruppo di cinque bolognesi, non una carovana. Il tipo di amnesia scelto è l'**identità contesa**: una verità nascosta, una memoria cancellata dal trauma e versioni diverse offerte da chi lo ricorda, predoni, documenti e indizi. Le fazioni non sanno di custodire pezzi di un puzzle sulla sua identità; l'unica eccezione sono i due ambasciatori bolognesi descritti in § 2.10.
 - **Perché i Fremen lo tengono in vita (Approvato).** Non per profezia, ma perché non capiscono come un uomo nudo, ferito e svenuto sia sopravvissuto giorni nel deserto mentre gli altri cadaveri sono rinsecchiti. Il clan è diviso. In questa fase il protagonista **non è "il prescelto" né "uno di noi"**: è un mistero da capire, e ogni conoscenza è preziosa per sopravvivere. La fase è anche il tutorial naturale del gioco.
 - **Predoni (Approvati come briganti disperati).** Non sono una nuova fazione e non sono ostili a prescindere: sono spinti dalla necessità, possono diventare neutrali o amichevoli e sono una risorsa di pettegolezzi, piccoli commerci e informazioni. Possono custodire tracce dell'agguato.
@@ -161,7 +162,7 @@ Dettaglio completo in [Protagonista, apertura e origini]({{ site.baseurl }}{% li
 - **Identità del protagonista (Approvata).** È un **sintetico prototipo di Bologna**, il primo indistinguibile da un umano, e **non sa di esserlo**; nemmeno il giocatore lo sa all'inizio. Prima dell'agguato era una **spia di Bologna** in un piccolo gruppo che cercava di contattare i Fremen per valutare gli eliobionti puri; la copertura era quella di un agente commerciale in esplorazione per valutare canali commerciali. Il corpo è progettato per resistere a condizioni peggiori di quelle umane; dopo il trauma è entrato in stand-by, permettendogli di sopravvivere per giorni e causando l'amnesia. **Nessuno nel Delta lo sa**, né i Fremen né l'Abbazia né le fazioni locali; l'unica eccezione sono i due ambasciatori bolognesi, uno a Ravenna e uno a Venezia, che conoscono la natura sintetica e il vero scopo della missione (§ 2.10).
 - **Bologna e Ferrara (Approvate come potenze di sfondo).** Due città-stato della **terraferma** in guerra fredda fra loro, non fazioni del gioco; compaiono solo con due piccoli avamposti al margine ovest e traspaiono da registrazioni, terminali, note e pochi personaggi. **Bologna:** oligarchia accademica, ricerca di base, università percepita come autorità benevola, sintetici di basso livello noti come robot; il suo avamposto è un piccolo campo all'angolo sudovest della mappa, gestito da alcuni umani e da vari sintetici di prima generazione scambiati per robot. **Ferrara:** Ducato (riferimento all'antico ducato estense), oligarchia che controlla anche l'accademia, ricerca applicata e militare, teletrasporto; il suo avamposto è una vecchia stazione di pompaggio eliobiontico in territorio dell'Abbazia, con un ricevitore del teletrasporto installato di nascosto. Non conquistano il Delta per deterrenza reciproca, paura dello scontro totale, difficoltà del Delta (Venezia e Ravenna sono rivali, ma di fronte a un aggressore esterno un'alleanza difensiva è probabile) e impossibilità politica di un'alleanza tra loro. Dettagli di lore rinviati a DLC o capitoli successivi.
 - **Armi segrete (Approvate come assegnazione e caratteristiche descritte).** **Bologna:** sintetici; il protagonista è il prototipo segreto, inviato anche come test operativo. **Ferrara:** teletrasporto tra stazione trasmittente e ricevente, al massimo tre o quattro persone, almeno un giorno di ricarica, usato per merci preziose e piccoli gruppi sotto copertura; gli eliobionti puri potrebbero modificarlo o ampliarne il funzionamento. Entrambe sono segreto militare e nessuna città conosce la tecnologia dell'altra. Il teletrasporto di Ferrara è distinto dalle transizioni tra mappe di § 4.5.
-- **Rivelazione dopo il primo livello di finale, post-game e avamposti (Approvati).** Il **primo livello di finale** è l'**epilogo del Delta**: chiude la lotta per il potere (chi governa, con quale assetto, con quali conseguenze). La rivelazione sulla natura sintetica è un'informazione, non una scelta, e arriva **dopo l'epilogo del Delta e prima della vera fine** (non è un cliffhanger dopo la fine del gioco). Dopo l'epilogo del Delta si continua a giocare, senza level cap, con un mondo che cambia. La domanda sulla fedeltà (fazione, sé stesso, Bologna, Ferrara) resta irrisolta, eventualmente rafforzata dai commenti dei companion. Gli avamposti sono visitabili, **prima dell'epilogo del Delta, solo nel cortile con i mercanti**; per la rotazione degli effettivi nessuno della guarnigione conosce il protagonista. Per entrare nell'avamposto di Bologna serve una **parola d'ordine**; per quello di Ferrara bisogna **mandare un messaggio tramite i sistemi di comunicazione**. Dopo l'epilogo del Delta e la rivelazione, l'ingresso nell'avamposto scelto è la **vera fine** del gioco. Restano aperti scena della rivelazione, parola d'ordine, protocollo dei messaggi, soglia, eventuale epilogo breve, HUD/percezione/reboot e nome in-world dei sintetici.
+- **Rivelazione dopo il primo livello di finale, post-game e avamposti (Approvati).** Il **primo livello di finale** è l'**epilogo del Delta**: chiude la lotta per il potere (chi governa, con quale assetto, con quali conseguenze). La rivelazione sulla natura sintetica è un'informazione, non una scelta, e arriva **dopo l'epilogo del Delta e prima della vera fine** (non è un cliffhanger dopo la fine del gioco). Dopo l'epilogo del Delta si continua a giocare, senza level cap come nel resto del gioco, con un mondo che cambia. La domanda sulla fedeltà (fazione, sé stesso, Bologna, Ferrara) resta irrisolta, eventualmente rafforzata dai commenti dei companion. Gli avamposti sono visitabili, **prima dell'epilogo del Delta, solo nel cortile con i mercanti**; per la rotazione degli effettivi nessuno della guarnigione conosce il protagonista. Per entrare nell'avamposto di Bologna serve una **parola d'ordine**; per quello di Ferrara bisogna **mandare un messaggio tramite i sistemi di comunicazione**. Dopo l'epilogo del Delta e la rivelazione, l'ingresso nell'avamposto scelto apre la **vera fine** del gioco; dopo i titoli di coda il ritorno alla soglia è opzionale. Restano aperti scena della rivelazione, parola d'ordine, protocollo dei messaggi, segnalazione della soglia, eventuale epilogo breve, HUD/percezione/reboot e nome in-world dei sintetici.
 
 ### 2.9 Stallo e inazione: equilibrio oscillante
 {#stallo}
@@ -182,7 +183,7 @@ Dettaglio completo in [Protagonista, apertura e origini]({{ site.baseurl }}{% li
 
 #### Due domande diverse, non un unico puzzle
 
-- **La ricerca delle origini** — «chi sono, da dove vengo, cosa facevo prima dell'agguato?» — è il motore che il personaggio e il giocatore conoscono e dichiarano. È un mistero ordinario, in gran parte ricostruibile: copertura di agente commerciale, missione di esplorazione, un gruppo scomparso.
+- **La ricerca delle origini** («chi sono, da dove vengo, cosa facevo prima dell'agguato?») è il motore che il personaggio e il giocatore conoscono e dichiarano. È un mistero ordinario, in gran parte ricostruibile: copertura di agente commerciale, missione di esplorazione, un gruppo scomparso.
 - **La verità sintetica** è il puzzle importante, ma non è il motore iniziale. Né il personaggio né il giocatore sanno che esiste: emerge piano piano da indizi sparsi e, quando arriva, rilegge tutto il resto.
 - **Nessuno nel Delta sa di custodire pezzi del puzzle**, perché nessuno sa che ci sia un puzzle. Le fazioni non sono depositarie di frammenti: le tracce sono inerte (memorie di pochi, documenti, protocolli, reazioni, dettagli del corpo).
 - La politica non serve a mettere insieme i pezzi: serve perché **per muoversi, farsi credere e arrivare alle persone che possono dire qualcosa sulle proprie origini bisogna entrare nelle reti di potere**.
@@ -202,7 +203,7 @@ Dettaglio completo in [Protagonista, apertura e origini]({{ site.baseurl }}{% li
 #### Come si tengono insieme
 
 - I quattro strati non sono fasi rigide: lo **Strato 1** apre il gioco e fornisce il pretesto per entrare nelle dispute; lo **Strato 2** lega le scelte a un luogo e a delle persone; lo **Strato 3** rende pensabile l'egemonia personale; lo **Strato 4** rilegge tutto dopo la rivelazione.
-- La **distanza tra i tre livelli** — copertura pubblica (agente commerciale), primo segreto (missione sotto copertura), segreto profondo (natura sintetica) — va costruita con indizi e comportamenti diversi, altrimenti la rivelazione arriva senza preparazione.
+- La **distanza tra i tre livelli** (copertura pubblica, agente commerciale; primo segreto, missione sotto copertura; segreto profondo, natura sintetica) va costruita con indizi e comportamenti diversi, altrimenti la rivelazione arriva senza preparazione.
 - **Rischio da evitare:** trasformare la verità sintetica in un puzzle che le fazioni custodiscono di proposito. Le fazioni hanno i loro interessi, sanno poco e in modo parziale, possono mentire o strumentalizzare, ma non conoscono il disegno d'insieme.
 
 #### Nodi aperti
@@ -219,20 +220,20 @@ Informazioni verificate sulle fonti (vedi § 8):
 
 - **Atlantropa** (in origine *Panropa*) è un progetto dell'architetto tedesco **Herman Sörgel**, ideato nel 1927 e presentato ufficialmente nel 1928.
 - Prevedeva una **diga idroelettrica sullo stretto di Gibilterra** e l'abbassamento del livello del Mediterraneo tra i **100 e i 200 metri**, per ricavare energia e nuove terre (circa **576.000 km²**).
-- Altre opere previste: diga sui **Dardanelli** (per contenere il Mar Nero), diga **Sicilia–Tunisia** (divide il bacino occidentale e orientale, con abbassamenti successivi), estensione del **canale di Suez**, e un progetto sul **fiume Congo** per creare un grande lago nel bacino del Ciad e irrigare il Sahara.
+- Altre opere previste: diga sui **Dardanelli** (per contenere il Mar Nero), diga **Sicilia-Tunisia** (divide il bacino occidentale e orientale, con abbassamenti successivi), estensione del **canale di Suez**, e un progetto sul **fiume Congo** per creare un grande lago nel bacino del Ciad e irrigare il Sahara.
 - Il deficit idrico da evaporazione avrebbe abbassato il livello di circa 1,6 m all'anno, accelerabile con pompe.
 - Conseguenze e criticità già note all'epoca: aumento della salinità, terre emerse in gran parte desertiche e salate, possibili effetti sul clima e sulla corrente del Golfo, rischi sismici e vulcanici, impatto sulle città portuali (Genova, Trieste), e un'impronta eurocentrica e coloniale ("Eurafrica").
 - Sörgel cercò l'appoggio politico dei regimi dell'epoca, tra cui Mussolini e Hitler.
 - Dettaglio utile: Sörgel prevedeva di **preservare la Laguna di Venezia come lago**, collegato al nuovo mare da un canale. La città sarebbe diventata una "città-lago".
 - Il progetto perse slancio nel secondo dopoguerra; l'Istituto Atlantropa lo dichiarò superato nel 1958 e fu sciolto nel 1960.
 
-**Nella nostra storia:** l'Unione federale riprende il progetto con il nome **Neo Atlantropa** — continuità tecnica, rottura politica ed etica con Atlantropa — e lo realizza in parte: le dighe esistono e funzionano, ma non tutte le infrastrutture di produzione e trasporto dell'energia vengono completate. Da qui la crisi energetica e il fallimento dell'Unione nelle guerre per le risorse.
+**Nella nostra storia:** l'Unione federale riprende il progetto con il nome **Neo Atlantropa** (continuità tecnica, rottura politica ed etica con Atlantropa) e lo realizza in parte: le dighe esistono e funzionano, ma non tutte le infrastrutture di produzione e trasporto dell'energia vengono completate. Da qui la crisi energetica e il fallimento dell'Unione nelle guerre per le risorse.
 
 ---
 
 ## 4. Esplorazioni e proposte non consolidate
 
-Le voci seguenti sono **esplorative** o **candidate**: non sono decisioni.
+Le voci seguenti raccolgono esplorazioni, proposte e precisazioni. Lo stato è indicato in ciascuna voce: solo **Approvata** indica una decisione.
 
 ### 4.1 Geografia del Deserto Adriatico: tre fasce
 
@@ -240,8 +241,8 @@ Il fondale adriatico non è uniforme. Una lettura dei dati batimetrici suggerisc
 
 | Fascia | Profondità | Paesaggio proposto | Stato |
 |---|---|---|---|
-| Adriatico nord (piattaforma continentale, da Chioggia alla linea Ancona–Zara) | media ~43 m, raramente oltre 100 m | Deserto di dune sabbiose, caldissimo, percorso dalla bora | Candidata |
-| Adriatico centrale (fossa di Pomo/Jabuka) | fino a ~270–283 m | Conca salina, lago salmastro o distesa di sale | Esplorativa |
+| Adriatico nord (piattaforma continentale, da Chioggia alla linea Ancona-Zara) | media ~43 m, raramente oltre 100 m | Deserto di dune sabbiose, caldissimo, percorso dalla bora | Candidata |
+| Adriatico centrale (fossa di Pomo/Jabuka) | fino a ~270-283 m | Conca salina, lago salmastro o distesa di sale | Esplorativa |
 | Adriatico sud (fossa sud-adriatica) | fino a ~1.233 m; soglia di Otranto ~780 m | "Mare Morto": mare interno profondo, salino, senza vita | Esplorativa |
 
 Nomi di lavoro proposti:
@@ -249,6 +250,8 @@ Nomi di lavoro proposti:
 - **Delta Fossile:** il vecchio delta del Po, dove il fiume si esaurisce.
 - **Le Terre Sommerse:** nome poetico del deserto, con ambiguità voluta (terre un tempo sommerse, oggi emerse; civiltà inabissate).
 - **Venezia città-lago:** la laguna conservata secondo un'idea già di Atlantropa, ripresa da Neo Atlantropa.
+
+**Deserto abitato.** Le tre fasce non sono spazi vuoti: campi di raccolta di eliobionti, agglomerati sotterranei dei clan, relitti, piattaforme offshore al largo di Ravenna, oasi, flora e fauna danno contenuto alle dune. Dettaglio e stato in § 4.8.
 
 ### 4.2 Clima e ambiente
 
@@ -262,15 +265,15 @@ Da definire (esplorativo):
 
 ### 4.3 Fazioni e società
 
-Sedi e concetti approvati: vedi § 2.4. Il quadro aggiornato delle fazioni — identità, gerarchie, risorse, rapporti, correnti interne e vie all'egemonia — è nel documento dedicato [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}). Stato complessivo: **Candidato** (proposta dell'utente; la direzione è approvata, il quadro delle fazioni non è ancora una decisione formale).
+Sedi e concetti approvati: vedi § 2.4. Il quadro aggiornato delle fazioni (identità, gerarchie, risorse, rapporti, correnti interne e vie all'egemonia) è nel documento dedicato [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}). Stato complessivo: **Candidato** (proposta dell'utente; la direzione è approvata, il quadro delle fazioni non è ancora una decisione formale).
 
 Sintesi:
 
-- **Venezia:** eredi della Serenissima, Stato commerciale e schiavista; vetro, schiavi; controlla il commercio nel Triveneto, con i Balcani e nella pianura padana; Chioggia è l'hub delle carovane. **Rivale dell'Esarcato**, ma non confinano: il cuscinetto Porto Garibaldi–Abbazia li separa. **Tregua armata pubblica** con i Fremen (dazi e tracciati prestabiliti, sparizione di chi esce dai tracciati); commercia con tutti.
+- **Venezia:** eredi della Serenissima, Stato commerciale e schiavista; vetro, schiavi; controlla il commercio nel Triveneto, con i Balcani e nella pianura padana; Chioggia è l'hub delle carovane. **Rivale dell'Esarcato**, ma non confinano: il cuscinetto Porto Garibaldi-Abbazia li separa. **Tregua armata pubblica** con i Fremen (dazi e tracciati prestabiliti, sparizione di chi esce dai tracciati); commercia con tutti.
 - **Abbazia di Pomposa:** fazione religiosa e mistica cattolica; banca dei semi, erbari, tomi, orti botanici, medicina, droghe, chimica. Rispetto e scambio con i Fremen; guerra totale con Ravenna.
 - **Porto Garibaldi:** fazione militare e tecnologica; campi di Comacchio (energia per la costa, ma sabotabili e senza leva decisiva grazie a generatori e accumulatori locali), manufatti (nuclei, celle, esoscheletri, robot), esercito; gerarchia militare democratica per competenze. Guerra aperta con i Fremen; non sa raffinare i propri ceppi grezzi e dipende da SNAMRA.
 - **Porto Corsini:** fazione anarchica e libertaria; rete occulta, mobilità nel deserto, tute distillanti; influenza occultamente SNAMRA con ricatti, corruzione e simili. Lealtà assoluta ai Fremen; rapporti amichevoli o neutri con tutti.
-- **Ravenna — Esarcato Neobizantino:** teocrazia; clero corrotto, mercenari appenninici, ceramica di Faenza; controlla territorialmente la Romagna e le rotte verso il centro Italia; guerra totale con l'Abbazia. Vuole la filiera, le vetrerie e le rotte commerciali di Venezia, e le ceramiche e le rotte dell'Esarcato sono ambite da Venezia.
+- **Ravenna, Esarcato Neobizantino:** teocrazia; clero corrotto, mercenari appenninici, ceramica di Faenza; controlla territorialmente la Romagna e le rotte verso il centro Italia; guerra totale con l'Abbazia. Vuole la filiera, le vetrerie e le rotte commerciali di Venezia, e le ceramiche e le rotte dell'Esarcato sono ambite da Venezia.
 - **SNAMRA (ex SNAM/ANIC):** non è una vera fazione; polo chimico e di raffinazione, unica realtà interamente off-grid; **formalmente Ravenna ma di fatto autonoma** (rete energetica propria, difese proprie impenetrabili, burocrazia propria in grado di gestire tutto); raffina ceppi grezzi forniti da Porto Garibaldi e Porto Corsini, produce derivati di grado industriale per la Costa (non su scala enorme) e parte dei raffinati alimenta l'impianto; Porto Corsini la influenza occultamente; porto franco neutrale con mappa propria. L'Esarcato sospetta l'influenza di Porto Corsini ma non ha prove, perché gli Inquisitori non hanno potere dentro l'Impianto.
 - **I clan del deserto ("Fremen", nome di lavoro):** **concetto Approvato** (esistenza, ruolo di coltivatori/raccoglitori, monopolio dei ceppi puri); **profilo culturale Candidato** ([Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %})); **nome, cultura e riti originali Aperti**. Discendenti di pescatori e portuali di un mare morto da 210 anni; conservano un lessico marinaresco applicato al deserto (la "nave" è il relitto, il "porto" è una conca tra le dune, "pescare" è scavare relitti); vivono in agglomerati sotterranei; l'acqua è sacra; navigano con la bora; scavano relitti e rovine affiorate. Sanno coltivare i ceppi eliobiontici migliori e hanno le tute distillanti migliori. Nomi di lavoro: *Pescatori di Sabbia*, *Arenai*, *Figli della Bora*.
 
@@ -283,12 +286,12 @@ Altre proposte esplorative precedenti, non ancora integrate nel quadro:
 
 Tema centrale proposto: **l'acqua come potere** e **il mare come arma** (chi vuole farlo tornare, a quale prezzo?).
 
-La direzione creativa è **approvata** (§ 2.7): l'esito del conflitto è **dinamico**; qualsiasi fazione può arrivare a dominare il territorio, con una via distinta; SNAMRA non è una fazione ma una leva in mano a chi la influenza. Il giocatore decide chi governa oppure **governa lui stesso**: l'egemonia personale è il finale più difficile e passa necessariamente da Porto Corsini, di cui il giocatore diventa capo. Senza intervento del giocatore, il Delta resta in **stallo** e nessuna fazione raggiunge l'egemonia. La filiera degli eliobionti è una leva centrale di potere, non l'unico motivo di conflitto. Il quadro dettagliato delle fazioni resta **Candidato**. Vedi [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Possibili direzioni — A]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}#direzione-a).
+La direzione creativa è **approvata** (§ 2.7): l'esito del conflitto è **dinamico**; qualsiasi fazione può arrivare a dominare il territorio, con una via distinta; SNAMRA non è una fazione ma una leva in mano a chi la influenza. Il giocatore decide chi governa oppure **governa lui stesso**: l'egemonia personale è il finale più difficile e passa necessariamente da Porto Corsini, di cui il giocatore diventa capo. Senza intervento del giocatore, il Delta resta in **stallo** e nessuna fazione raggiunge l'egemonia. La filiera degli eliobionti è una leva centrale di potere, non l'unico motivo di conflitto. Il quadro dettagliato delle fazioni resta **Candidato**. Vedi [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Possibili direzioni, A]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}#direzione-a).
 
 ### 4.4 Tono, estetica e riferimenti
 
 - **Formula di lavoro:** *Fallout* (terraferma: rovine, rifugi, fazioni, umorismo nero) + *Dune* (deserto: dune, vento, clan, acqua sacra) + Italia.
-- **Tono proposto:** "spaghetti post-apocalittico" — commedia all'italiana, neorealismo, giallo, cinema post-apocalittico italiano di serie B (Castellari, Martino), con un fondo di tecnocrazia e futurismo europeo.
+- **Tono proposto:** "spaghetti post-apocalittico": commedia all'italiana, neorealismo, giallo, cinema post-apocalittico italiano di serie B (Castellari, Martino), con un fondo di tecnocrazia e futurismo europeo.
 - **Estetica:** dighe, cemento, idroelettrico, razionalismo, Olivetti, design italiano, infrastrutture dell'Europa unita; non l'America anni '50 di Fallout.
 - **Elementi visivi:** relitti di navi nel deserto (riferimento reale: il cimitero di navi del Lago d'Aral), porti senza mare, dune modellate dalla bora, saline, canali, autostrade trasformate in carovaniere.
 - **Da evitare:** vermi giganti, spezia, profezia, messia e altri elementi distintivi di Dune; Pip-Boy, Vault-Tec, Brotherhood of Steel, S.P.E.C.I.A.L. e altri nomi di Fallout; il folklore italiano da cartolina.
@@ -325,7 +328,7 @@ Nome proposto per i microorganismi: **eliobionti** (da *elio-*, "sole", e *-bion
 
 #### 4.6.2 Collocazione nella timeline
 
-- La scoperta avviene **dopo il fallimento di Neo Atlantropa (2060)** e **prima del 2077**: attorno al **2061–2063** (date indicative), seguita dai primi impianti pilota e ricadute civili nel **2063–2069**. La sequenza è vincolante: se fosse avvenuta prima, avrebbe potuto rilanciare Neo Atlantropa; se non fosse arrivata dopo il fallimento, il progetto lo avrebbe reso inutile.
+- La scoperta avviene **dopo il fallimento di Neo Atlantropa (2060)** e **prima del 2077**: attorno al **2061-2063** (date indicative), seguita dai primi impianti pilota e ricadute civili nel **2063-2069**. La sequenza è vincolante: se fosse avvenuta prima, avrebbe potuto rilanciare Neo Atlantropa; se non fosse arrivata dopo il fallimento, il progetto lo avrebbe reso inutile.
 - Il ritiro del mare è **precedente** alla scoperta (le dighe funzionano già); l'aridità e il caldo estremo sono **successivi** alla guerra del 2077.
 - Negli anni '70 l'Unione sceglie di non riprendere Neo Atlantropa: la priorità è riavviare la filiera industriale con l'energia eliobiontica. La bioelettricità resta una via regionale, artigianale e complementare, non un'energia infinita.
 
@@ -339,7 +342,7 @@ Nome proposto per i microorganismi: **eliobionti** (da *elio-*, "sole", e *-bion
 
 1. **Raccolta e coltivazione.** Gli eliobionti grezzi si raccolgono nel Deserto Adriatico. I clan del deserto sono gli unici a saperli **coltivare** con purezza elevata; il deserto diventa così una zona ambita ma difesa. Il Deserto resta fuori dalla filiera industriale della Costa e i Fremen si gestiscono con le proprie risorse (restano gli scambi già previsti con Abbazia e Porto Corsini). Porto Garibaldi e Porto Corsini riforniscono SNAMRA di ceppi grezzi.
 2. **Raffinazione.** **SNAMRA** (ex SNAM/ANIC) raffina i ceppi grezzi fino a un grado industriale, lontano dalla purezza dei ceppi forniti dai Fremen. Riceve i ceppi grezzi da Porto Garibaldi (che non è in grado di raffinare i propri) e da Porto Corsini. Parte dei ceppi raffinati serve ad alimentare l'impianto stesso.
-3. **Produzione chimica.** **SNAMRA** produce derivati — medicinali, sostanze, droghe — di grado industriale, lontano dalla qualità delle sostanze fornite dall'Abbazia. La produzione soddisfa le richieste della Costa e non è su scala enorme.
+3. **Produzione chimica.** **SNAMRA** produce derivati (medicinali, sostanze, droghe) di grado industriale, lontano dalla qualità delle sostanze fornite dall'Abbazia. La produzione soddisfa le richieste della Costa e non è su scala enorme.
 4. **Produzione di manufatti.** **Porto Garibaldi** produce nuclei, celle, esoscheletri e robot negli impianti prebellici di alta qualità. I dispositivi artigianali (vetro e ceramica) restano alla portata di Venezia, Faenza e degli artigiani locali, ma sono meno potenti di quelli industriali. SNAMRA non produce manufatti.
 5. **Energia.** I **campi biofotovoltaici di Comacchio**, controllati da Porto Garibaldi, alimentano la costa e possono alimentare anche l'industria, ma sono vulnerabili a sabotaggi sia i campi sia le linee di trasporto dell'elettricità. Le singole fazioni dispongono inoltre di generatori, impianti biofotovoltaici e accumulatori propri, meno efficienti: Porto Garibaldi non ha quindi una leva energetica decisiva. **SNAMRA** è l'unica realtà interamente off-grid: è alimentata da parte dei ceppi raffinati e richiede periodicamente eliobionti freschi.
 
@@ -353,7 +356,7 @@ Nome proposto per i microorganismi: **eliobionti** (da *elio-*, "sole", e *-bion
 
 #### 4.6.6 Note critiche (non decisioni)
 
-- **Potenziale e filiera incompiuta.** Il biofotovoltaico reale produce circa 0,5–0,8 W/m² in laboratorio (con cianobatteri mutati), e nella fiction i ceppi mutati e l'ingegnerizzazione SNAM/ANIC sono più efficienti (vedi § 8). Il punto non è un'inidoneità fisica all'industria pesante: con una filiera industriale pienamente sviluppata il biofotovoltaico sarebbe adatto anche all'industria pesante. Nella UE ante 2077 quella filiera non si era formata: esistevano "isole" geografiche sviluppate ma non connesse, tutto dipendeva ancora dalla produzione del Delta e non si era arrivati a una coltivazione diffusa efficiente. Nel 2287 la filiera è ancora incompleta e non rende ancora il biofotovoltaico adatto all'industria pesante: SNAMRA produce solo per soddisfare le richieste della Costa; il Deserto resta fuori e i Fremen si gestiscono con le proprie risorse. Restano da definire efficienza, accumulatori e acqua.
+- **Potenziale e filiera incompiuta.** Il biofotovoltaico reale produce circa 0,5-0,8 W/m² in laboratorio (con cianobatteri mutati), e nella fiction i ceppi mutati e l'ingegnerizzazione SNAM/ANIC sono più efficienti (vedi § 8). Il punto non è un'inidoneità fisica all'industria pesante: con una filiera industriale pienamente sviluppata il biofotovoltaico sarebbe adatto anche all'industria pesante. Nella UE ante 2077 quella filiera non si era formata: esistevano "isole" geografiche sviluppate ma non connesse, tutto dipendeva ancora dalla produzione del Delta e non si era arrivati a una coltivazione diffusa efficiente. Nel 2287 la filiera è ancora incompleta e non rende ancora il biofotovoltaico adatto all'industria pesante: SNAMRA produce solo per soddisfare le richieste della Costa; il Deserto resta fuori e i Fremen si gestiscono con le proprie risorse. Restano da definire efficienza, accumulatori e acqua.
 - **Acqua.** I dispositivi biofotovoltaici reali richiedono ambiente umido/elettrolita. Nel deserto arido l'acqua diventa un vincolo (e un possibile tema: chi controlla l'acqua controlla l'energia). Da decidere.
 - **Rischio reskin.** Nuclei/celle/pannelli ricalcano fusione/celle/reattori di Fallout: l'originalità va cercata nel ciclo di vita (coltivazione, purezza, raffinazione, ricarica solare, mortalità, vetro/ceramica), non nella mappatura 1:1.
 - **Rischio Dune.** "Eliobionti come spezia di Arrakis" è la somiglianza più pericolosa: differenza qualitativa da costruire (esseri viventi, valore energetico e militare, nessuna mistica né prescienza).
@@ -368,6 +371,98 @@ La direzione è approvata (§ 2.7); restano esplorativi i dettagli e i nodi crit
 - **Rischi:** mondo passivo in attesa del giocatore; onnipotenza senza costi; finali tutti uguali (per esempio "indebolisci X, installa un fantoccio, vinci"); fazioni ridotte a pedine. Servono traiettorie autonome, reazioni e contromosse, oscillazioni leggibili come finestre di opportunità, soglie leggibili, costi irreversibili.
 - **Nodi aperti:** come rendere leggibili oscillazioni e finestre di opportunità senza farle sembrare rumore; come gestire le correnti interne; quanto ramificare gli esiti. Modello dello stallo: **equilibrio oscillante, non erosivo, senza finale d'inazione** ([§ 2.9](#stallo)).
 
+### 4.8 Deserto abitato, celle interne ed ecologia
+{#deserto-ecologia}
+
+> Stato: **Approvata** (decisione dell'utente) per deserto abitato, celle interne, dune e visibilità. L'ecologia di dettaglio resta **Aperta** ed è rinviata in gran parte a Concept Development.
+
+- **Il deserto non è vuoto.** È meno denso della costa, ma contiene campi di raccolta di eliobionti, agglomerati sotterranei dei clan (nome di lavoro "sietch"), relitti, le piattaforme offshore esistenti al largo di Ravenna, piccole oasi con piante e semi, fauna e flora desertiche.
+- **Celle interne.** Gli agglomerati sotterranei hanno un ingresso con transizione verso una mappa interna separata, trattata come cella interna al pari degli edifici complessi della terraferma. Le celle non aggiungono mappe principali: la mappa principale resta la regione aperta, le mappe separate restano Venezia, Ravenna e SNAMRA.
+- **Dune e visibilità.** Il deserto è di dune sabbiose; a livello del terreno il rilievo limita la vista e offre occultamento. Va considerato nel ritmo di esplorazione, nelle imboscate, nella navigazione e nello stealth.
+- **Ecologia da definire.** Flora, fauna, tipi di eliobionti, catene alimentari, oasi e risorse commestibili. Il dettaglio appartiene a Concept Development; in Ideation si registrano i ruoli: sopravvivenza, crafting, raccolta, ricette dell'Abbazia, pericoli ambientali.
+- **Coerenza.** Restano validi il deserto a tre fasce (§ 4.1), il monopolio dei clan sulla coltivazione dei ceppi puri e la filiera verso SNAMRA e Porto Garibaldi (§ 4.6).
+
+### 4.9 Attività, ritmo, crafting, combattimento, dialoghi e reputazione
+{#attivita-ritmo}
+
+> Stato: **Approvata** (decisione dell'utente) come indirizzo, compresa la sintesi del baricentro. Dettagli di sistema (soglie, ricette, alberi di dialogo, bilanciamento) rinviati a Concept Development.
+
+#### Baricentro: sintesi di A, B e C
+
+Baricentro approvato: **azione, intrigo e sopravvivenza**.
+
+- **Intrigo e spedizione.** Esplorazione, diplomazia, commercio e gioco di potere restano l'ossatura: il giocatore decide chi governa, come e a quale prezzo. La Direzione A resta portante.
+- **Azione.** Il combattimento è presente e regolare, non episodico o raro. Il gioco è un action RPG; l'equilibrio generale guarda a *Fallout 4*, con esclusione totale della gestione degli insediamenti.
+- **Sopravvivenza.** Calore, acqua, bora, sabbia, visibilità e notte pesano nel deserto e nelle rovine; in città e insediamenti la pressione si attenua. Non è un survival hardcore.
+- **Alternanza.** Le attività si distribuiscono tra le mappe con pesi diversi: la mappa principale tiene insieme deserto, terraferma e costa; Venezia e Ravenna sono dense di diplomazia, commercio e intrighi, con possibili scontri; SNAMRA è disarmata, quindi priva di combattimento e dominata da mercato e burocrazia.
+- **Superamento della formulazione precedente.** La proposta precedente descriveva il combattimento come episodico e costoso. La decisione dell'utente lo vuole presente e non troppo raro; resta il vincolo delle conseguenze quando ci sono testimoni o superstiti.
+
+#### Progressione e livello
+{#progressione}
+
+> Stato: **Approvata** (indicazione dell'utente). Dettagli su esperienza, abilità e bilanciamento rinviati a Concept Development.
+
+- **Nessun level cap.** Il livello non ha un tetto di design né prima né dopo l'epilogo del Delta; resta solo il limite tecnico del tipo di dato usato per registrarlo (per esempio 65535).
+- **Tutte le abilità sono raggiungibili.** Il giocatore può ottenere tutte le abilità anche senza finire il gioco, sulla falsariga di *Fallout 4*. Il completamento della storia non è un prerequisito.
+- **Riferimento e limiti.** *Fallout 4* è riferimento dichiarato per equilibrio e progressione. Elenco delle abilità, curva di esperienza, requisiti e interfaccia vanno definiti in Concept Development senza copiare nomi o alberi di *Fallout*.
+- **Tensione da verificare.** L'assenza di level cap e l'accesso a tutte le abilità riducono la specializzazione e possono indebolire la varietà delle build; il bilanciamento di sfide e ricompense va verificato in Concept Development.
+
+#### Dialoghi e reputazione
+
+- **Dialoghi.** Struttura simile a *Fallout 3*, con più di quattro opzioni di risposta; da evitare la ruota a quattro opzioni di *Fallout 4*. Dettaglio di interfaccia, scrittura e opzioni condizionate in Concept Development.
+- **Reputazione.** Reputazione per singola fazione e affinità o reputazione con singoli NPC. Prende il posto del karma generico di *Fallout 3*; resta aperto se mantenere anche una dimensione morale nascosta. Il sistema deve riflettere fazioni divise da interessi e correnti interne, senza allineamenti buoni o cattivi.
+- **Terminologia.** "Karma" è un riferimento di design, non un termine in-world. Nomi e interfaccia dovranno essere originali.
+- **Guardrail IP.** *Fallout 4* e *Fallout 3* sono riferimenti di equilibrio e di struttura, non modelli da copiare. Nessun nome, interfaccia, personaggio o asset di Fallout.
+
+#### Crafting
+
+- **Ambito esteso.** Comprende i dispositivi eliobiontici (nuclei, celle, pannelli), lavorazione di vetro e ceramica, riparazione e manutenzione, modifica di armi e armature, creazione di rimedi e sostanze dopo aver appreso le ricette dall'Abbazia.
+- **Saperi di luoghi e persone.** Le ricette si apprendono da artigiani, speziali e officine: Abbazia per medicina e sostanze, Murano e Venezia per vetro e ceramica, SNAMRA per chimica e raffinazione, Porto Garibaldi per manufatti e armi. Restano validi i tre livelli qualitativi prebellico, industriale e artigianale (§ 4.6.3).
+- **Confini.** Il crafting deve evitare il ciclo di raccolta di rifiuti e la scala infinita di potenziamento. Dettagli su ricette, componenti, postazioni e progressione in Concept Development.
+
+#### Combattimento, stealth e conseguenze
+
+- **Presenza.** Il combattimento deve esserci e non essere troppo raro; è una parte ordinaria dell'action RPG, bilanciata con esplorazione, diplomazia, commercio e sopravvivenza.
+- **Niente boss.** Nessuna boss fight e nessun boss da arena o da sacco di punti vita. Restano possibili nemici forti e pericolosi come incontri ordinari, da verificare in Concept Development.
+- **Testimoni e superstiti.** In presenza di testimoni o superstiti, i combattimenti incidono su reputazione e affinità e producono conseguenze nel mondo di gioco.
+- **Uccisioni stealth.** Eseguite correttamente senza essere scoperti, non portano conseguenze dirette su reputazione, affinità o mondo; al massimo sollevano dubbi o sospetti. Restano aperti gestione dei cadaveri, indagini, bersagli chiave e possibili abusi.
+- **VATS e simili.** Esclusi.
+
+### 4.10 Spostamenti tra le aree: offerta, motivi e filtri
+{#spostamenti}
+
+> Stato: **Esplorativa** (proposta di lavoro per il punto 2.5). Le voci riguardano motivi e filtri; quest, prezzi, tempi e level design restano fuori. Restano da decidere accesso, ordine consigliato e finestre di opportunità.
+
+#### Criteri condivisi
+
+- Ogni area offre almeno un motivo esclusivo, un motivo ripetibile e un filtro o costo d'accesso.
+- Nessuna area si riduce a un distributore di servizi o a un corridoio verso un'altra.
+- Nessuna area dipende da una sola quest: i motivi si intrecciano con il [motore a strati del protagonista](#motivazioni) e con la curiosità, il potere, le relazioni e le ricompense del giocatore.
+- Gli spostamenti rispettano gli accessi approvati (§ 2.3 e § 4.5): Venezia solo da Chioggia; Ravenna solo da Porto Corsini o SNAMRA; SNAMRA da Porto Corsini o Ravenna, disarmati.
+- Prima dell'epilogo del Delta gli avamposti di Bologna e Ferrara si visitano solo nel cortile dei mercanti.
+
+#### Matrice delle cinque aree
+
+| Area | Offerta esclusiva | Perché ci si va | Perché tornarci | Filtri e costi | Peso nel percorso |
+|---|---|---|---|---|---|
+| Deserto Adriatico | Clan e agglomerati sotterranei, ceppi puri, campi di raccolta, oasi, relitti, piattaforme offshore, tracce dell'agguato | Ricerca delle origini, debito con i Fremen, risorse rare, passaggio verso il Delta e gli avamposti | Raccolta ed ecologia, relazioni con i clan, luoghi pericolosi e segreti | Caldo, acqua, visibilità ridotta dalle dune, notte, ostilità di alcuni clan, lontananza da mercati e cure | Apertura e pressione di sopravvivenza; nel post-epilogo resta luogo di risorse e relazioni, con peso politico minore |
+| Delta e terraferma | Fazioni, mercati, snodi commerciali, Abbazia, Porto Garibaldi, Porto Corsini, campi di Comacchio, avamposti occidentali | Gioco politico, commercio, diplomazia, vendetta, controllo delle rotte, cure e ricette dell'Abbazia | Equilibrio oscillante, finestre di opportunità, nuovi assetti, servizi e risorse | Stallo, controlli, diffidenza, rischio di rappresaglie | Teatro principale della Direzione A e del baricentro; sempre presente |
+| Venezia | Vetro e ceramica di Murano, mercato e credito, politica della Serenissima, ambasciata di Bologna, rete commerciale | Merci pregiate, alleanze, credito, informazioni, contatti bolognesi | Commesse, diplomazia, nuove occasioni di credito, conseguenze degli equilibri | Accesso solo da Chioggia con barca; costi, dazi, gerarchie sociali, sorveglianza | Diplomazia, commercio e informazioni; la sopravvivenza pesa meno |
+| Ravenna | Esarcato Neobizantino, ceramica di Faenza, mercenari, ambasciata di Bologna, legittimazione politica | Legittimazione, affari, armi e mercenari, informazioni, pressione sull'Esarcato, contatti bolognesi | Appalti, mediazioni, mercenari, mutare degli equilibri, accesso a SNAMRA | Accesso solo da Porto Corsini o SNAMRA; varchi controllati, sorveglianza, gerarchie | Politica, istituzioni e forza; snodo per la via dell'Esarcato |
+| SNAMRA | Raffinazione, derivati chimici, medicine e sostanze, mercato franco, tecnici, burocrazia, sapere tecnico | Merci introvabili altrove, ricette e conoscenze, leva sulla filiera, contatti con i tecnici | Lotti, contratti, mediazione con la burocrazia, rifornimenti, nuovi assetti dopo Porto Corsini | Accesso da Porto Corsini o Ravenna; obbligo di entrare disarmati; burocrazia, difese proprie, influenza occulta di Porto Corsini | Leva economica e diplomatica; senza combattimento, tra mercato e burocrazia |
+
+#### Cosa cambia dopo l'epilogo del Delta e la rivelazione
+
+- Dopo l'epilogo del Delta e la rivelazione il mondo resta visitabile e cambia assetto: le stesse aree acquistano priorità diverse. Il deserto pesa meno come gioco politico e resta luogo di risorse, relazioni e memorie; il Delta mostra l'esito dell'egemonia; Venezia, Ravenna e SNAMRA riflettono il nuovo equilibrio e le vendette in sospeso.
+- La domanda sulla fedeltà sposta l'interesse verso gli avamposti di Bologna e Ferrara e verso i luoghi che parlano dell'origine del protagonista.
+- Approvato: dopo i titoli di coda il giocatore può scegliere di tornare alla soglia, cioè nel mondo subito prima di entrare nell'avamposto, dopo l'epilogo del Delta e la rivelazione, oppure tornare al menu principale. Può così esplorare l'altro ramo o rivedere le proprie scelte, senza annullare l'epilogo del Delta (vedi [Protagonista, § Ritorno alla soglia dopo i titoli di coda]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#fine)).
+
+#### Nodi aperti
+
+- L'accesso alle mappe è libero finché non si scoprono i filtri, oppure è regolato da permessi e reputazione?
+- Esiste un ordine consigliato di visita, o il giocatore è libero di muoversi secondo i motivi che scopre?
+- Quanto sono time-sensitive le finestre di opportunità dello stallo?
+
 ---
 
 ## 5. Alternative considerate e scartate
@@ -381,6 +476,7 @@ La direzione è approvata (§ 2.7); restano esplorativi i dettagli e i nodi crit
 | Dune copiato direttamente (vermi, spezia, messia) | Riferimento forte | Da evitare: copia di elementi protetti e perdita di identità |
 | A + D con D come dimensione materiale di A (opzione 1) o come doppio binario (opzione 2) | Modi possibili di combinare le due direzioni | Non scelti: l'utente ha preferito l'opzione 3, **D come apertura e A come sviluppo** (§ 2.8) |
 | Rivelazione sulla natura del protagonista dopo la vera fine, come cliffhanger | Ipotesi iniziale per tenere aperta la fedeltà | Superata: la rivelazione è un'informazione **dopo l'epilogo del Delta (primo livello di finale) e prima della vera fine**; il post-game continua e la vera fine è l'ingresso in un avamposto (§ 2.8) |
+| Fine definitiva con avviso esplicito e rigiocata completa per vedere l'altro avamposto | Mantenere la scelta come punto di non ritorno assoluto | Non scelta: preferito il ritorno opzionale alla soglia dopo i titoli di coda (vedi [Protagonista, § Ritorno alla soglia dopo i titoli di coda]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#fine)) |
 
 ---
 
@@ -389,16 +485,16 @@ La direzione è approvata (§ 2.7); restano esplorativi i dettagli e i nodi crit
 1. **Rischio "Dune cosplay".** I clan del deserto nascono come analoghi dei Fremen e i loro insediamenti come sietch. Serve un'identità originale (nomi, riti, lingua, economia) e nessun elemento distintivo di Dune.
 2. **Rischio "Dune mangia Fallout".** Se il deserto diventa la parte più forte, la terraferma rischia di essere un contorno. Il gioco dovrebbe vivere su entrambi i poli e sul loro confine (il delta).
 3. **Coerenza del clima.** "La guerra ha cambiato il clima" deve diventare un meccanismo interno chiaro, anche semplice, e restare coerente in tutta la timeline.
-4. **Coerenza di Neo Atlantropa.** La timeline approvata (§ 2.2) risponde: le risorse energetiche non bastano a completare le infrastrutture; la guerra Euro-Mediorientale (2052–2060) si logora; nel 2060 la Comunità Europea si discioglie e Neo Atlantropa fallisce (restano le dighe, mancano le infrastrutture); la bioelettricità è scoperta dopo (2061–2063), resta segreta, regionale e complementare; la Grande Guerra del 2077 distrugge l'Unione federale. Resta il compito di rendere visibili nel mondo queste ragioni. Chi gestisce oggi dighe e impianti è fuori dal gioco attuale ed è rinviato a lavori successivi.
+4. **Coerenza di Neo Atlantropa.** La timeline approvata (§ 2.2) risponde: le risorse energetiche non bastano a completare le infrastrutture; la guerra Euro-Mediorientale (2052-2060) si logora; nel 2060 la Comunità Europea si discioglie e Neo Atlantropa fallisce (restano le dighe, mancano le infrastrutture); la bioelettricità è scoperta dopo (2061-2063), resta segreta, regionale e complementare; la Grande Guerra del 2077 distrugge l'Unione federale. Resta il compito di rendere visibili nel mondo queste ragioni. Chi gestisce oggi dighe e impianti è fuori dal gioco attuale ed è rinviato a lavori successivi.
 5. **Le tre testate.** Se la radioattività non è un problema, la rovina italiana deriva da guerra, clima, crollo istituzionale e guerre per le risorse. Serve chiarezza su cosa ha distrutto cosa. Il mancato bombardamento del Delta ha ora una motivazione approvata (segreto noto solo all'Unione federale, nemico ignaro); resta aperta l'identità di chi ha lanciato.
 6. **Rischio "reskin" della microfusione.** Nuclei eliobiontici, celle eliobiontiche e pannelli ricalcano nuclei di fusione, celle e reattori di Fallout: l'originalità va giocata su coltivazione, purezza, raffinazione, ricarica solare e crafting, non sulla mappatura 1:1 dei nomi.
-7. **Plausibilità e filiera della bioelettricità.** Il biofotovoltaico reale è debole (circa 0,5–0,8 W/m² in laboratorio), ma nella fiction il limite è storico e di filiera, non di principio: sarebbe adatto anche all'industria pesante con una filiera pienamente sviluppata, che la UE ante 2077 non aveva raggiunto (isole geografiche sviluppate ma non connesse, produzione concentrata nel Delta, nessuna coltivazione diffusa efficiente). Nel 2287 la filiera resta incompleta e non ancora adatta all'industria pesante; SNAMRA produce solo per la Costa, il Deserto è fuori e i Fremen sono autosufficienti. Restano da definire efficienza, accumulo e acqua.
+7. **Plausibilità e filiera della bioelettricità.** Il biofotovoltaico reale è debole (circa 0,5-0,8 W/m² in laboratorio), ma nella fiction il limite è storico e di filiera, non di principio: sarebbe adatto anche all'industria pesante con una filiera pienamente sviluppata, che la UE ante 2077 non aveva raggiunto (isole geografiche sviluppate ma non connesse, produzione concentrata nel Delta, nessuna coltivazione diffusa efficiente). Nel 2287 la filiera resta incompleta e non ancora adatta all'industria pesante; SNAMRA produce solo per la Costa, il Deserto è fuori e i Fremen sono autosufficienti. Restano da definire efficienza, accumulo e acqua.
 8. **Acqua e umidità.** I pannelli biofotovoltaici reali richiedono un ambiente umido. Nel deserto arido l'acqua è sacra e scarsa: il vincolo può diventare un tema forte, ma va deciso.
 9. **Transizioni tra le mappe (già "trasporto rapido").** Non sono una tecnologia né una risorsa di lore: sono semplici passaggi di gioco con dissolvenza e caricamento (barca per Venezia da Chioggia; zona fra mura controllata da un corpo di guardia per Ravenna e SNAMRA). I varchi di Porto Corsini e SNAMRA sono diplomatici e commerciali, non teste di ponte militari. Ruoli e scala delle mappe sono definiti; resta da valutare in Concept Development il costo di struttura.
 10. **Scala della mappa.** 4 × 4 km è un'area densa più che vasta: va verificata la varietà di luoghi e la traversata. Le mappe separate hanno ruoli e scale distinti (§ 2.3): Venezia e Ravenna sono mappe urbane dense, SNAMRA un'enclave industriale compatta con mercato, burocrazia e tecnici.
 11. **Marchi e nomi.** "Mediterranean Atomic Tales", "The Sunken Lands", "eliobionti", "SNAMRA" ed "Esarcato Neobizantino" vanno verificati come marchi; esistono opere con titoli simili ("Atomic Tales" BBC, l'antologia "Radioactive Dreams"). "SNAM" è una società reale. "Dune", "Fremen", "sietch" non sono utilizzabili nel prodotto finale.
 12. **Tono e sensibilità.** Atlantropa ha radici coloniali e autoritarie; la cesura etica di Neo Atlantropa non cancella l'ambiguità dell'Unione (tecnocrazia, segreto militare, radici del progetto). La trasposizione va gestita con ambiguità critica, senza glorificazione.
-13. **Ruolo del giocatore e struttura di gioco.** L'identità di partenza è definita (§ 2.8): sintetico prototipo di Bologna, spia con amnesia, risvegliato nel deserto. Le motivazioni a entrare nel gioco di potere sono definite come **motore a strati** — identità, debito con i Fremen, costruzione di sé, resa dei conti con Bologna e Ferrara (§ 2.10). Restano da definire la struttura complessiva e il rapporto tra apertura e gioco di potere.
+13. **Ruolo del giocatore e struttura di gioco.** L'identità di partenza è definita (§ 2.8): sintetico prototipo di Bologna, spia con amnesia, risvegliato nel deserto. Le motivazioni a entrare nel gioco di potere sono definite come **motore a strati**: identità, debito con i Fremen, costruzione di sé, resa dei conti con Bologna e Ferrara (§ 2.10). Restano da definire la struttura complessiva e il rapporto tra apertura e gioco di potere.
 14. **Moltiplicazione degli esiti.** Egemonia dinamica, giocatore come mente occulta, egemonia personale e stallo per inazione ampliano molto le varianti narrative: in Concept Development andrà verificato quanto ramificare e cosa mostrare davvero al giocatore.
 15. **Rischio reskin delle fazioni.** I Fremen e le tute distillanti sono vicini a *Dune*; Porto Garibaldi è vicino alla Confraternita d'Acciaio di *Fallout 4* (ma con esoscheletri in kevlar, niente power armor, niente mistica); Porto Corsini è vicino a Goodneighbor solo come tono. I riferimenti servono a comunicare l'idea, non a essere copiati. Per i Fremen va costruita un'identità più radicata nel "mare prosciugato": scafandri, rotte, cisterne, vento, relitti.
 16. **Il catalizzatore.** Perché il giocatore è l'unico a poter rompere lo stallo? La risposta non può essere il prescelto; deve essere posizionale. L'identità definita (§ 2.8) offre una base: è un estraneo senza lealtà locali, con un passato conteso, un corpo anomalo e un'origine esterna (Bologna). La credibilità e i limiti di questo ruolo restano da verificare.
@@ -412,6 +508,12 @@ La direzione è approvata (§ 2.7); restano esplorativi i dettagli e i nodi crit
 24. **Rivelazione, epilogo e soglia.** La rivelazione **dopo l'epilogo del Delta e prima della vera fine** deve essere ineludibile e preparata da indizi; il post-game deve mostrare un mondo realmente cambiato; l'ingresso nell'avamposto deve essere un atto volontario e chiaramente segnalato come punto di non ritorno. Restano aperti scena, parola d'ordine, protocollo dei messaggi ed eventuale epilogo breve distinto per Bologna e Ferrara.
 25. **Corpo sintetico e sopravvivenza.** Il corpo progettato per condizioni estreme e lo stand-by spiegano la sopravvivenza nel deserto, ma non devono annullare il valore della sopravvivenza durante il gioco. HUD, percezione potenziata e reboot sono ipotesi aperte, con il vincolo di non usare il nome o il funzionamento del VATS e di non promettere un contratto narrativo insostenibile.
 26. **Due livelli di mistero.** La ricerca delle origini (personaggio e giocatore) e la verità sintetica (puzzle nascosto) sono domande diverse: nessuna fazione custodisce frammenti del puzzle e nessuno sa che il puzzle esista. Il rischio è confondere i due livelli, far sembrare che le fazioni sappiano più di quanto sanno o trasformare la rivelazione in un MacGuffin. La distanza tra copertura pubblica, missione sotto copertura e natura sintetica va costruita con indizi e comportamenti diversi (§ 2.10).
+27. **Deserto vuoto o deserto sovraccarico.** Il deserto deve essere meno denso della costa ma pieno di luoghi e tracce; il rischio opposto è riempirlo di marcatori fino a farlo sembrare un parco a tema. Dune, visibilità ridotta, oasi, campi, relitti e celle interne vanno dosati in Concept Development (§ 4.8).
+28. **Deriva da action RPG.** Un combattimento più presente e un riferimento a *Fallout 4* possono spostare il baricentro verso l'azione e il loot, indebolendo diplomazia, commercio e gioco di potere. Il crafting esteso rischia un ciclo di raccolta e ricette senza fine; il combattimento senza boss richiede nemici forti credibili, non sacchi di punti vita. L'equilibrio va verificato in Concept Development (§ 4.9).
+29. **Stealth senza conseguenze.** Se un'uccisione stealth non scoperta non ha conseguenze, eliminare bersagli chiave può diventare un exploit. Restano da chiarire dubbi, scoperta dei cadaveri, indagini, bersagli protetti e reazioni delle fazioni (§ 4.9).
+30. **Karma e reputazione.** Sostituire il karma generico con reputazione di fazione e affinità con NPC è coerente con fazioni mosse da interessi e correnti interne. Il rischio è un relativismo senza peso morale, in cui tutto è permesso finché nessuno vede. Va deciso se e come dare peso pubblico a ciò che il protagonista fa (§ 4.9).
+31. **Ritorno alla soglia e peso della scelta.** Approvato il ritorno opzionale alla soglia dopo i titoli di coda, in stile *Cyberpunk 2077*: evita di rigiocare un RPG lungo per vedere l'altro finale e sfrutta il post-game già previsto. Il rischio è che la scelta di appartenere sembri un menu di finali raccoglibili; il ritorno va presentato come funzione di gioco fuori dalla finzione, dopo un finale completo, senza cancellare l'epilogo del Delta. Resta da capire quale ramo peserebbe su DLC o capitoli successivi (vedi [Protagonista, § Ritorno alla soglia dopo i titoli di coda]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#fine)).
+32. **Progressione senza tetto e specializzazione.** Nessun level cap e tutte le abilità ottenibili prima della fine, sul modello di *Fallout 4*, riducono la distinzione tra build e possono rendere le sfide finali meno tese. Il bilanciamento tra libertà, difficoltà e varietà degli stili resta da verificare in Concept Development (§ 4.9).
 
 ---
 
@@ -425,10 +527,10 @@ Le questioni non ancora risolte sono raccolte e aggiornate in [Questioni aperte]
 
 ### Documenti interni
 
-- [Sintesi dell'esperienza]({{ site.baseurl }}{% link ideation/SINTESI.md %}) — promessa, pilastri, anti-pilastri, modello di egemonia e percorso fino alla fine
-- [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) — questo documento
-- [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) — quadro dettagliato delle fazioni, delle vie all'egemonia e del ruolo del giocatore
-- [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}) — apertura nel deserto, identità del protagonista, Bologna e Ferrara, armi segrete, rivelazione, epilogo e avamposti
+- [Sintesi dell'esperienza]({{ site.baseurl }}{% link ideation/SINTESI.md %}): promessa, pilastri, anti-pilastri, modello di egemonia e percorso fino alla fine
+- [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}): questo documento
+- [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}): quadro dettagliato delle fazioni, delle vie all'egemonia e del ruolo del giocatore
+- [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}): apertura nel deserto, identità del protagonista, Bologna e Ferrara, armi segrete, rivelazione, epilogo e avamposti
 - [Idee]({{ site.baseurl }}{% link ideation/IDEAS.md %})
 - [Possibili direzioni]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %})
 - [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %})
@@ -444,7 +546,7 @@ Le questioni non ancora risolte sono raccolte e aggiornate in [Questioni aperte]
 - *Adriatic Sea*, Wikipedia in inglese (batimetria e fosse): <https://en.wikipedia.org/wiki/Adriatic_Sea>
 - Vrdoljak et al., *Bathymetric and Geological Properties of the Adriatic Sea* (2021): <https://ojs.srce.hr/rgn/article/download/13288/8207/55715>
 - *Timeline*, Fallout Wiki (per la datazione del 2287): <https://fallout.wiki/wiki/Timeline>
-- Bethesda, *Fallout 25th Anniversary – The Fallout Timeline*: <https://bethesda.net/en-US/news/fallout25-presents-the-fallout-timeline>
+- Bethesda, *Fallout 25th Anniversary - The Fallout Timeline*: <https://bethesda.net/en-US/news/fallout25-presents-the-fallout-timeline>
 - *Fallout: London*, FAQ ufficiale (precedente di total conversion mod): <https://fallout4london.com/faq/>
 - *Is it realistic to use microbial photosynthesis to produce electricity directly?*, PLOS Biology (2023): <https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001970>
 - *Enhancing power density of biophotovoltaics by decoupling storage and power delivery*, Nature Energy (2018): <https://www.nature.com/articles/s41560-017-0073-0>
@@ -453,7 +555,7 @@ Le questioni non ancora risolte sono raccolte e aggiornate in [Questioni aperte]
 ### Opere di riferimento citate (non fonti factual)
 
 - *Dune* (Frank Herbert): deserto come personaggio, scarsità d'acqua, clan adattati all'ambiente. Riferimento archetipico, non modello da copiare.
-- Saga di *Fallout*: grammatica del RPG post-apocalittico retro-futurista e familiarità del 2077. *Fallout 4* (Confraternita d'Acciaio, Goodneighbor) è riferimento di tono per Porto Garibaldi e Porto Corsini, non modello da copiare; *Fallout 3* (The Pitt) è riferimento per il toponimo eroso del cartello "SNAM RAVENNA".
+- Saga di *Fallout*: grammatica del RPG post-apocalittico retro-futurista e familiarità del 2077. *Fallout 4* (Confraternita d'Acciaio, Goodneighbor) è riferimento di tono per Porto Garibaldi e Porto Corsini, non modello da copiare; è anche riferimento dichiarato dall'utente per l'equilibrio dell'esperienza (esclusa la gestione degli insediamenti), per crafting e modifiche, per l'assenza di level cap e per la possibilità di ottenere tutte le abilità prima della fine. *Fallout 3* è riferimento per il toponimo eroso del cartello "SNAM RAVENNA", per i dialoghi a più opzioni e per l'idea di karma, qui rielaborata in reputazione di fazione e affinità con singoli NPC. Nessun elemento protetto va riprodotto.
 - Cinema post-apocalittico italiano degli anni '80 (Enzo G. Castellari, Sergio Martino): tono "spaghetti post-apocalittico".
 - Il cimitero di navi del Lago d'Aral: riferimento visivo per relitti in un mare prosciugato.
 - Le torpedini e le anguille elettriche: riferimento reale per organismi marini che producono scosse elettriche.
@@ -463,12 +565,15 @@ Le questioni non ancora risolte sono raccolte e aggiornate in [Questioni aperte]
 ## 9. Prossimi approfondimenti suggeriti
 
 - Approfondire l'egemonia dinamica: definire il ruolo del giocatore come catalizzatore, perché è l'unico a poter rompere lo stallo, e come rendere leggibili le oscillazioni dell'equilibrio e le finestre di opportunità.
-- Sviluppare le correnti interne e le reazioni delle fazioni; rendere credibile la catena dell'Esarcato (Porto Garibaldi → Porto Corsini → SNAMRA → Venezia → Fremen).
-- Sviluppare la timeline 2077–2287 (ere, avvenimenti, nascita delle fazioni).
+- Sviluppare le correnti interne e le reazioni delle fazioni; rendere credibile la catena dell'Esarcato (Porto Garibaldi, Porto Corsini, SNAMRA, Venezia e Fremen).
+- Sviluppare la timeline 2077-2287 (ere, avvenimenti, nascita delle fazioni).
 - Scegliere un'identità originale per i clan del deserto e sostituire o rielaborare le tute distillanti; verificare la distanza da Dune e Fallout.
+- Approfondire in Concept Development la progressione senza level cap, l'accesso a tutte le abilità prima della fine e il bilanciamento di sfide e ricompense.
 - Definire il meccanismo climatico e il nome interno del fenomeno.
-- Precisare la mappa (confini esatti tra delta, terraferma e deserto; schema delle tre fasce adriatiche).
-- Approfondire in Concept Development il costo di struttura delle mappe; ruoli, scala e varchi sono chiariti (§ 2.3, § 4.5).
+- Precisare la mappa (confini esatti tra delta, terraferma e deserto; schema delle tre fasce adriatiche; distribuzione di dune, oasi, campi di raccolta, celle dei clan, relitti e piattaforme offshore, § 4.8).
+- Approfondire in Concept Development il costo di struttura delle mappe e delle celle interne; ruoli, scala e varchi sono chiariti (§ 2.3, § 4.5, § 4.8).
+- Approfondire in Concept Development l'ecologia del Deserto Adriatico: flora, fauna, tipi di eliobionti, oasi, catene alimentari e risorse.
+- Approfondire in Concept Development il crafting esteso (armi, armature, rimedi e sostanze dall'Abbazia), i dialoghi a più opzioni, la reputazione di fazione e l'affinità con NPC, il combattimento senza boss e le regole dello stealth (§ 4.9).
 - Approfondire l'apertura e il protagonista (vedi [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %})): dettagli dell'agguato (destino dei quattro compagni, cosa sanno i predoni), scena della rivelazione, parola d'ordine di Bologna, protocollo di comunicazione di Ferrara, soglia degli avamposti, HUD/reboot, calibrazione del corpo sintetico.
 - Sviluppare il motore a strati delle motivazioni (§ 2.10): definire come funzionano parole d'ordine e segnali preconcordati tra i due ambasciatori informati, quali tracce distinguono i tre livelli (copertura pubblica, missione sotto copertura, natura sintetica) e come il protagonista passa dall'apertura nel deserto al gioco di potere del Delta.
 - Approfondire la bioelettricità: biologia e coltivazione degli eliobionti, funzionamento di nuclei/celle/pannelli, nomi in-world dei dispositivi, limiti di efficienza e acqua, sopravvivenza della tecnologia nel 2287.

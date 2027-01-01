@@ -7,7 +7,7 @@ permalink: /ideation/protagonista/
 # Protagonista, apertura e origini
 {:.no_toc}
 
-> **Documento esplorativo.** Registra l'apertura del gioco, l'identità del protagonista, il rapporto con Bologna e Ferrara, le due armi segrete e il modello di rivelazione, epilogo e post-game di *Mediterranean Atomic Tales*. Le voci marcate come **Approvate** sono decisioni dell'utente; tutto il resto è **Candidato**, **Esplorativo** o **Aperto**. La direzione portante resta la **Direzione A — "Il Delta conteso"** (vedi [Esplorazioni — § 2.7]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#direzione)); qui si documenta come vi si innesta l'apertura nel deserto.
+> **Documento esplorativo.** Registra l'apertura del gioco, l'identità del protagonista, il rapporto con Bologna e Ferrara, le due armi segrete e il modello di rivelazione, epilogo e post-game di *Mediterranean Atomic Tales*. Le voci marcate come **Approvate** sono decisioni dell'utente; tutto il resto è **Candidato**, **Esplorativo** o **Aperto**. La direzione portante resta la **Direzione A, "Il Delta conteso"** (vedi [Esplorazioni, § 2.7]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#direzione)); qui si documenta come vi si innesta l'apertura nel deserto.
 
 ## Indice
 {:.no_toc}
@@ -26,14 +26,14 @@ permalink: /ideation/protagonista/
 | Predoni | Briganti disperati, non una fazione, non automaticamente ostili | **Approvati**; dettagli aperti |
 | Bologna e Ferrara | Due potenze occidentali in guerra fredda, funzione di sfondo, due avamposti al margine ovest | **Approvate** come quadro generale; dettagli di lore rinviati a DLC o capitoli successivi |
 | Armi segrete | Bologna: sintetici (il protagonista è un prototipo); Ferrara: teletrasporto | **Approvate** come assegnazione e caratteristiche descritte; dettagli tecnici aperti |
-| Rivelazione, epilogo, post-game | Rivelazione come informazione dopo l'epilogo del Delta (primo livello di finale) e prima della vera fine; continuazione dopo l'epilogo senza level cap; ingresso negli avamposti come vera fine | **Approvati**; scena, parola d'ordine, protocollo dei messaggi, soglia ed eventuale epilogo sono aperti |
+| Rivelazione, epilogo, post-game | Rivelazione come informazione dopo l'epilogo del Delta (primo livello di finale) e prima della vera fine; nessun level cap in tutto il gioco, prima e dopo l'epilogo; ingresso negli avamposti come vera fine; ritorno opzionale alla soglia dopo i titoli di coda | **Approvati**; scena, parola d'ordine, protocollo dei messaggi, segnalazione della soglia ed eventuale epilogo sono aperti |
 | HUD, percezione potenziata, reboot | Possibili giustificazioni diegetiche del corpo sintetico | **Esplorativi / Aperti**; non decisi |
 | Nomi | "Fremen", "sietch", "sintetico" sono etichette di lavoro | Da sostituire nel prodotto finale |
 
 ## Inquadramento: A + D, con D come apertura e A come sviluppo
 {#struttura}
 
-La combinazione scelta tra **Direzione A — "Il Delta conteso"** e **Direzione D — "Il sole e la sabbia"** è la terza delle tre esplorate: **D come apertura, A come sviluppo**. Il gioco comincia nel deserto, con il protagonista che si sveglia in un insediamento dei Fremen senza memoria; da lì impara a conoscere il deserto e i clan, poi esce verso il Delta e il gioco di potere che ne costituisce il cuore.
+La combinazione scelta tra **Direzione A, "Il Delta conteso"** e **Direzione D, "Il sole e la sabbia"** è la terza delle tre esplorate: **D come apertura, A come sviluppo**. Il gioco comincia nel deserto, con il protagonista che si sveglia in un insediamento dei Fremen senza memoria; da lì impara a conoscere il deserto e i clan, poi esce verso il Delta e il gioco di potere che ne costituisce il cuore.
 
 - **A resta la direzione portante.** L'egemonia dinamica sul Delta, il giocatore come motore, lo stallo come equilibrio oscillante per inazione e le vie delle fazioni restano il centro dell'esperienza.
 - **D fornisce l'apertura, il tutorial e la dimensione materiale del deserto.** Non è una seconda campagna: è il modo in cui il giocatore entra nel mondo, conosce i Fremen, tocca con mano acqua, rotte, calore e ceppi puri e matura un motivo concreto per andarsene.
@@ -59,7 +59,7 @@ Il tipo di amnesia scelto è l'**identità contesa**:
 - **Memoria cancellata.** Il trauma ha cancellato la memoria episodica; la sua copertura e le poche persone che lo avevano conosciuto non bastano a dirgli chi è.
 - **Versioni in conflitto.** Le poche persone che lo ricordano, i predoni, i documenti e gli indizi sul corpo possono offrire letture diverse: vittima, agente commerciale, spia, pedina, anomalia. Nessuna fazione è depositaria di frammenti della verità sintetica: le tracce sono inerte e sparse. Il giocatore sceglie a chi credere, cosa accettare e cosa diventare.
 - **Il mistero non è fine a sé stesso.** L'amnesia serve a liberare il giocatore nella costruzione del ruolo, ma anche a renderlo un estraneo senza legami locali: perfetto per muoversi tra fazioni che non si fidano l'una dell'altra.
-- **Due domande diverse.** La ricerca delle origini («chi sono?») è il motore dichiarato di personaggio e giocatore; la verità sintetica è il puzzle nascosto che emerge piano piano da indizi sparsi e rilegge tutto il resto (vedi [Esplorazioni — § 2.10]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#motivazioni)).
+- **Due domande diverse.** La ricerca delle origini («chi sono?») è il motore dichiarato di personaggio e giocatore; la verità sintetica è il puzzle nascosto che emerge piano piano da indizi sparsi e rilegge tutto il resto (vedi [Esplorazioni, § 2.10]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#motivazioni)).
 
 ### Perché i Fremen lo tengono in vita
 
@@ -69,7 +69,7 @@ I Fremen non lo salvano per fede o profezia, ma perché **non capiscono come sia
 - nel deserto la conoscenza è sopravvivenza: ogni informazione in più è un patrimonio, e un'anomalia del genere va studiata;
 - il clan è **diviso**: c'è chi vuole curarlo e capire, chi vuole interrogarlo, chi vuole espellerlo, chi teme che porti sfortuna o guai;
 - il vincolo è esplicito: in questa fase **non deve diventare "il prescelto" né "uno di noi"**. È un mistero da capire.
-- La verità tecnica — il corpo sintetico progettato per resistere a condizioni peggiori di quelle umane, andato in una sorta di **stand-by** dopo il trauma — non è nota ai Fremen né all'Abbazia, e non è nota nemmeno al giocatore.
+- La verità tecnica (il corpo sintetico progettato per resistere a condizioni peggiori di quelle umane, andato in una sorta di **stand-by** dopo il trauma) non è nota ai Fremen né all'Abbazia, e non è nota nemmeno al giocatore.
 
 ### Il tutorial diegetico
 
@@ -97,7 +97,7 @@ Il motivo principale è **capire chi è**:
 
 ### Perché entra nel gioco di potere
 
-Le motivazioni sono organizzate a **strati** (impianto approvato; dettaglio in [Esplorazioni — § 2.10]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#motivazioni)):
+Le motivazioni sono organizzate a **strati** (impianto approvato; dettaglio in [Esplorazioni, § 2.10]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#motivazioni)):
 
 1. **Ricerca delle origini.** «Chi sono?» è il motore dichiarato; la verità su di sé passa in parte da favori, accordi e accessi nel Delta. È un mistero diverso dal puzzle nascosto della natura sintetica, che nessuno nel Delta sa di custodire tranne i due ambasciatori bolognesi informati.
 2. **Debito con i Fremen.** Lo hanno salvato e lui li conosce da dentro; un egemone ostile sarebbe una condanna per loro.
@@ -170,15 +170,15 @@ L'utente ha citato queste possibilità come **eventuali** implicazioni del corpo
 - La loro presenza deve **solo trasparire**, attraverso registrazioni audio, voci di terminali, note, pochi personaggi e la storia personale del protagonista. Serve a dare spessore al mondo e un retroterra all'apertura; il grosso dei dettagli è rinviato a DLC o capitoli successivi.
 - Entrambe sono società civili con popolazione, università, industria e vita quotidiana: non laboratori astratti né due "città-tech" indistinte.
 
-### Bologna — oligarchia accademica
+### Bologna: oligarchia accademica
 
-- Dopo la guerra nucleare, l'**università** — corpo docente, istituti di ricerca, tessuto industriale circostante — è rimasta l'unica autorità rimasta in piedi, e la popolazione la percepisce come **benevola** rispetto alle altre autorità dissolte.
+- Dopo la guerra nucleare, l'**università** (corpo docente, istituti di ricerca, tessuto industriale circostante) è rimasta l'unica autorità rimasta in piedi, e la popolazione la percepisce come **benevola** rispetto alle altre autorità dissolte.
 - Si è affermata una **oligarchia accademica** attorno al mondo universitario.
 - La ricerca è soprattutto **di base, pura**, non orientata in primo luogo all'uso militare.
 - Produce **sintetici di basso livello**, noti all'esterno come robot. Il protagonista è il primo prototipo indistinguibile da un umano; la sua esistenza è segreta.
 - La "benevolenza" è l'immagine che l'oligarchia ha di sé, non necessariamente la verità: paternalismo, esclusione, ipocrisia e conflitti interni restano da esplorare.
 
-### Ferrara — il Ducato
+### Ferrara: il Ducato
 
 - Richiama l'antico **ducato estense**: è un'**oligarchia** che controlla di fatto anche il mondo accademico.
 - La ricerca è **applicata e orientata all'uso militare**.
@@ -193,7 +193,7 @@ L'utente ha citato queste possibilità come **eventuali** implicazioni del corpo
   1. **deterrenza reciproca:** una spedizione lascerebbe scoperta la città verso l'altra;
   2. **paura dello scontro totale:** una mossa palese romperebbe l'equilibrio e rischierebbe la guerra aperta;
   3. **il Delta non è una preda facile**, almeno finché non si riesce ad allearsi con una delle fazioni locali;
-  4. **Venezia e Ravenna**, pur militarmente meno potenti di una delle due città, sono le due potenze regionali di pari grado e sono **rivali**: Venezia controlla il commercio nel Triveneto, con i Balcani e nella pianura padana; l'Esarcato controlla territorialmente la Romagna e le rotte verso il centro Italia. L'Esarcato vuole le vetrerie e le rotte commerciali di Venezia; Venezia vuole le ceramiche e le rotte dell'Esarcato. Non confinano e sono separate dal cuscinetto Porto Garibaldi–Abbazia: una guerra aperta tra loro favorirebbe Porto Garibaldi. Di fronte a un aggressore esterno, però, un'alleanza militare difensiva fra gli attori del Delta è plausibile;
+  4. **Venezia e Ravenna**, pur militarmente meno potenti di una delle due città, sono le due potenze regionali di pari grado e sono **rivali**: Venezia controlla il commercio nel Triveneto, con i Balcani e nella pianura padana; l'Esarcato controlla territorialmente la Romagna e le rotte verso il centro Italia. L'Esarcato vuole le vetrerie e le rotte commerciali di Venezia; Venezia vuole le ceramiche e le rotte dell'Esarcato. Non confinano e sono separate dal cuscinetto Porto Garibaldi-Abbazia: una guerra aperta tra loro favorirebbe Porto Garibaldi. Di fronte a un aggressore esterno, però, un'alleanza militare difensiva fra gli attori del Delta è plausibile;
   5. l'unico modo per Bologna o Ferrara di condurre una campagna militare aperta sarebbe **allearsi tra loro**, cosa politicamente infattibile.
 - Ne segue che la costa resta un cuscinetto conteso: le due città mandano spie, finanziano e intrigano, ma non marciano. Questa è anche la cornice che spiega lo stallo del Delta.
 - **Nessuna delle due conosce la tecnologia dell'altra:** pochissime persone all'interno di ciascuna città sanno dell'esistenza dell'arma segreta corrispondente.
@@ -208,7 +208,7 @@ L'utente ha citato queste possibilità come **eventuali** implicazioni del corpo
 
 - Entrambe sono **segreto militare**; pochissime persone all'interno di ciascuna città ne sono a conoscenza.
 - Il teletrasporto **non è una scorciatoia di trama**: è un'infrastruttura pesante, rigida e vulnerabile. Il legame con gli eliobionti puri lo collega alla filiera e alla spedizione del protagonista.
-- Il **teletrasporto di Ferrara** è distinto dalle **transizioni tra le mappe** (già "trasporto rapido") che collegano Chioggia a Venezia, Porto Corsini/SNAMRA a Ravenna e Porto Corsini/Ravenna a SNAMRA, attraverso varchi diplomatici e commerciali e non teste di ponte militari (vedi [Esplorazioni — § 4.5]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %})). Sono due cose diverse da non confondere: le transizioni sono semplici passaggi di gioco, non una tecnologia in-world.
+- Il **teletrasporto di Ferrara** è distinto dalle **transizioni tra le mappe** (già "trasporto rapido") che collegano Chioggia a Venezia, Porto Corsini/SNAMRA a Ravenna e Porto Corsini/Ravenna a SNAMRA, attraverso varchi diplomatici e commerciali e non teste di ponte militari (vedi [Esplorazioni, § 4.5]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %})). Sono due cose diverse da non confondere: le transizioni sono semplici passaggi di gioco, non una tecnologia in-world.
 - Restano aperti: consumo e modalità di ricarica, requisiti di coordinate e impianto, chi controlla le stazioni, come si difendono, e quanto il teletrasporto possa entrare in scena nel gioco base.
 
 ## Rivelazione, epilogo e post-game
@@ -216,7 +216,7 @@ L'utente ha citato queste possibilità come **eventuali** implicazioni del corpo
 
 ### La rivelazione dopo l'epilogo del Delta
 
-- La rivelazione — il protagonista è un sintetico prototipo di Bologna — **non è una scelta reale**: è un'**informazione** che viene data **dopo il primo livello di finale (l'epilogo del Delta) e prima della vera fine**.
+- La rivelazione (il protagonista è un sintetico prototipo di Bologna) **non è una scelta reale**: è un'**informazione** che viene data **dopo il primo livello di finale (l'epilogo del Delta) e prima della vera fine**.
 - **Non è un cliffhanger dopo i titoli di coda.** L'ipotesi iniziale di collocarla dopo la vera fine è stata superata: la verità si conosce nel post-game, prima di scegliere l'avamposto, così l'epilogo del Delta e le scelte fatte acquistano un secondo significato.
 - Il giocatore deve poter arrivare alla vera fine sapendo cosa è il protagonista; la rivelazione non cancella l'epilogo del Delta, lo rilegge.
 - Durante il gioco devono esserci **indizi equi**: resistenza anomala, stand-by, guarigione rapida, reazioni di chi lo aveva conosciuto, registrazioni o note bolognesi, dettagli del corpo che non tornano.
@@ -236,7 +236,7 @@ La tensione può essere rafforzata dai commenti di un compagno (ipotesi **Candid
 ### L'epilogo del Delta e il post-game
 
 - L'**epilogo del Delta** è il **primo livello di finale** e chiude la lotta per il potere: chi governa, con quale assetto, con quali conseguenze sul mondo.
-- Dopo l'epilogo del Delta **si può continuare a giocare**, nello stile di *Fallout 4*: nessun level cap, mondo ancora visitabile, assetto delle fazioni e dei luoghi cambiato, commenti e reazioni che tengono viva la tensione.
+- Dopo l'epilogo del Delta **si può continuare a giocare**, nello stile di *Fallout 4*: il gioco non ha level cap né prima né dopo l'epilogo, salvo il limite tecnico del tipo di dato usato per registrare il livello (per esempio 65535); mondo ancora visitabile, assetto delle fazioni e dei luoghi cambiato, commenti e reazioni che tengono viva la tensione.
 - Il mondo del post-game deve essere uno **stato reale**: chi governa ha cambiato le cose; se tutto tornasse come prima, la scelta politica perderebbe peso.
 - L'epilogo del Delta non è la fine del percorso personale: dopo di esso arriva la **rivelazione** sulla natura sintetica, e il post-game è la cornice in cui matura l'ultimo atto del protagonista.
 
@@ -249,10 +249,22 @@ La tensione può essere rafforzata dai commenti di un compagno (ipotesi **Candid
 - Per effetto della **rotazione degli effettivi**, la guarnigione cambia continuamente e **nessuno degli avamposti conosce il protagonista**: non viene riconosciuto, non ha contatti diretti all'interno.
 - **Avamposto di Bologna:** per entrare serve una **parola d'ordine**.
 - **Avamposto di Ferrara:** per entrare bisogna **mandare un messaggio tramite i sistemi di comunicazione**.
-- **Dopo l'epilogo del Delta e la rivelazione** si apre la possibilità di varcare la soglia interna. Il gioco finisce per davvero quando il giocatore **sceglie di entrare in uno dei due avamposti**.
-- L'ingresso è un **atto volontario e definitivo**, non un incidente di percorso: la soglia deve essere chiaramente riconoscibile come punto di non ritorno, con un segnale forte (anche ambientale o da parte di un compagno), non necessariamente con un pop-up.
+- **Dopo l'epilogo del Delta e la rivelazione** si apre la possibilità di varcare la soglia interna. Il giocatore **sceglie di entrare in uno dei due avamposti** per aprire il finale.
+- L'ingresso è un **atto volontario e segnalato come punto di non ritorno narrativo**, non un incidente di percorso: la soglia deve essere chiaramente riconoscibile, con un segnale forte (anche ambientale o da parte di un compagno), non necessariamente con un pop-up.
 - Per evitare che l'atto sembri un troncamento, un **breve epilogo distinto per Bologna e per Ferrara** è un'ipotesi **Candidata**: deve mostrare che quella porta porta da qualche parte senza risolvere la domanda sulla fedeltà.
 - Cosa avviene dentro gli avamposti, come reagiscono Bologna e Ferrara e quale risposta (o non risposta) danno alla fedeltà sono materiale per DLC o capitoli successivi.
+
+### Ritorno alla soglia dopo i titoli di coda
+{#fine}
+
+> Stato: **Approvato** (decisione dell'utente). Dopo i titoli di coda il giocatore può scegliere di tornare alla soglia oppure al menu principale. Il ritorno è una funzione di gioco; l'epilogo del Delta e la rivelazione non vengono annullati.
+
+- **Modello approvato:** dopo la scelta dell'avamposto parte una cinematica o un breve epilogo distinto per Bologna e Ferrara. Dopo i titoli di coda il giocatore sceglie se tornare alla soglia, nel mondo com'era subito prima di entrare, cioè dopo l'epilogo del Delta e la rivelazione, oppure tornare al menu principale. Tornato alla soglia, può rifare la scelta o scegliere l'altro avamposto.
+- **Funzione di gioco:** il ritorno resta fuori dalla finzione e non viene presentato come viaggio nel tempo.
+- **Perché il ritorno alla soglia è coerente:** il post-game nasce già dopo l'epilogo del Delta e continua fino alla soglia; il ritorno riporta a quello stato. Evita di far rigiocare un RPG lungo per un epilogo breve e permette di vedere entrambi i rami. *Cyberpunk 2077* è riferimento di funzionamento e non va copiato.
+- **Alternative non scelte:** fine definitiva con avviso esplicito e rigiocata completa; ritorno automatico senza scelta; fine definitiva con salvataggio automatico alla soglia da ricaricare.
+- **Rischi e nodi aperti:** la scelta di appartenere può sembrare un menu di finali da collezionare; servono finali completi per ciascun ramo e una presentazione chiara del ritorno. Resta aperto quale ramo pesi su DLC o capitoli successivi, oppure se i contenuti successivi si collochino prima della soglia. Segnalazione della soglia ed eventuale epilogo breve restano aperti.
+- **Coerenza con la soglia:** l'ingresso resta volontario e segnalato come punto di non ritorno narrativo; "definitivo" vale dentro il finale, non per il salvataggio.
 
 ## Nodi aperti e criticità
 
@@ -264,7 +276,7 @@ La tensione può essere rafforzata dai commenti di un compagno (ipotesi **Candid
 6. **Ricadute del corpo sintetico.** Limiti, bisogni, manutenzione, resistenza; calibrare tutto perché la sopravvivenza nel deserto resti significativa.
 7. **HUD, percezione potenziata, reboot.** Se e come usarli; evitare il nome e il funzionamento del VATS; non promettere un contratto narrativo insostenibile con il reboot a ogni morte.
 8. **Parola d'ordine e comunicazioni.** Come si ottiene la parola d'ordine di Bologna, chi la conosce, se cambia; quale sistema di comunicazione usa Ferrara, a chi si invia il messaggio, quanto si aspetta, se può essere intercettato.
-9. **Soglia ed epilogo.** Come segnalare il punto di non ritorno; se e come mostrare un breve epilogo distinto per Bologna e Ferrara.
+9. **Soglia ed epilogo.** Come segnalare il punto di non ritorno; se e come mostrare un breve epilogo distinto per Bologna e Ferrara. Il ritorno opzionale alla soglia dopo i titoli di coda è approvato.
 10. **Companion e commenti.** Se e come i compagni reagiscono alla rivelazione; quali prospettive incarnano (fede, purezza, pragmatismo, affetto, paura).
 11. **Rischio "Bologna e Ferrara mangiano il Delta".** Devono restare potenze di sfondo: se diventano fazioni con mappe e questline, il gioco diventa "Bologna contro Ferrara" e il Delta perde centralità.
 12. **Rischio "Dune mangia Fallout".** L'apertura nel deserto non deve dilatarsi fino a diventare un gioco a parte; D resta apertura e dimensione materiale, A resta il cuore.
@@ -276,9 +288,9 @@ La tensione può essere rafforzata dai commenti di un compagno (ipotesi **Candid
 
 ## Riferimenti interni
 
-- [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) — decisioni approvate, proposte esplorative, criticità, fonti.
-- [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) — fazioni del Delta, potenze esterne, vie all'egemonia.
-- [Possibili direzioni]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}) — Direzione A approvata, Direzione D esplorativa, combinazione A + D.
-- [Idee]({{ site.baseurl }}{% link ideation/IDEAS.md %}) — idee con stato.
-- [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %}) — domande irrisolte e domande chiuse di recente.
+- [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}): decisioni approvate, proposte esplorative, criticità, fonti.
+- [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}): fazioni del Delta, potenze esterne, vie all'egemonia.
+- [Possibili direzioni]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}): Direzione A approvata, Direzione D esplorativa, combinazione A + D.
+- [Idee]({{ site.baseurl }}{% link ideation/IDEAS.md %}): idee con stato.
+- [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %}): domande irrisolte e domande chiuse di recente.
 - [Indice della sezione Ideazione]({{ site.baseurl }}{% link ideation/index.md %})

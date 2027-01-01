@@ -17,7 +17,7 @@ permalink: /riferimenti/
 
 ## Documenti
 
-- [Opere di riferimento]({{ site.baseurl }}{% link references/GAME_REFERENCES.md %}) — catalogo ragionato: cosa rende utile ciascun riferimento, quali elementi di design analizzare e con quali cautele.
+- [Opere di riferimento]({{ site.baseurl }}{% link references/GAME_REFERENCES.md %}): catalogo ragionato: cosa rende utile ciascun riferimento, quali elementi di design analizzare e con quali cautele.
 
 ## Note
 
