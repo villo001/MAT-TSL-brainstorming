@@ -26,7 +26,7 @@ permalink: /ideation/protagonista/
 | Predoni | Briganti disperati, non una fazione, non automaticamente ostili | **Approvati**; dettagli aperti |
 | Bologna e Ferrara | Due potenze occidentali in guerra fredda, funzione di sfondo, due avamposti al margine ovest | **Approvate** come quadro generale; dettagli di lore rinviati a DLC o capitoli successivi |
 | Armi segrete | Bologna: sintetici (il protagonista è un prototipo); Ferrara: teletrasporto | **Approvate** come assegnazione e caratteristiche descritte; dettagli tecnici aperti |
-| Rivelazione, epilogo, post-game | Rivelazione come informazione prima dell'epilogo; continuazione dopo l'epilogo senza level cap; ingresso negli avamposti come vera fine | **Approvati**; scena, parola d'ordine, protocollo dei messaggi, soglia ed eventuale epilogo sono aperti |
+| Rivelazione, epilogo, post-game | Rivelazione come informazione dopo l'epilogo del Delta (primo livello di finale) e prima della vera fine; continuazione dopo l'epilogo senza level cap; ingresso negli avamposti come vera fine | **Approvati**; scena, parola d'ordine, protocollo dei messaggi, soglia ed eventuale epilogo sono aperti |
 | HUD, percezione potenziata, reboot | Possibili giustificazioni diegetiche del corpo sintetico | **Esplorativi / Aperti**; non decisi |
 | Nomi | "Fremen", "sietch", "sintetico" sono etichette di lavoro | Da sostituire nel prodotto finale |
 
@@ -128,7 +128,7 @@ Non sono fasi rigide: il primo apre il gioco, il secondo lega le scelte a person
 ### Un sintetico che non sa di esserlo
 
 - Il protagonista è un **prototipo sintetico di Bologna**: il primo della sua specie **indistinguibile da un essere umano**.
-- **Non sa di esserlo.** Anche il giocatore non deve saperlo all'inizio: durante il gioco possono esserci indizi, ma la rivelazione arriva prima dell'epilogo (vedi sotto).
+- **Non sa di esserlo.** Anche il giocatore non deve saperlo all'inizio: durante il gioco possono esserci indizi, ma la rivelazione arriva dopo l'epilogo del Delta e prima della vera fine (vedi sotto).
 - Bologna possiede già **sintetici di basso livello**, la cui esistenza è risaputa; all'esterno vengono percepiti come robot, alla stregua dei robot di Ferrara, non come esseri con un principio di funzionamento diverso.
 - Il protagonista è un **segreto**: pochissime persone a Bologna sanno della sua esistenza e della sua natura. La missione sul Delta era anche un **test operativo** delle sue capacità.
 - Il corpo è progettato per affrontare condizioni peggiori di quelle umane. Dopo il trauma dell'agguato, il sistema è entrato in una sorta di **stand-by** che ha permesso la sopravvivenza per giorni nel deserto; il trauma ha causato anche l'amnesia totale.
@@ -165,7 +165,7 @@ L'utente ha citato queste possibilità come **eventuali** implicazioni del corpo
 
 ### Posizione e funzione
 
-- **Non sono fazioni del gioco** e non rientrano tra i sette soggetti del Delta. Sono due città-stato potenti della **terraferma**, in guerra fredda tra loro.
+- **Non sono fazioni del gioco** e non rientrano tra le sei fazioni del Delta né tra SNAMRA (leva, non fazione). Sono due città-stato potenti della **terraferma**, in guerra fredda tra loro.
 - Nella mappa compaiono solo con **due piccoli avamposti al margine ovest** della mappa principale: uno di Bologna, uno di Ferrara. Non ci sono mappe dedicate né questline complete nel gioco base.
 - La loro presenza deve **solo trasparire**, attraverso registrazioni audio, voci di terminali, note, pochi personaggi e la storia personale del protagonista. Serve a dare spessore al mondo e un retroterra all'apertura; il grosso dei dettagli è rinviato a DLC o capitoli successivi.
 - Entrambe sono società civili con popolazione, università, industria e vita quotidiana: non laboratori astratti né due "città-tech" indistinte.
@@ -208,17 +208,17 @@ L'utente ha citato queste possibilità come **eventuali** implicazioni del corpo
 
 - Entrambe sono **segreto militare**; pochissime persone all'interno di ciascuna città ne sono a conoscenza.
 - Il teletrasporto **non è una scorciatoia di trama**: è un'infrastruttura pesante, rigida e vulnerabile. Il legame con gli eliobionti puri lo collega alla filiera e alla spedizione del protagonista.
-- Il **teletrasporto di Ferrara** è distinto dalle **transizioni tra le mappe** (già "trasporto rapido") che collegano Chioggia a Venezia, Porto Corsini/SNAMRA a Ravenna e Porto Corsini/Ravenna a SNAMRA (vedi [Esplorazioni — § 4.5]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %})). Sono due cose diverse da non confondere: le transizioni sono semplici passaggi di gioco, non una tecnologia in-world.
+- Il **teletrasporto di Ferrara** è distinto dalle **transizioni tra le mappe** (già "trasporto rapido") che collegano Chioggia a Venezia, Porto Corsini/SNAMRA a Ravenna e Porto Corsini/Ravenna a SNAMRA, attraverso varchi diplomatici e commerciali e non teste di ponte militari (vedi [Esplorazioni — § 4.5]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %})). Sono due cose diverse da non confondere: le transizioni sono semplici passaggi di gioco, non una tecnologia in-world.
 - Restano aperti: consumo e modalità di ricarica, requisiti di coordinate e impianto, chi controlla le stazioni, come si difendono, e quanto il teletrasporto possa entrare in scena nel gioco base.
 
 ## Rivelazione, epilogo e post-game
 {#rivelazione}
 
-### La rivelazione prima dell'epilogo
+### La rivelazione dopo l'epilogo del Delta
 
-- La rivelazione — il protagonista è un sintetico prototipo di Bologna — **non è una scelta reale**: è un'**informazione** che viene data **prima del "finale"** (prima dell'epilogo).
-- **Non arriva dopo i titoli di coda.** L'ipotesi iniziale di collocarla dopo il finale è stata superata: la verità si conosce prima di chiudere la partita, così l'epilogo del Delta e le scelte fatte acquistano un secondo significato.
-- Il giocatore deve poter arrivare all'epilogo sapendo cosa è il protagonista; la rivelazione non cancella il finale, lo rilegge.
+- La rivelazione — il protagonista è un sintetico prototipo di Bologna — **non è una scelta reale**: è un'**informazione** che viene data **dopo il primo livello di finale (l'epilogo del Delta) e prima della vera fine**.
+- **Non è un cliffhanger dopo i titoli di coda.** L'ipotesi iniziale di collocarla dopo la vera fine è stata superata: la verità si conosce nel post-game, prima di scegliere l'avamposto, così l'epilogo del Delta e le scelte fatte acquistano un secondo significato.
+- Il giocatore deve poter arrivare alla vera fine sapendo cosa è il protagonista; la rivelazione non cancella l'epilogo del Delta, lo rilegge.
 - Durante il gioco devono esserci **indizi equi**: resistenza anomala, stand-by, guarigione rapida, reazioni di chi lo aveva conosciuto, registrazioni o note bolognesi, dettagli del corpo che non tornano.
 - La rivelazione va preparata da indizi, ma non può ridursi a un log dimenticato: deve essere un momento o una scena sulla strada principale. Modalità, autore e luogo della rivelazione restano **aperti**.
 
@@ -235,21 +235,21 @@ La tensione può essere rafforzata dai commenti di un compagno (ipotesi **Candid
 
 ### L'epilogo del Delta e il post-game
 
-- L'**epilogo del Delta** chiude la lotta per il potere: chi governa, con quale assetto, con quali conseguenze sul mondo.
-- Dopo l'epilogo **si può continuare a giocare**, nello stile di *Fallout 4*: nessun level cap, mondo ancora visitabile, assetto delle fazioni e dei luoghi cambiato, commenti e reazioni che tengono viva la tensione.
+- L'**epilogo del Delta** è il **primo livello di finale** e chiude la lotta per il potere: chi governa, con quale assetto, con quali conseguenze sul mondo.
+- Dopo l'epilogo del Delta **si può continuare a giocare**, nello stile di *Fallout 4*: nessun level cap, mondo ancora visitabile, assetto delle fazioni e dei luoghi cambiato, commenti e reazioni che tengono viva la tensione.
 - Il mondo del post-game deve essere uno **stato reale**: chi governa ha cambiato le cose; se tutto tornasse come prima, la scelta politica perderebbe peso.
-- L'epilogo del Delta non è la fine del percorso personale: è la cornice in cui matura l'ultimo atto del protagonista.
+- L'epilogo del Delta non è la fine del percorso personale: dopo di esso arriva la **rivelazione** sulla natura sintetica, e il post-game è la cornice in cui matura l'ultimo atto del protagonista.
 
 ### Gli avamposti e la soglia finale
 
 - Al margine ovest della mappa ci sono **due piccoli avamposti**, uno di **Bologna** e uno di **Ferrara**.
 - **Avamposto di Bologna:** un piccolo campo all'angolo sudovest della mappa, gestito da alcuni umani e da vari sintetici di prima generazione, scambiati per robot.
 - **Avamposto di Ferrara:** una vecchia stazione di pompaggio eliobiontico in territorio dell'Abbazia, all'incirca alla stessa altezza dell'Abbazia; i ferraresi vi hanno installato di nascosto la stazione ricevente del teletrasporto.
-- **Prima dell'epilogo** gli avamposti si possono visitare **solo nel cortile con i mercanti**: una zona esterna di scambio, non un accesso alla struttura.
+- **Prima dell'epilogo del Delta** gli avamposti si possono visitare **solo nel cortile con i mercanti**: una zona esterna di scambio, non un accesso alla struttura.
 - Per effetto della **rotazione degli effettivi**, la guarnigione cambia continuamente e **nessuno degli avamposti conosce il protagonista**: non viene riconosciuto, non ha contatti diretti all'interno.
 - **Avamposto di Bologna:** per entrare serve una **parola d'ordine**.
 - **Avamposto di Ferrara:** per entrare bisogna **mandare un messaggio tramite i sistemi di comunicazione**.
-- **Dopo l'epilogo** si apre la possibilità di varcare la soglia interna. Il gioco finisce per davvero quando il giocatore **sceglie di entrare in uno dei due avamposti**.
+- **Dopo l'epilogo del Delta e la rivelazione** si apre la possibilità di varcare la soglia interna. Il gioco finisce per davvero quando il giocatore **sceglie di entrare in uno dei due avamposti**.
 - L'ingresso è un **atto volontario e definitivo**, non un incidente di percorso: la soglia deve essere chiaramente riconoscibile come punto di non ritorno, con un segnale forte (anche ambientale o da parte di un compagno), non necessariamente con un pop-up.
 - Per evitare che l'atto sembri un troncamento, un **breve epilogo distinto per Bologna e per Ferrara** è un'ipotesi **Candidata**: deve mostrare che quella porta porta da qualche parte senza risolvere la domanda sulla fedeltà.
 - Cosa avviene dentro gli avamposti, come reagiscono Bologna e Ferrara e quale risposta (o non risposta) danno alla fedeltà sono materiale per DLC o capitoli successivi.
@@ -269,7 +269,7 @@ La tensione può essere rafforzata dai commenti di un compagno (ipotesi **Candid
 11. **Rischio "Bologna e Ferrara mangiano il Delta".** Devono restare potenze di sfondo: se diventano fazioni con mappe e questline, il gioco diventa "Bologna contro Ferrara" e il Delta perde centralità.
 12. **Rischio "Dune mangia Fallout".** L'apertura nel deserto non deve dilatarsi fino a diventare un gioco a parte; D resta apertura e dimensione materiale, A resta il cuore.
 13. **Rischio "New Vegas".** Il risveglio senza memoria dopo un agguato ricorda *Fallout: New Vegas*; la differenza va costruita sull'amnesia totale, sul mistero dell'anomalia e sulla domanda "cosa faccio/chi divento", non sulla vendetta verso chi ha sparato.
-14. **Autoconclusività e saga.** Se l'ingresso nell'avamposto apre DLC e capitoli futuri, il gioco base deve restare soddisfacente anche senza di essi; la rivelazione prima dell'epilogo aiuta, ma la soglia finale va dosata.
+14. **Autoconclusività e saga.** Se l'ingresso nell'avamposto apre DLC e capitoli futuri, il gioco base deve restare soddisfacente anche senza di essi; la rivelazione dopo l'epilogo del Delta e prima della vera fine aiuta, ma la soglia finale va dosata.
 15. **Perché il protagonista è l'unico a rompere lo stallo.** La sua posizione (estraneo senza lealtà locali, con un passato conteso e un corpo anomalo) è una base migliore del "prescelto", ma la credibilità va verificata.
 16. **Etichette di lavoro.** "Fremen", "sietch", "sintetico" e "VATS" non sono utilizzabili nel prodotto finale; servono nomi originali e verificati.
 17. **Parole d'ordine e segnali preconcordati.** Il quadro dei diplomatici informati è approvato (due ambasciatori bolognesi, uno a Ravenna e uno a Venezia; contatti consolidati con Esarcato e Serenissima; nessun contatto diretto con le altre fazioni). Restano esplorativi come funzionano parole d'ordine e segnali preconcordati, come si comportano i diplomatici e come l'amnesia viene interpretata da chi dovrebbe riconoscere il protagonista.

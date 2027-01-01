@@ -42,13 +42,13 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 ### Ripartizione industriale: SNAMRA e Porto Garibaldi
 
 - **Stato:** Candidata (proposta dell'utente).
-- **Idea:** SNAMRA raffina eliobionti e produce chimica, farmaci, sostanze e droghe su scala industriale; Porto Garibaldi produce manufatti (nuclei, celle, esoscheletri, robot) negli impianti prebellici di alta qualità. SNAMRA è l'unica realtà off-grid; il resto della regione è alimentato dai campi di Comacchio.
+- **Idea:** SNAMRA raffina ceppi grezzi forniti da Porto Garibaldi e Porto Corsini fino a un grado industriale e produce derivati chimici (medicinali, sostanze, droghe) per la Costa, lontano dalla purezza dei Fremen e dalla qualità dell'Abbazia; non è su scala enorme e parte dei ceppi raffinati alimenta l'impianto. Porto Garibaldi produce manufatti (nuclei, celle, esoscheletri, robot) negli impianti prebellici di alta qualità e controlla i campi di Comacchio, che alimentano la costa ma sono sabotabili. SNAMRA è l'unica realtà interamente off-grid; ogni fazione ha generatori, impianti e accumulatori locali meno efficienti; il Deserto resta fuori e i Fremen si gestiscono con le proprie risorse.
 - **Vedi:** [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Esplorazioni — § 4.6]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#bioelettricita).
 
 ### Transizioni tra le mappe (già "trasporto rapido")
 
 - **Stato:** Approvata come chiarimento: non è una tecnologia in-world.
-- **Idea:** semplici passaggi di gioco tra mappe. Venezia si raggiunge solo da Chioggia, con una barca nel bacino interno inquinato e dissolvenza/caricamento. Ravenna si raggiunge da Porto Corsini, da SNAMRA e da un varco all'estremo sud della mappa controllato dall'Esarcato; SNAMRA si raggiunge da Porto Corsini o da Ravenna, solo disarmati. Per Ravenna e SNAMRA si passa da una zona fra mura controllata da un corpo di guardia, con dissolvenza/caricamento. Da non confondere con il **teletrasporto segreto di Ferrara** (vedi sotto), che è un'arma militare a stazioni fisse.
+- **Idea:** semplici passaggi di gioco tra mappe. Venezia si raggiunge solo da Chioggia, con una barca nel bacino interno inquinato e dissolvenza/caricamento. Ravenna si raggiunge solo da Porto Corsini o da SNAMRA, attraverso varchi diplomatici e commerciali; sul lato Delta i varchi sono controllati da Porto Corsini e dall'Impianto stesso e non sono teste di ponte militari. SNAMRA si raggiunge da Porto Corsini o da Ravenna, solo disarmati. Per Ravenna e SNAMRA si passa da una zona fra mura controllata da un corpo di guardia, con dissolvenza/caricamento. Da non confondere con il **teletrasporto segreto di Ferrara** (vedi sotto), che è un'arma militare a stazioni fisse.
 - **Vedi:** [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Esplorazioni — § 2.3 e § 4.5]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}).
 
 ## Mondo e società
@@ -68,7 +68,7 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 ### Le fazioni del Delta
 
 - **Stato:** Candidata come quadro complessivo (singole precisazioni approvate: autonomia di SNAMRA, tregua armata pubblica Venezia–Fremen, rivalità Venezia–Ravenna, accessi, contatti di Bologna).
-- **Idea:** sette soggetti intrecciati da una catena di dipendenze: Venezia (vetro, rotte, schiavi), Abbazia di Pomposa (medicina, semi, ceppi), Porto Garibaldi (campi di Comacchio, manufatti, esercito), Porto Corsini (rete occulta, deserto, SNAMRA), Ravenna/Esarcato Neobizantino (clero, mercenari, ceramica), clan del deserto/Fremen (deserto, acqua, ceppi puri, tute), SNAMRA (raffinazione, chimica, off-grid). La filiera degli eliobionti è una leva centrale, non l'unico motivo di conflitto.
+- **Idea:** sei fazioni più SNAMRA — leva, non fazione — intrecciate da una catena di dipendenze: Venezia (vetro, rotte, schiavi), Abbazia di Pomposa (medicina, semi, ceppi), Porto Garibaldi (campi di Comacchio, manufatti, esercito), Porto Corsini (rete occulta, deserto, SNAMRA), Ravenna/Esarcato Neobizantino (clero, mercenari, ceramica), clan del deserto/Fremen (deserto, acqua, ceppi puri, tute). SNAMRA raffina ceppi grezzi e produce derivati chimici di grado industriale; è interamente off-grid, legata alla Costa e non aspira all'egemonia. La filiera degli eliobionti è una leva centrale, non l'unico motivo di conflitto.
 - **Vedi:** [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Esplorazioni — § 4.3]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}).
 
 ### Egemonia dinamica sul Delta
@@ -98,7 +98,7 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 ### SNAMRA e il cartello eroso
 
 - **Stato:** Candidata come nome e identità complessiva; **Approvati** autonomia di fatto (rete energetica propria, difese proprie impenetrabili, burocrazia propria), influenza occulta di Porto Corsini (ricatti, corruzione), accesso solo disarmati da Porto Corsini o Ravenna, mappa propria non esplorabile nella mappa principale.
-- **Idea:** il polo chimico ex SNAM/ANIC di Ravenna si chiama SNAMRA dal cartello prebellico "SNAM RAVENNA" eroso dal tempo. Non è una fazione: è un porto franco neutrale con mappa propria, formalmente di Ravenna ma di fatto autonomo e influenzato occultamente da Porto Corsini; raffina eliobionti, produce chimica e farmaci, ed è l'unica realtà off-grid grazie a generatori prebellici.
+- **Idea:** il polo chimico ex SNAM/ANIC di Ravenna si chiama SNAMRA dal cartello prebellico "SNAM RAVENNA" eroso dal tempo. Non è una fazione: è un porto franco neutrale con mappa propria, formalmente di Ravenna ma di fatto autonomo e influenzato occultamente da Porto Corsini; raffina ceppi grezzi da Porto Garibaldi e Porto Corsini, produce derivati di grado industriale per la Costa (non su scala enorme) e parte dei raffinati alimenta l'impianto; è l'unica realtà interamente off-grid grazie a generatori prebellici; l'enclave è compatta e comprende mercato, burocrazia e tecnici.
 - **Vedi:** [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) e [Esplorazioni — § 4.6]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#bioelettricita).
 
 ### Tute distillanti e identità del deserto
@@ -169,10 +169,10 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 - **Idea:** Bologna sviluppa i sintetici (il protagonista è il prototipo indistinguibile, segreto, inviato anche come test operativo). Ferrara sviluppa il teletrasporto tra stazione trasmittente e ricevente, al massimo tre o quattro persone, almeno un giorno di ricarica, usato per merci molto preziose e piccoli gruppi sotto copertura; gli eliobionti puri potrebbero modificarlo o ampliarne il funzionamento. Entrambe sono segreto militare e nessuna città conosce la tecnologia dell'altra.
 - **Vedi:** [Protagonista, apertura e origini — § Le due armi segrete]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#armi-segrete).
 
-### Rivelazione prima dell'epilogo, post-game e avamposti come fine
+### Rivelazione dopo il primo livello di finale, post-game e avamposti come fine
 
 - **Stato:** Approvati; scena della rivelazione, parola d'ordine, protocollo dei messaggi, soglia ed epilogo breve aperti.
-- **Idea:** la natura sintetica del protagonista è un'informazione, non una scelta, rivelata prima dell'epilogo. Dopo l'epilogo del Delta si continua a giocare, senza level cap, in un mondo cambiato. La domanda sulla fedeltà (fazione, sé stesso, Bologna, Ferrara) resta irrisolta, eventualmente rafforzata dai commenti dei companion. Gli avamposti sono visitabili prima dell'epilogo solo nel cortile dei mercanti; la rotazione degli effettivi fa sì che nessuno conosca il protagonista. Per entrare nell'avamposto di Bologna serve una parola d'ordine; per quello di Ferrara bisogna mandare un messaggio tramite i sistemi di comunicazione. Dopo l'epilogo, entrare nell'avamposto scelto è la vera fine del gioco.
+- **Idea:** la natura sintetica del protagonista è un'informazione, non una scelta, rivelata dopo l'epilogo del Delta (primo livello di finale) e prima della vera fine. Dopo l'epilogo del Delta si continua a giocare, senza level cap, in un mondo cambiato. La domanda sulla fedeltà (fazione, sé stesso, Bologna, Ferrara) resta irrisolta, eventualmente rafforzata dai commenti dei companion. Gli avamposti sono visitabili prima dell'epilogo del Delta solo nel cortile dei mercanti; la rotazione degli effettivi fa sì che nessuno conosca il protagonista. Per entrare nell'avamposto di Bologna serve una parola d'ordine; per quello di Ferrara bisogna mandare un messaggio tramite i sistemi di comunicazione. Dopo l'epilogo del Delta e la rivelazione, entrare nell'avamposto scelto è la vera fine del gioco.
 - **Vedi:** [Protagonista, apertura e origini — § Rivelazione, epilogo e post-game]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#rivelazione).
 
 ### HUD, percezione potenziata e reboot dopo la morte

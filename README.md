@@ -15,6 +15,7 @@
 La documentazione è pubblicata sul sito GitHub Pages: <https://villo001.github.io/MAT-TSL-brainstorming/>
 
 - [Indice della sezione Ideazione](https://villo001.github.io/MAT-TSL-brainstorming/ideation/)
+- [Sintesi dell'esperienza](https://villo001.github.io/MAT-TSL-brainstorming/ideation/sintesi/) — promessa, pilastri, anti-pilastri e modello di egemonia in mezza pagina.
 - [Esplorazioni](https://villo001.github.io/MAT-TSL-brainstorming/ideation/esplorazioni/) — decisioni approvate, contesto reale, proposte non consolidate, criticità, fonti.
 - [Fazioni](https://villo001.github.io/MAT-TSL-brainstorming/ideation/fazioni/) — quadro delle fazioni, potenze esterne, vie all'egemonia e ruolo del giocatore.
 - [Protagonista, apertura e origini](https://villo001.github.io/MAT-TSL-brainstorming/ideation/protagonista/) — apertura nel deserto, identità del protagonista, Bologna e Ferrara, armi segrete, rivelazione, epilogo e avamposti.
