@@ -17,6 +17,7 @@ permalink: /ideation/
 
 ## Documenti
 
+- [Sintesi dell'esperienza]({{ site.baseurl }}{% link ideation/SINTESI.md %}) — promessa, pilastri, anti-pilastri e modello di egemonia in mezza pagina.
 - [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) — il documento principale: punto di partenza, decisioni approvate, contesto reale, proposte esplorative, criticità, fonti.
 - [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) — quadro dettagliato delle fazioni, potenze esterne e predoni, vie all'egemonia e ruolo del giocatore.
 - [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}) — apertura nel deserto, identità del protagonista, Bologna e Ferrara, armi segrete, rivelazione, epilogo e avamposti.

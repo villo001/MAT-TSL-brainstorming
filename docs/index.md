@@ -29,6 +29,7 @@ permalink: /
 ### Ideazione
 
 - [Indice della sezione Ideazione]({{ site.baseurl }}{% link ideation/index.md %})
+- [Sintesi dell'esperienza]({{ site.baseurl }}{% link ideation/SINTESI.md %}) — promessa, pilastri, anti-pilastri e modello di egemonia in mezza pagina.
 - [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) — decisioni approvate, contesto reale, proposte non consolidate, criticità, fonti.
 - [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) — quadro delle fazioni, potenze esterne, vie all'egemonia e ruolo del giocatore.
 - [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}) — apertura nel deserto, identità del protagonista, Bologna e Ferrara, armi segrete, rivelazione, epilogo e avamposti.
