@@ -14,7 +14,7 @@ Scaletta operativa della fase **Ideation / Discovery**. Elenca cosa approfondire
 - [ ] **1.1** Confrontare la versione revisionata di A (egemonia dinamica), B, C, D e almeno due combinazioni possibili (per esempio A+C, A+D), con criteri qualitativi espliciti. *(A+D esplorata e scelta come "D apertura, A sviluppo"; A+C non ancora esplorata.)*
 - [x] **1.2** Scegliere la direzione portante, o la combinazione, come *Preferita* e poi eventualmente *Approvata*. *(Direzione A — "Il Delta conteso" approvata come direzione portante; il quadro dettagliato delle fazioni resta Candidato.)*
 - [ ] **1.3** Scrivere una sintesi di mezza pagina: promessa dell'esperienza, 3 pilastri, 3 anti-pilastri, incluso il modello di egemonia dinamica (qualsiasi fazione può dominare; giocatore kingmaker, eminenza grigia o egemone personale; stallo per inazione).
-- [ ] **1.4** Verificare la coerenza tra direzione scelta, mappa, fazioni e bioelettricità; in particolare le quattro mappe e la ripartizione SNAMRA/Porto Garibaldi.
+- [ ] **1.4** Verificare la coerenza tra direzione scelta, mappa, fazioni e bioelettricità; in particolare le quattro mappe e la ripartizione SNAMRA/Porto Garibaldi. *(Mappe, accessi e bioelettricità approvati; restano da verificare il bilanciamento delle quattro mappe e la ripartizione SNAMRA/Porto Garibaldi, ancora Candidata.)*
 - [x] **1.5** Registrare la decisione in `EXPLORATIONS.md` e aggiornare `POSSIBLE_DIRECTIONS.md` e `OPEN_QUESTIONS.md`. *(Fatto: § 2.7 di `EXPLORATIONS.md`, stato della Direzione A, domanda chiusa in `OPEN_QUESTIONS.md`.)*
 
 ## 2. Ruolo del giocatore, apertura e struttura
@@ -27,7 +27,7 @@ Scaletta operativa della fase **Ideation / Discovery**. Elenca cosa approfondire
 - [x] **2.6** Aggiornare `EXPLORATIONS.md`, `IDEAS.md` e `OPEN_QUESTIONS.md`. *(Fatto; aggiunto anche `PROTAGONIST.md`.)*
 - [x] **2.7** Chiarire perché il giocatore è l'unico a poter rompere lo stallo: posizione, mobilità, accesso a reti o segreti; evitare il "prescelto". *(Base posizionale definita: estraneo senza lealtà locali, passato conteso, corpo anomalo, origine esterna; credibilità da verificare.)*
 - [x] **2.8** Decidere se lo stallo è un equilibrio statico o una guerra fredda erosiva e se l'inazione è un finale a sé. *(Equilibrio oscillante, non erosivo: senza intervento del giocatore nessuna fazione raggiunge l'egemonia, ma una può prevalere temporaneamente e un'altra la respinge; l'inazione non è un finale a sé. Dettaglio in `EXPLORATIONS.md` § 2.9.)*
-- [x] **2.9** Definire la motivazione del giocatore a governare o a decidere chi governa. *(Motore a strati: ricerca delle origini (distinta dal puzzle nascosto della natura sintetica) → debito con i Fremen → costruzione di sé → resa dei conti con Bologna e Ferrara. Dettaglio in `EXPLORATIONS.md` § 2.10; diplomatici informati e parole d'ordine restano esplorativi.)*
+- [x] **2.9** Definire la motivazione del giocatore a governare o a decidere chi governa. *(Motore a strati: ricerca delle origini (distinta dal puzzle nascosto della natura sintetica) → debito con i Fremen → costruzione di sé → resa dei conti con Bologna e Ferrara. Dettaglio in `EXPLORATIONS.md` § 2.10; quadro dei diplomatici informati approvato; parole d'ordine e segnali preconcordati restano esplorativi.)*
 - [ ] **2.10** Precisare composizione, copertura, superstiti del gruppo di Bologna e cosa sanno i predoni dell'agguato. *(Composizione e copertura definite: cinque bolognesi, copertura commerciale. Restano aperti: superstiti, cosa sanno e hanno preso i predoni, mandante.)*
 - [ ] **2.11** Definire la scena della rivelazione (dove, quando, chi la comunica) e gli indizi che la preparano; chiarire le crepe interne di Bologna e l'accoglienza di Ferrara.
 - [ ] **2.12** Dettagliare la parola d'ordine dell'avamposto di Bologna e il sistema di comunicazione dell'avamposto di Ferrara.
@@ -57,17 +57,17 @@ Scaletta operativa della fase **Ideation / Discovery**. Elenca cosa approfondire
 - [x] **4.5** Definire il "trasporto rapido" a livello concettuale e come filtro di accesso alle mappe. *(Chiarito: non è una tecnologia in-world ma una transizione di gioco tra mappe; accessi approvati in `EXPLORATIONS.md` § 2.3 e § 4.5.)*
 - [ ] **4.6** Abbozzare la geografia delle tre fasce del Deserto Adriatico e i luoghi di interesse principali.
 - [ ] **4.7** Scegliere 1–2 fazioni da approfondire e verificarne la coerenza con la direzione scelta.
-- [ ] **4.8** Rendere credibile la catena dell'Esarcato (Porto Garibaldi → Porto Corsini → SNAMRA → Venezia → Fremen), con il giocatore come catalizzatore.
+- [ ] **4.8** Rendere credibile la catena dell'Esarcato (Porto Garibaldi → Porto Corsini → SNAMRA → Venezia → Fremen), con il giocatore come catalizzatore. *(Precisato: dopo Porto Corsini la presa su SNAMRA è controllo politico e indiretto di leve e rifornimenti, non un assalto militare; resta da rendere credibile la catena nel complesso.)*
 - [ ] **4.9** Sviluppare le correnti interne e le reazioni delle fazioni, evitando il manicheismo.
 - [ ] **4.10** Valutare se Porto Corsini è troppo centrale e come bilanciare le altre fazioni.
-- [ ] **4.11** Definire se e come SNAMRA resta neutrale nei diversi esiti; chiarire il rapporto tra controllo occulto e neutralità del mercato interno.
+- [ ] **4.11** Definire se e come SNAMRA resta neutrale nei diversi esiti; chiarire il rapporto tra influenza occulta di Porto Corsini, controllo politico e indiretto dell'Esarcato dopo Porto Corsini e neutralità del mercato interno.
 
 ## 5. Bioelettricità e tecnologia
 
 - [x] **5.1** Decidere se la bioelettricità resta *Candidata* o diventa *Approvata* e quanto è "hard" la scienza (efficienza, mutazioni, limiti). *(Bioelettricità **Approvata**; restano aperti i dettagli su quanto è "hard" la scienza, in § 5.2.)*
 - [ ] **5.2** Fissare i vincoli: acqua/umidità, scala, cosa può alimentare e cosa no.
 - [x] **5.3** Chiarire coltivazione, purezza, raffinazione e filiera Delta–SNAMRA–Porto Garibaldi. *(Ripartizione registrata come Candidato in `FACTIONS.md` e `EXPLORATIONS.md`; quadro ancora Candidato.)*
-- [ ] **5.4** Definire cosa è noto e cosa è segreto nel 2287 e chi controlla la tecnologia.
+- [ ] **5.4** Definire cosa è noto e cosa è segreto nel 2287 e chi controlla la tecnologia. *(In parte risolto: nel 2287 il segreto è in parte caduto — i clan coltivano, SNAMRA raffina, Porto Garibaldi produce manufatti, gli artigiani costruiscono; resta da definire cosa rimane segreto e chi controlla la tecnologia.)*
 - [ ] **5.5** Scegliere i nomi in-world di dispositivi e tecnologia.
 - [ ] **5.6** Verificare che la bioelettricità non sia un reskin della microfusione di Fallout e che non ripeta la "spezia" di Dune.
 
