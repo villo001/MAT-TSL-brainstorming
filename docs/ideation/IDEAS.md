@@ -59,6 +59,12 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 - **Idea:** deserto di dune a nord, conca salina al centro, "Mare Morto" profondo a sud.
 - **Vedi:** [Esplorazioni, § 4.1]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}).
 
+### Deserto abitato, celle interne ed ecologia
+
+- **Stato:** Approvata (decisione dell'utente) per deserto abitato, celle interne, dune e visibilità; ecologia di dettaglio Aperta e rinviata a Concept Development.
+- **Idea:** il deserto non è vuoto. Contiene campi di raccolta di eliobionti, agglomerati sotterranei dei clan con ingresso e transizione verso celle interne, relitti, piattaforme offshore al largo di Ravenna, piccole oasi con piante e semi, fauna e flora desertiche. Le dune sabbiose limitano la visibilità e offrono occultamento. Le celle interne non aggiungono mappe principali alle quattro.
+- **Vedi:** [Esplorazioni, § 4.8]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#deserto-ecologia).
+
 ### I clan del deserto
 
 - **Stato:** Concetto **Approvato** (esistenza, ruolo di coltivatori/raccoglitori, monopolio dei ceppi puri); profilo culturale **Candidato** ([Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %})); nome, cultura e riti originali **Aperti**.
@@ -119,6 +125,50 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 - **Idea:** il controllo dell'acqua (del Po, delle falde, dei pannelli) come asse dei conflitti; il mare come arma.
 - **Vedi:** [Esplorazioni, § 4.3]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}).
 
+## Attività, ritmo e sistemi
+
+### Baricentro: azione, intrigo e sopravvivenza
+
+- **Stato:** Approvata (decisione dell'utente) come sintesi di A, B e C.
+- **Idea:** esplorazione, diplomazia, commercio e gioco di potere restano l'ossatura. Il combattimento è presente e regolare, non raro. La sopravvivenza pesa nel deserto e nelle rovine, meno in città e insediamenti. Le quattro mappe hanno pesi diversi; SNAMRA, disarmata, resta priva di combattimento.
+- **Vedi:** [Esplorazioni, § 4.9]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#attivita-ritmo).
+
+### Esperienza di riferimento, dialoghi e reputazione
+
+- **Stato:** Approvata come direzione (decisione dell'utente); dettagli di sistema rinviati a Concept Development.
+- **Idea:** equilibrio generale vicino a *Fallout 4*, senza gestione degli insediamenti. Dialoghi simili a *Fallout 3*, con più di quattro opzioni di risposta. Reputazione per singola fazione e affinità o reputazione con singoli NPC al posto del karma generico di *Fallout 3*. Riferimenti di design, senza nomi, interfacce o asset di Fallout.
+- **Vedi:** [Esplorazioni, § 4.9]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#attivita-ritmo).
+
+### Crafting esteso
+
+- **Stato:** Approvata come direzione (decisione dell'utente); dettagli di sistema rinviati a Concept Development.
+- **Idea:** oltre ai dispositivi eliobiontici, al vetro, alla ceramica e alla riparazione, comprende modifica di armi e armature e creazione di rimedi e sostanze dopo aver appreso le ricette dall'Abbazia. Le ricette passano da artigiani, speziali e officine; restano i tre livelli qualitativi prebellico, industriale e artigianale.
+- **Vedi:** [Esplorazioni, § 4.9]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#attivita-ritmo) e [§ 4.6]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#bioelettricita).
+
+### Combattimento frequente, senza boss, con stealth
+
+- **Stato:** Approvata come direzione (decisione dell'utente); dettagli di sistema rinviati a Concept Development.
+- **Idea:** il combattimento deve esserci e non essere troppo raro, in un action RPG bilanciato con le altre attività. Nessuna boss fight e nessun boss da arena o da sacco di punti vita. Testimoni e superstiti producono conseguenze su reputazione, affinità e mondo. Le uccisioni stealth non scoperte non hanno conseguenze dirette, al massimo dubbi o sospetti.
+- **Vedi:** [Esplorazioni, § 4.9]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#attivita-ritmo).
+
+### Ritorno alla soglia dopo il finale
+
+- **Stato:** Approvata (decisione dell'utente): ritorno opzionale dopo i titoli di coda.
+- **Idea:** dopo la scelta dell'avamposto parte una cinematica o un breve epilogo distinto per Bologna e Ferrara; dopo i titoli di coda il giocatore sceglie se tornare nel mondo com'era subito prima di entrare, cioè dopo l'epilogo del Delta e la rivelazione, oppure al menu principale. Tornato alla soglia può rifare la scelta o scegliere l'altro avamposto. Modello di riferimento *Cyberpunk 2077*, con ritorno presentato come funzione di gioco fuori dalla finzione. La fine definitiva con avviso esplicito e rigiocata completa è stata scartata.
+- **Vedi:** [Protagonista, § Ritorno alla soglia dopo i titoli di coda]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#fine) e [Esplorazioni, § 4.10]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#spostamenti).
+
+### Spostamenti tra le aree
+
+- **Stato:** Esplorativa (matrice di lavoro per il punto 2.5).
+- **Idea:** ogni area del gioco offre un motivo esclusivo, un motivo ripetibile e un filtro o costo d'accesso; nessuna area è un distributore di servizi o un corridoio, nessuna dipende da una sola quest. Deserto, Delta e terraferma, Venezia, Ravenna e SNAMRA hanno pesi diversi nel percorso e nel post-game.
+- **Vedi:** [Esplorazioni, § 4.10]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#spostamenti).
+
+### Progressione senza level cap
+
+- **Stato:** Approvata (indicazione dell'utente); dettagli rinviati a Concept Development.
+- **Idea:** nessun level cap né nel gioco né nel post-game, salvo il limite tecnico del tipo di dato usato per registrare il livello (per esempio 65535). Tutte le abilità sono ottenibili anche senza finire il gioco, sulla falsariga di *Fallout 4*. Resta da verificare in Concept Development il bilanciamento tra libertà, difficoltà e varietà degli stili.
+- **Vedi:** [Esplorazioni, § 4.9, Progressione e livello]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}#progressione).
+
 ## Protagonista, apertura e origini
 
 ### A + D: D come apertura, A come sviluppo
@@ -171,8 +221,8 @@ Ogni idea riporta lo **stato** (Esplorativa, Candidata, Preferita, Approvata, Re
 
 ### Rivelazione dopo il primo livello di finale, post-game e avamposti come fine
 
-- **Stato:** Approvati; scena della rivelazione, parola d'ordine, protocollo dei messaggi, soglia ed epilogo breve aperti.
-- **Idea:** la natura sintetica del protagonista è un'informazione, non una scelta, rivelata dopo l'epilogo del Delta (primo livello di finale) e prima della vera fine. Dopo l'epilogo del Delta si continua a giocare, senza level cap, in un mondo cambiato. La domanda sulla fedeltà (fazione, sé stesso, Bologna, Ferrara) resta irrisolta, eventualmente rafforzata dai commenti dei companion. Gli avamposti sono visitabili prima dell'epilogo del Delta solo nel cortile dei mercanti; la rotazione degli effettivi fa sì che nessuno conosca il protagonista. Per entrare nell'avamposto di Bologna serve una parola d'ordine; per quello di Ferrara bisogna mandare un messaggio tramite i sistemi di comunicazione. Dopo l'epilogo del Delta e la rivelazione, entrare nell'avamposto scelto è la vera fine del gioco.
+- **Stato:** Approvati; ritorno opzionale alla soglia approvato; scena della rivelazione, parola d'ordine, protocollo dei messaggi, segnalazione della soglia ed epilogo breve aperti.
+- **Idea:** la natura sintetica del protagonista è un'informazione, non una scelta, rivelata dopo l'epilogo del Delta (primo livello di finale) e prima della vera fine. Dopo l'epilogo del Delta si continua a giocare, senza level cap come nel resto del gioco, in un mondo cambiato. La domanda sulla fedeltà (fazione, sé stesso, Bologna, Ferrara) resta irrisolta, eventualmente rafforzata dai commenti dei companion. Gli avamposti sono visitabili prima dell'epilogo del Delta solo nel cortile dei mercanti; la rotazione degli effettivi fa sì che nessuno conosca il protagonista. Per entrare nell'avamposto di Bologna serve una parola d'ordine; per quello di Ferrara bisogna mandare un messaggio tramite i sistemi di comunicazione. Dopo l'epilogo del Delta e la rivelazione, entrare nell'avamposto scelto apre la vera fine; dopo i titoli di coda si può tornare alla soglia in modo opzionale.
 - **Vedi:** [Protagonista, apertura e origini, § Rivelazione, epilogo e post-game]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#rivelazione).
 
 ### HUD, percezione potenziata e reboot dopo la morte

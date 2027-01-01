@@ -26,7 +26,7 @@ permalink: /ideation/protagonista/
 | Predoni | Briganti disperati, non una fazione, non automaticamente ostili | **Approvati**; dettagli aperti |
 | Bologna e Ferrara | Due potenze occidentali in guerra fredda, funzione di sfondo, due avamposti al margine ovest | **Approvate** come quadro generale; dettagli di lore rinviati a DLC o capitoli successivi |
 | Armi segrete | Bologna: sintetici (il protagonista è un prototipo); Ferrara: teletrasporto | **Approvate** come assegnazione e caratteristiche descritte; dettagli tecnici aperti |
-| Rivelazione, epilogo, post-game | Rivelazione come informazione dopo l'epilogo del Delta (primo livello di finale) e prima della vera fine; continuazione dopo l'epilogo senza level cap; ingresso negli avamposti come vera fine | **Approvati**; scena, parola d'ordine, protocollo dei messaggi, soglia ed eventuale epilogo sono aperti |
+| Rivelazione, epilogo, post-game | Rivelazione come informazione dopo l'epilogo del Delta (primo livello di finale) e prima della vera fine; nessun level cap in tutto il gioco, prima e dopo l'epilogo; ingresso negli avamposti come vera fine; ritorno opzionale alla soglia dopo i titoli di coda | **Approvati**; scena, parola d'ordine, protocollo dei messaggi, segnalazione della soglia ed eventuale epilogo sono aperti |
 | HUD, percezione potenziata, reboot | Possibili giustificazioni diegetiche del corpo sintetico | **Esplorativi / Aperti**; non decisi |
 | Nomi | "Fremen", "sietch", "sintetico" sono etichette di lavoro | Da sostituire nel prodotto finale |
 
@@ -236,7 +236,7 @@ La tensione può essere rafforzata dai commenti di un compagno (ipotesi **Candid
 ### L'epilogo del Delta e il post-game
 
 - L'**epilogo del Delta** è il **primo livello di finale** e chiude la lotta per il potere: chi governa, con quale assetto, con quali conseguenze sul mondo.
-- Dopo l'epilogo del Delta **si può continuare a giocare**, nello stile di *Fallout 4*: nessun level cap, mondo ancora visitabile, assetto delle fazioni e dei luoghi cambiato, commenti e reazioni che tengono viva la tensione.
+- Dopo l'epilogo del Delta **si può continuare a giocare**, nello stile di *Fallout 4*: il gioco non ha level cap né prima né dopo l'epilogo, salvo il limite tecnico del tipo di dato usato per registrare il livello (per esempio 65535); mondo ancora visitabile, assetto delle fazioni e dei luoghi cambiato, commenti e reazioni che tengono viva la tensione.
 - Il mondo del post-game deve essere uno **stato reale**: chi governa ha cambiato le cose; se tutto tornasse come prima, la scelta politica perderebbe peso.
 - L'epilogo del Delta non è la fine del percorso personale: dopo di esso arriva la **rivelazione** sulla natura sintetica, e il post-game è la cornice in cui matura l'ultimo atto del protagonista.
 
@@ -249,10 +249,22 @@ La tensione può essere rafforzata dai commenti di un compagno (ipotesi **Candid
 - Per effetto della **rotazione degli effettivi**, la guarnigione cambia continuamente e **nessuno degli avamposti conosce il protagonista**: non viene riconosciuto, non ha contatti diretti all'interno.
 - **Avamposto di Bologna:** per entrare serve una **parola d'ordine**.
 - **Avamposto di Ferrara:** per entrare bisogna **mandare un messaggio tramite i sistemi di comunicazione**.
-- **Dopo l'epilogo del Delta e la rivelazione** si apre la possibilità di varcare la soglia interna. Il gioco finisce per davvero quando il giocatore **sceglie di entrare in uno dei due avamposti**.
-- L'ingresso è un **atto volontario e definitivo**, non un incidente di percorso: la soglia deve essere chiaramente riconoscibile come punto di non ritorno, con un segnale forte (anche ambientale o da parte di un compagno), non necessariamente con un pop-up.
+- **Dopo l'epilogo del Delta e la rivelazione** si apre la possibilità di varcare la soglia interna. Il giocatore **sceglie di entrare in uno dei due avamposti** per aprire il finale.
+- L'ingresso è un **atto volontario e segnalato come punto di non ritorno narrativo**, non un incidente di percorso: la soglia deve essere chiaramente riconoscibile, con un segnale forte (anche ambientale o da parte di un compagno), non necessariamente con un pop-up.
 - Per evitare che l'atto sembri un troncamento, un **breve epilogo distinto per Bologna e per Ferrara** è un'ipotesi **Candidata**: deve mostrare che quella porta porta da qualche parte senza risolvere la domanda sulla fedeltà.
 - Cosa avviene dentro gli avamposti, come reagiscono Bologna e Ferrara e quale risposta (o non risposta) danno alla fedeltà sono materiale per DLC o capitoli successivi.
+
+### Ritorno alla soglia dopo i titoli di coda
+{#fine}
+
+> Stato: **Approvato** (decisione dell'utente). Dopo i titoli di coda il giocatore può scegliere di tornare alla soglia oppure al menu principale. Il ritorno è una funzione di gioco; l'epilogo del Delta e la rivelazione non vengono annullati.
+
+- **Modello approvato:** dopo la scelta dell'avamposto parte una cinematica o un breve epilogo distinto per Bologna e Ferrara. Dopo i titoli di coda il giocatore sceglie se tornare alla soglia, nel mondo com'era subito prima di entrare, cioè dopo l'epilogo del Delta e la rivelazione, oppure tornare al menu principale. Tornato alla soglia, può rifare la scelta o scegliere l'altro avamposto.
+- **Funzione di gioco:** il ritorno resta fuori dalla finzione e non viene presentato come viaggio nel tempo.
+- **Perché il ritorno alla soglia è coerente:** il post-game nasce già dopo l'epilogo del Delta e continua fino alla soglia; il ritorno riporta a quello stato. Evita di far rigiocare un RPG lungo per un epilogo breve e permette di vedere entrambi i rami. *Cyberpunk 2077* è riferimento di funzionamento e non va copiato.
+- **Alternative non scelte:** fine definitiva con avviso esplicito e rigiocata completa; ritorno automatico senza scelta; fine definitiva con salvataggio automatico alla soglia da ricaricare.
+- **Rischi e nodi aperti:** la scelta di appartenere può sembrare un menu di finali da collezionare; servono finali completi per ciascun ramo e una presentazione chiara del ritorno. Resta aperto quale ramo pesi su DLC o capitoli successivi, oppure se i contenuti successivi si collochino prima della soglia. Segnalazione della soglia ed eventuale epilogo breve restano aperti.
+- **Coerenza con la soglia:** l'ingresso resta volontario e segnalato come punto di non ritorno narrativo; "definitivo" vale dentro il finale, non per il salvataggio.
 
 ## Nodi aperti e criticità
 
@@ -264,7 +276,7 @@ La tensione può essere rafforzata dai commenti di un compagno (ipotesi **Candid
 6. **Ricadute del corpo sintetico.** Limiti, bisogni, manutenzione, resistenza; calibrare tutto perché la sopravvivenza nel deserto resti significativa.
 7. **HUD, percezione potenziata, reboot.** Se e come usarli; evitare il nome e il funzionamento del VATS; non promettere un contratto narrativo insostenibile con il reboot a ogni morte.
 8. **Parola d'ordine e comunicazioni.** Come si ottiene la parola d'ordine di Bologna, chi la conosce, se cambia; quale sistema di comunicazione usa Ferrara, a chi si invia il messaggio, quanto si aspetta, se può essere intercettato.
-9. **Soglia ed epilogo.** Come segnalare il punto di non ritorno; se e come mostrare un breve epilogo distinto per Bologna e Ferrara.
+9. **Soglia ed epilogo.** Come segnalare il punto di non ritorno; se e come mostrare un breve epilogo distinto per Bologna e Ferrara. Il ritorno opzionale alla soglia dopo i titoli di coda è approvato.
 10. **Companion e commenti.** Se e come i compagni reagiscono alla rivelazione; quali prospettive incarnano (fede, purezza, pragmatismo, affetto, paura).
 11. **Rischio "Bologna e Ferrara mangiano il Delta".** Devono restare potenze di sfondo: se diventano fazioni con mappe e questline, il gioco diventa "Bologna contro Ferrara" e il Delta perde centralità.
 12. **Rischio "Dune mangia Fallout".** L'apertura nel deserto non deve dilatarsi fino a diventare un gioco a parte; D resta apertura e dimensione materiale, A resta il cuore.

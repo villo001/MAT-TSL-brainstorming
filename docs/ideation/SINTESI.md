@@ -36,14 +36,16 @@ permalink: /ideation/sintesi/
 - **Qualsiasi fazione può dominare, ma nessuna è predestinata.** Ogni fazione ha una via distinta e alcune sono spinte dalle circostanze più che dall'ambizione. SNAMRA, che è una leva e non una fazione, non aspira al potere: è uno strumento in mano a chi la influenza.
 - **Il giocatore è il motore.** Kingmaker, eminenza grigia o egemone personale (il finale più difficile, che passa da Porto Corsini). L'egemonia personale è moralmente ambigua, non il finale automaticamente «giusto».
 - **Stallo per inazione.** Senza il giocatore il Delta resta in un equilibrio oscillante, fatto di vantaggi temporanei che si annullano; nessun accumulo irreversibile, nessun epilogo «nessun vincitore», nessun game over. L'epilogo del Delta scatta solo per azione del giocatore.
-- **La vera fine** è l'ingresso volontario in un avamposto dopo l'epilogo del Delta e la rivelazione: il protagonista sceglie a chi appartenere.
+- **La vera fine** è l'ingresso volontario in un avamposto dopo l'epilogo del Delta e la rivelazione: il protagonista sceglie a chi appartenere. Dopo i titoli di coda può tornare alla soglia per esplorare l'altro ramo.
 
 ## Il percorso fino alla fine
 
 1. **Apertura nel deserto e gioco di potere.** Il protagonista si sveglia senza memoria in un insediamento del deserto; da lì entra nel Delta e nelle sue contese.
 2. **Primo livello di finale: epilogo del Delta.** Chi governa, con quale assetto: una fazione, un'eminenza grigia o l'egemonia personale attraverso Porto Corsini. Inizia il post-game.
 3. **Rivelazione.** Dopo l'epilogo del Delta il protagonista scopre di essere un sintetico prototipo di Bologna; la verità rilegge le scelte fatte e lascia irrisolta la domanda sulla fedeltà.
-4. **Vera fine.** L'ingresso volontario nell'avamposto di Bologna o di Ferrara chiude il gioco.
+4. **Vera fine.** L'ingresso volontario nell'avamposto di Bologna o di Ferrara chiude il percorso narrativo; dopo i titoli di coda il ritorno alla soglia è opzionale.
+
+La progressione non ha level cap, né prima né dopo l'epilogo del Delta: tutte le abilità possono essere ottenute prima della fine, come in *Fallout 4*.
 
 ## Approfondimenti
 
