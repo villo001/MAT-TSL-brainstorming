@@ -431,25 +431,136 @@ Baricentro approvato: **azione, intrigo e sopravvivenza**.
 ### 4.10 Spostamenti tra le aree: offerta, motivi e filtri
 {#spostamenti}
 
-> Stato: **Esplorativa** (proposta di lavoro per il punto 2.5). Le voci riguardano motivi e filtri; quest, prezzi, tempi e level design restano fuori. Restano da decidere accesso, ordine consigliato e finestre di opportunità.
+> Stato: **Esplorativa** (proposta di lavoro per il punto 2.5). Le voci riguardano motivi, filtri e flussi; quest, prezzi, tempi e level design restano fuori. Restano da decidere ordine consigliato, finestre di opportunità e forme concrete di permessi e lasciapassare; il requisito d'ingresso nelle mappe separate è **Approvato**.
 
 #### Criteri condivisi
 
 - Ogni area offre almeno un motivo esclusivo, un motivo ripetibile e un filtro o costo d'accesso.
+- Ogni area esercita anche una pressione a uscire: costo, saturazione delle occasioni, ostilità, mancanza di ciò che si cerca altrove.
 - Nessuna area si riduce a un distributore di servizi o a un corridoio verso un'altra.
-- Nessuna area dipende da una sola quest: i motivi si intrecciano con il [motore a strati del protagonista](#motivazioni) e con la curiosità, il potere, le relazioni e le ricompense del giocatore.
-- Gli spostamenti rispettano gli accessi approvati (§ 2.3 e § 4.5): Venezia solo da Chioggia; Ravenna solo da Porto Corsini o SNAMRA; SNAMRA da Porto Corsini o Ravenna, disarmati.
-- Prima dell'epilogo del Delta gli avamposti di Bologna e Ferrara si visitano solo nel cortile dei mercanti.
+- Nessuna area dipende da una sola quest: i motivi si intrecciano con il [motore a strati del protagonista](#motivazioni), con curiosità, potere, relazioni e ricompense, e con le attività di § 4.9 (esplorazione, combattimento, stealth, dialoghi, commercio, crafting, sopravvivenza).
+- Tornare in un'area cambia almeno una cosa: assetto politico, relazioni, occasioni, conoscenze, prezzi o risorse. Ripetere lo stesso motivo segnala un'area povera.
+- Gli spostamenti rispettano gli accessi approvati (§ 2.3 e § 4.5): Venezia solo da Chioggia; Ravenna solo da Porto Corsini o SNAMRA; SNAMRA da Porto Corsini o Ravenna, disarmati. Porto Corsini dà accesso a Ravenna e SNAMRA.
+- I filtri funzionano come ostacoli superabili con alternative (mediazione, equipaggiamento, informazioni, rischio), tranne gli accessi strutturali approvati e il requisito d'ingresso nelle mappe separate. Nessun filtro è un cancello di livello scollegato dal mondo.
+- Prima dell'epilogo del Delta gli avamposti di Bologna e Ferrara si visitano solo nel cortile dei mercanti. Non sono una quinta area: stanno sulla mappa principale, al margine ovest, e servono soprattutto al livello personale.
 
-#### Matrice delle cinque aree
+#### Regime d'accesso alle mappe separate
 
-| Area | Offerta esclusiva | Perché ci si va | Perché tornarci | Filtri e costi | Peso nel percorso |
-|---|---|---|---|---|---|
-| Deserto Adriatico | Clan e agglomerati sotterranei, ceppi puri, campi di raccolta, oasi, relitti, piattaforme offshore, tracce dell'agguato | Ricerca delle origini, debito con i Fremen, risorse rare, passaggio verso il Delta e gli avamposti | Raccolta ed ecologia, relazioni con i clan, luoghi pericolosi e segreti | Caldo, acqua, visibilità ridotta dalle dune, notte, ostilità di alcuni clan, lontananza da mercati e cure | Apertura e pressione di sopravvivenza; nel post-epilogo resta luogo di risorse e relazioni, con peso politico minore |
-| Delta e terraferma | Fazioni, mercati, snodi commerciali, Abbazia, Porto Garibaldi, Porto Corsini, campi di Comacchio, avamposti occidentali | Gioco politico, commercio, diplomazia, vendetta, controllo delle rotte, cure e ricette dell'Abbazia | Equilibrio oscillante, finestre di opportunità, nuovi assetti, servizi e risorse | Stallo, controlli, diffidenza, rischio di rappresaglie | Teatro principale della Direzione A e del baricentro; sempre presente |
-| Venezia | Vetro e ceramica di Murano, mercato e credito, politica della Serenissima, ambasciata di Bologna, rete commerciale | Merci pregiate, alleanze, credito, informazioni, contatti bolognesi | Commesse, diplomazia, nuove occasioni di credito, conseguenze degli equilibri | Accesso solo da Chioggia con barca; costi, dazi, gerarchie sociali, sorveglianza | Diplomazia, commercio e informazioni; la sopravvivenza pesa meno |
-| Ravenna | Esarcato Neobizantino, ceramica di Faenza, mercenari, ambasciata di Bologna, legittimazione politica | Legittimazione, affari, armi e mercenari, informazioni, pressione sull'Esarcato, contatti bolognesi | Appalti, mediazioni, mercenari, mutare degli equilibri, accesso a SNAMRA | Accesso solo da Porto Corsini o SNAMRA; varchi controllati, sorveglianza, gerarchie | Politica, istituzioni e forza; snodo per la via dell'Esarcato |
-| SNAMRA | Raffinazione, derivati chimici, medicine e sostanze, mercato franco, tecnici, burocrazia, sapere tecnico | Merci introvabili altrove, ricette e conoscenze, leva sulla filiera, contatti con i tecnici | Lotti, contratti, mediazione con la burocrazia, rifornimenti, nuovi assetti dopo Porto Corsini | Accesso da Porto Corsini o Ravenna; obbligo di entrare disarmati; burocrazia, difese proprie, influenza occulta di Porto Corsini | Leva economica e diplomatica; senza combattimento, tra mercato e burocrazia |
+> Stato: requisito **Approvato** (decisione dell'utente); articolazione fazione per fazione e metodo Porto Corsini **Approvati**; requisiti, durata e revoca **Esplorativi**. L'ingresso nelle mappe separate richiede permessi, reputazione o un lasciapassare; l'accesso libero è escluso e non esiste un lasciapassare unico.
+
+- Le transizioni e gli accessi restano quelli approvati (§ 2.3 e § 4.5): Venezia solo da Chioggia; Ravenna solo da Porto Corsini o SNAMRA; SNAMRA solo da Porto Corsini o Ravenna, disarmati.
+- Per superare un varco serve un permesso, una reputazione sufficiente presso chi controlla l'accesso, oppure un lasciapassare.
+- **Nessun lasciapassare unico.** Permessi e lasciapassare sono emessi fazione per fazione e non valgono automaticamente fuori dalla fazione o dal varco che li concede. Ripartizione approvata: Serenissima a Chioggia per Venezia; Porto Corsini e SNAMRA ai rispettivi varchi, con l'Esarcato che autorizza l'ingresso in città a Ravenna; burocrazia interna di SNAMRA per SNAMRA.
+- **Metodo Porto Corsini (Approvato).** Un lasciapassare si può ottenere anche con corruzione e/o ricatto, seguendo il metodo di Porto Corsini. È una via trasversale, coerente con la corruzione della Serenissima e con l'influenza occulta di Porto Corsini su SNAMRA; restano da definire dove funziona, con quali costi e con quali contromisure.
+- **Altre vie esplorative:** mediazione, commercio, servizio, conoscenze, inganno.
+- Nota di coerenza: il controllo può essere doppio, perché chi presidia il varco sul lato Delta e chi amministra la mappa non coincidono sempre. Per Ravenna i varchi sul lato Delta sono di Porto Corsini e dell'Impianto, non dell'Esarcato; per SNAMRA valgono difese e burocrazia proprie; per Venezia contano Chioggia e la Serenissima.
+- La reputazione presso una fazione può funzionare da lasciapassare implicito per i suoi varchi; la sua efficacia presso altre fazioni è da verificare. Restano da definire soglie, eccezioni e revoca.
+- Restano aperti: requisiti, durata, revoca, costi e contromisure del metodo Porto Corsini; come cambiano dopo l'epilogo del Delta.
+
+#### I tre livelli dei motivi
+
+- **Personali:** ricerca delle origini, debito con i Fremen, costruzione di sé, resa dei conti con Bologna e Ferrara.
+- **Politici:** influenza sullo stallo, alleanze, legittimazione, informazioni, sabotaggi, controllo di rotte e filiera.
+- **Materiali:** sopravvivenza, acqua, medicine, ceppi puri, manufatti, vetro, ceramica, commercio e crafting.
+
+Le aree li combinano con pesi diversi. Deserto e SNAMRA pesano su materiale e sapere; Delta e Ravenna su politica e istituzioni; Venezia su commercio, credito e diplomazia. Il livello personale attraversa tutte le aree, con picchi nel Deserto e negli avamposti.
+
+#### Matrice sintetica
+
+| Area | Offerta esclusiva | Motivo di andata | Motivo di ritorno | Peso nel percorso |
+|---|---|---|---|---|
+| Deserto Adriatico | Clan e agglomerati sotterranei, ceppi puri, campi di raccolta, oasi, relitti, piattaforme offshore, tracce dell'agguato | Ricerca delle origini, debito con i Fremen, risorse rare, passaggio verso il Delta e gli avamposti | Raccolta e scambi, relazioni con i clan, luoghi pericolosi e segreti, memorie | Apertura e pressione di sopravvivenza; nel post-epilogo resta luogo di risorse e relazioni, con peso politico minore |
+| Delta e terraferma | Fazioni, mercati, snodi commerciali, Abbazia, Porto Garibaldi, Porto Corsini, Chioggia, campi di Comacchio, avamposti occidentali | Gioco politico, commercio, diplomazia, vendetta, controllo delle rotte, cure e ricette dell'Abbazia | Equilibrio oscillante, finestre di opportunità, nuovi assetti, servizi, risorse e conseguenze | Teatro principale della Direzione A e del baricentro; sempre presente |
+| Venezia | Vetro di Murano e lavorazioni artigianali, mercato e credito, politica della Serenissima, ambasciata di Bologna, rete commerciale | Merci pregiate, alleanze, credito, informazioni, contatti bolognesi | Commesse, diplomazia, nuove occasioni di credito, conseguenze degli equilibri, ricette | Diplomazia, commercio e informazioni; la sopravvivenza pesa meno |
+| Ravenna | Esarcato Neobizantino, ceramica di Faenza, mercenari, ambasciata di Bologna, legittimazione politica | Legittimazione, affari, mercenari, informazioni, pressione sull'Esarcato, contatti bolognesi | Appalti, mediazioni, mutare degli equilibri, accesso a SNAMRA | Politica, istituzioni e forza; snodo per la via dell'Esarcato |
+| SNAMRA | Raffinazione, derivati chimici di grado industriale, medicine e sostanze, mercato franco, tecnici, burocrazia, sapere tecnico | Merci introvabili altrove, ricette e conoscenze, leva sulla filiera, contatti con i tecnici | Lotti, contratti, mediazione con la burocrazia, rifornimenti, nuovi assetti dopo Porto Corsini | Leva economica e diplomatica; senza combattimento, tra mercato e burocrazia |
+
+#### Schede delle aree
+
+**Deserto Adriatico**
+
+- **Ruolo:** apertura, tutorial e dimensione materiale del gioco; resta visitabile per tutto il percorso e nel post-game.
+- **Motivi di andata:** uscita dall'insediamento dei Fremen; ricerca delle origini; tracce dell'agguato; debito con i Fremen; ceppi puri, campi di raccolta, oasi, semi, relitti e piattaforme offshore; relazioni con i clan divisi e con i predoni; rotte lontane dai controlli della costa.
+- **Motivi di ritorno:** raccolta e scambi con i clan; oasi e semi per le ricette dell'Abbazia; luoghi segreti e reliquie; tracce e memorie dopo la rivelazione; relazioni da mantenere o tradire.
+- **Filtri e costi:** caldo, sete, bora, notte, dune che limitano la visibilità; lontananza da mercati e cure; ostilità di alcuni clan e dei predoni, che non sono ostili a prescindere; tute distillanti in mano a Fremen e Porto Corsini; carovane veneziane solo di notte, con tracciati, dazi e molta acqua. La conoscenza del terreno conta più delle statistiche.
+- **Pressione a uscire:** il deserto dà risorse e risposte parziali; la politica e le cure migliori stanno altrove. Dopo l'epilogo il peso politico cala.
+- **Dopo l'epilogo:** resta luogo di risorse, relazioni e memoria; acquista valore per la domanda sulle origini.
+
+**Delta e terraferma**
+
+- **Ruolo:** teatro principale di A e del baricentro; incrocio di quasi tutte le rotte.
+- **Motivi di andata:** uscita dal deserto; ingresso nel gioco di potere; Abbazia (cure, semi, erbe, ricette); Porto Garibaldi (manufatti, armi, esercito, campi di Comacchio); Porto Corsini (rete, tute, accesso a Ravenna e SNAMRA); Chioggia (carovane e porta di Venezia); avamposti occidentali; vendetta e controllo delle rotte.
+- **Motivi di ritorno:** equilibrio oscillante che apre finestre; nuovi assetti; servizi e mercati; conseguenze di scelte e rappresaglie; rifornimenti; passaggio verso le mappe separate.
+- **Filtri e costi:** stallo, controlli, diffidenza, fronti di guerra (Abbazia-Ravenna, Porto Garibaldi-Fremen), rischio di rappresaglie. Molte strade sono politiche prima che fisiche.
+- **Pressione a uscire:** beni e saperi specializzati stanno nelle mappe separate; si esce anche per sfuggire a un equilibrio ostile o per cercare alleati e credito.
+- **Dopo l'epilogo:** mostra l'esito dell'egemonia; resta centrale e cambia padrone e regole.
+
+**Venezia**
+
+- **Ruolo:** polo commerciale, finanziario e diplomatico; mappa urbana densa, con sopravvivenza meno pressante.
+- **Motivi di andata:** vetro di Murano e lavorazioni artigianali; credito e commesse; mercato e rotte del Triveneto, dei Balcani e della pianura padana; politica della Serenissima; ambasciata di Bologna; informazioni; reti di schiavi e traffici clandestini.
+- **Motivi di ritorno:** nuove commesse; debiti e credito; diplomazia; conseguenze degli equilibri; informazioni; ricette e manufatti artigianali; accesso a persone che contano.
+- **Filtri e costi:** unico accesso da Chioggia con barca; costi elevati, dazi, gerarchie tra nobili, liberi e schiavi, sorveglianza e corruzione. La corruzione apre anche porte.
+- **Pressione a uscire:** mercato ricco ma chiuso; le decisioni della Serenissima si sbloccano con leve esterne e il credito si converte in influenza altrove; materie prime e politica del Delta stanno fuori.
+- **Dopo l'epilogo:** riflette il nuovo equilibrio; restano vendette in sospeso, credito e rapporti; l'ambasciata bolognese continua a pesare sul livello personale.
+
+**Ravenna**
+
+- **Ruolo:** polo istituzionale, religioso e militare; mappa urbana esplorabile solo nella città; porta verso SNAMRA o arrivo da essa.
+- **Motivi di andata:** legittimazione politica; mercenari appenninici; ceramica di Faenza; affari e appalti; pressione sull'Esarcato; informazioni; ambasciata di Bologna; accesso a SNAMRA.
+- **Motivi di ritorno:** nuovi appalti e mediazioni; mercenari e forniture; equilibrio che cambia; accesso a SNAMRA; conseguenze di intrighi.
+- **Filtri e costi:** accesso solo da Porto Corsini o SNAMRA; varchi controllati sul lato Delta da Porto Corsini e dall'Impianto, non dall'Esarcato; dentro la città gerarchie, sorveglianza e influenza del clero; la guerra con l'Abbazia rende sospetti certi contatti.
+- **Pressione a uscire:** la teocrazia è chiusa; i suoi beni si usano altrove; la città non basta a sostenere il potere nel Delta; si esce per cercare leve, alleati e credito.
+- **Dopo l'epilogo:** nuovo equilibrio e vendette in sospeso; cambiano il peso dell'Esarcato e l'accesso a SNAMRA.
+
+**SNAMRA**
+
+- **Ruolo:** leva economica, chimica e politica; enclave compatta, senza combattimento; mercato, burocrazia e tecnici.
+- **Motivi di andata:** derivati chimici di grado industriale, medicine, sostanze e droghe; lotti e contratti; sapere tecnico e ricette; contatti con i tecnici; mercato franco; mediazione con la burocrazia; influenza sulla filiera.
+- **Motivi di ritorno:** nuovi lotti e contratti; cambi di gestione e di influenza; rifornimenti; nuovi intermediari; effetti delle mosse su Porto Corsini, Esarcato e giocatore; accesso ai tecnici.
+- **Filtri e costi:** accesso da Porto Corsini o Ravenna, solo disarmati; niente combattimento; permessi, burocrazia e difese proprie impenetrabili; influenza occulta di Porto Corsini; sorveglianza e neutralità fragile. Il potere si gioca con relazioni, informazioni e contratti.
+- **Pressione a uscire:** è un'enclave; si entra disarmati e si resta tra mercato e burocrazia; ciò che si ottiene si usa nel Delta; i ceppi grezzi arrivano da fuori.
+- **Dopo l'epilogo:** nuovi assetti; controllo politico e indiretto dell'Esarcato o influenza di altri; la neutralità del mercato interno resta da verificare.
+
+**Avamposti occidentali (Bologna e Ferrara)**
+
+- **Ruolo:** punti della mappa principale, non una quinta area. Prima dell'epilogo si visitano solo nel cortile dei mercanti; dopo la rivelazione sono la soglia della vera fine.
+- **Motivi di andata:** tracce di Bologna e Ferrara; contatti commerciali; prefigurare la scelta; dopo la rivelazione, la domanda sull'appartenenza.
+- **Filtri:** rotazione degli effettivi; cortile limitato; parola d'ordine per Bologna; messaggio tramite i sistemi di comunicazione per Ferrara.
+- **Dopo i titoli:** ritorno opzionale alla soglia (vedi [Protagonista, § Ritorno alla soglia dopo i titoli di coda]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}#fine)).
+
+#### Rotte e snodi
+
+| Tratta | Come | Cosa spinge | Cosa filtra |
+|---|---|---|---|
+| Deserto e Delta o terraferma | a piedi, attraversando il confine | uscita dall'apertura, ricerca delle origini, mercati, cure, politica | caldo, acqua, clan, tracciati, diffidenza delle fazioni |
+| Delta e terraferma verso Deserto | a piedi, con guide o tute | ritorno ai Fremen, ceppi puri, oasi, relitti, tracce | dune, visibilità, ostilità di clan e predoni, lontananza da cure |
+| Delta verso Venezia e ritorno | da Chioggia, barca nel bacino interno, dissolvenza | vetro, credito, commesse, diplomazia, ambasciata di Bologna | unico accesso da Chioggia, permesso o lasciapassare, dazi, costi, gerarchie, sorveglianza |
+| Delta verso Ravenna e ritorno | da Porto Corsini o SNAMRA, varco fra mura | legittimazione, mercenari, ceramica, affari, ambasciata, ritorno alla politica | varchi controllati, permesso o lasciapassare, sorveglianza, gerarchie, reputazione |
+| Delta verso SNAMRA e ritorno | da Porto Corsini, varco fra mura; in alternativa via Ravenna | chimica, medicine, contratti, sapere, leva | disarmo, permesso o lasciapassare, burocrazia, difese, sorveglianza |
+| SNAMRA e Ravenna | varco fra mura | contratti, relazioni, accesso alla città, passaggio alternativo | controlli, permesso o lasciapassare, gerarchie, reciproca diffidenza |
+| Venezia e Ravenna | nessun collegamento diretto; si passa dal Delta o, da Ravenna, da SNAMRA | rivalità e commercio mediato | distanza geografica e politica |
+| Verso gli avamposti occidentali | nella mappa principale, margine ovest | origini, Bologna e Ferrara, soglia finale | cortile dei mercanti prima dell'epilogo; parola d'ordine o messaggio dopo |
+
+Porto Corsini è l'unica uscita meridionale dalla mappa principale verso Ravenna e SNAMRA; Chioggia è l'unica uscita settentrionale verso Venezia. Ravenna e SNAMRA comunicano direttamente tra loro. Venezia e Ravenna non hanno collegamento diretto.
+
+#### Filtri e costi: tipi e alternative
+
+| Tipo | Esempi | Come si supera | Rischio |
+|---|---|---|---|
+| Ambientale | caldo, sete, bora, notte, dune, visibilità | equipaggiamento, tute, guide, orari, scorte | consumo di risorse, incontri, errori di rotta |
+| Strutturale e legale | barca da Chioggia, varchi di Porto Corsini, Ravenna e SNAMRA, permesso o lasciapassare d'ingresso, disarmo a SNAMRA | accesso approvato non aggirabile; permessi, reputazione o lasciapassare | dipendenza dallo snodo, perdita di protezione, revoca |
+| Politico e sociale | reputazione, permessi, sorveglianza, gerarchie, alleanze, guerra | mediazione, intermediari, copertura, favori, reputazione | rappresaglie, sospetti, perdita di fiducia |
+| Economico | dazi, pedaggi, prezzi, tangenti, credito | commercio, lavoro, credito, patronato | debiti, dipendenza |
+| Conoscenza | contatti, parole d'ordine, inviti, rotte, segreti | esplorazione, indagine, diplomazia | informazioni false, occasione persa |
+| Temporale | finestre dello stallo, carovane, commesse, crisi | prontezza, presenza, informazioni | occasione che scade |
+
+#### Ordine di visita, libertà e finestre
+
+- **Nessuna sequenza obbligata.** L'ordine nasce da accessi, motivi, reputazione e lasciapassare. L'apertura nel deserto precede il Delta; da lì Chioggia apre Venezia a nord, Porto Corsini apre Ravenna e SNAMRA a sud, una volta superati i rispettivi filtri d'ingresso. Il giocatore può arrivare prima a una città o all'altra a seconda di chi cerca il giocatore e di quali permessi riesce a ottenere.
+- **Gradazione di attrito, non di livello.** Un ordine consigliato può esistere come attrito: prima il Delta e i suoi snodi, poi le mappe separate. SNAMRA è raggiungibile presto via Porto Corsini, ma disarmo e burocrazia spingono a tornarci quando servono merci, contratti o leva.
+- **Finestre di opportunità.** Sono il modo in cui l'equilibrio oscillante produce spostamenti: una crisi, una carovana, un contratto, un cambio di guardia. Devono essere leggibili con voci, richieste e indizi; non tutte scadono insieme. Quanto siano stringenti resta aperto.
+- **Rischio da evitare:** il ritorno continuo per commissioni obbligate (ping-pong tra mappe). Ogni viaggio dovrebbe portare qualcosa di nuovo o cambiare una relazione; il pendolarismo per riempire barre va evitato.
 
 #### Cosa cambia dopo l'epilogo del Delta e la rivelazione
 
@@ -459,9 +570,13 @@ Baricentro approvato: **azione, intrigo e sopravvivenza**.
 
 #### Nodi aperti
 
-- L'accesso alle mappe è libero finché non si scoprono i filtri, oppure è regolato da permessi e reputazione?
+- Con quali requisiti, durata e possibilità di revoca si ottengono permessi e lasciapassare, e quali costi e contromisure ha il metodo Porto Corsini?
 - Esiste un ordine consigliato di visita, o il giocatore è libero di muoversi secondo i motivi che scopre?
 - Quanto sono time-sensitive le finestre di opportunità dello stallo?
+- Quanto devono pesare i filtri sociali ed economici rispetto a quelli ambientali, e quanto il giocatore deve poterli aggirare con alternative?
+- Come si evita il ping-pong di commissioni tra le mappe?
+- Quanto gli avamposti occidentali devono attirare il giocatore prima dell'epilogo, oltre al cortile dei mercanti?
+- Come si alleggerisce l'imbuto di Porto Corsini, unica uscita meridionale verso Ravenna e SNAMRA (vedi TODO 4.10)?
 
 ---
 
