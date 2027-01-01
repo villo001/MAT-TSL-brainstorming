@@ -32,7 +32,7 @@ I riferimenti a opere esistenti servono a comprendere principi generali di desig
 - **Motivo dell'interesse:** familiarità cercata per il pubblico della saga.
 - **Possibili insegnamenti:** la familiarità nasce da struttura, ritmo e tono, non dalla riproduzione di nomi o fatti; la distanza tra mondo prebellico e presente è materia narrativa.
 - **Cautele:** nessun elemento protetto o canonico (Vault-Tec, Vault, Brotherhood of Steel, Super Mutanti, FEV, Deathclaw, Pip-Boy, S.P.E.C.I.A.L., Nuka-Cola, tappi di bottiglia come valuta, Enclave, ecc.); nessun nome o fatto della timeline di Fallout.
-- **Fonti:** [Fallout Wiki — Timeline](https://fallout.wiki/wiki/Timeline); [Bethesda — The Fallout Timeline](https://bethesda.net/en-US/news/fallout25-presents-the-fallout-timeline).
+- **Fonti:** [Fallout Wiki: Timeline](https://fallout.wiki/wiki/Timeline); [Bethesda: The Fallout Timeline](https://bethesda.net/en-US/news/fallout25-presents-the-fallout-timeline).
 
 ### Fallout: London
 
@@ -56,7 +56,7 @@ I riferimenti a opere esistenti servono a comprendere principi generali di desig
 - **Motivo dell'interesse:** archetipo per il Deserto Adriatico e per i clan del deserto.
 - **Possibili insegnamenti:** un ambiente estremo è un sistema di regole; la cultura nasce dall'adattamento; la risorsa scarsa genera potere.
 - **Cautele:** evitare vermi giganti, spezia, profezia, messia, sietch e altri elementi distintivi; anche le tute distillanti sono un segno troppo riconoscibile e vanno rielaborate o sostituite. Il riferimento è archetipico, non un modello da copiare.
-- **Fonti:** [Wikipedia — Dune (romanzo)](https://it.wikipedia.org/wiki/Dune_(romanzo)).
+- **Fonti:** [Wikipedia: Dune (romanzo)](https://it.wikipedia.org/wiki/Dune_(romanzo)).
 
 ## Storia, progetti e luoghi reali
 
@@ -64,7 +64,7 @@ I riferimenti a opere esistenti servono a comprendere principi generali di desig
 
 - **Tipologia:** progetto di ingegneria e utopia geopolitica, mai realizzato.
 - **Autore:** Herman Sörgel (ideazione 1927, presentazione ufficiale 1928).
-- **Aspetti interessanti:** abbassamento del livello del Mediterraneo di 100–200 metri, diga idroelettrica sullo stretto di Gibilterra, circa 576.000 km² di nuove terre; dighe a Dardanelli e Sicilia–Tunisia; ipotesi sul bacino del Congo e sul lago Ciad; criticità note: salinità, terre desertiche, rischi sismici e vulcanici, impatto sulle città portuali, impronta coloniale; il legame politico con i regimi dell'epoca; la previsione di preservare la Laguna di Venezia come lago.
+- **Aspetti interessanti:** abbassamento del livello del Mediterraneo di 100-200 metri, diga idroelettrica sullo stretto di Gibilterra, circa 576.000 km² di nuove terre; dighe a Dardanelli e Sicilia-Tunisia; ipotesi sul bacino del Congo e sul lago Ciad; criticità note: salinità, terre desertiche, rischi sismici e vulcanici, impatto sulle città portuali, impronta coloniale; il legame politico con i regimi dell'epoca; la previsione di preservare la Laguna di Venezia come lago.
 - **Elementi di design da analizzare:** un'infrastruttura come premessa di un mondo; conseguenze ambientali e politiche di una megacostruzione; il nome come bandiera politica (Atlantropa originale vs *Neo Atlantropa*).
 - **Motivo dell'interesse:** base della divergenza storica del progetto.
 - **Possibili insegnamenti:** le grandi opere producono vincitori e sconfitti; il progetto incompiuto è più interessante di quello riuscito.
@@ -79,19 +79,19 @@ I riferimenti a opere esistenti servono a comprendere principi generali di desig
 - **Motivo dell'interesse:** riferimento visivo per il Deserto Adriatico e per i relitti di navi.
 - **Possibili insegnamenti:** un mare morto lascia infrastrutture senza funzione; il paesaggio racconta il passato.
 - **Cautele:** non ridurre un disastro reale a semplice scenografia.
-- **Fonti:** [Wikipedia — Aral Sea](https://en.wikipedia.org/wiki/Aral_Sea).
+- **Fonti:** [Wikipedia: Aral Sea](https://en.wikipedia.org/wiki/Aral_Sea).
 
 ## Scienza e tecnologia
 
 ### Biofotovoltaico e organismi elettrici
 
 - **Tipologia:** ricerca scientifica e biologia.
-- **Aspetti interessanti:** i dispositivi biofotovoltaici usano microorganismi fotosintetici (cianobatteri, alghe) per produrre elettricità dalla luce; le densità di potenza di laboratorio sono dell'ordine di 0,5–0,8 W/m², ritenute insufficienti per industria pesante e trasporti; esistono animali marini capaci di scariche elettriche (torpedini, anguille elettriche).
+- **Aspetti interessanti:** i dispositivi biofotovoltaici usano microorganismi fotosintetici (cianobatteri, alghe) per produrre elettricità dalla luce; le densità di potenza di laboratorio sono dell'ordine di 0,5-0,8 W/m², ritenute insufficienti per industria pesante e trasporti; esistono animali marini capaci di scariche elettriche (torpedini, anguille elettriche).
 - **Elementi di design da analizzare:** limiti fisici; modello accumulo/scarica; necessità di un ambiente umido.
 - **Motivo dell'interesse:** base scientifica della bioelettricità e degli eliobionti.
 - **Possibili insegnamenti:** partire da fenomeni reali e spingerli con mutazioni e ingegneria; dichiarare i limiti.
 - **Cautele:** non sopravvalutare l'efficienza senza spiegarla nel mondo di gioco.
-- **Fonti:** [PLOS Biology (2023)](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001970); [Nature Energy (2018)](https://www.nature.com/articles/s41560-017-0073-0); [Treccani — Bionte](https://www.treccani.it/vocabolario/bionte/).
+- **Fonti:** [PLOS Biology (2023)](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001970); [Nature Energy (2018)](https://www.nature.com/articles/s41560-017-0073-0); [Treccani: Bionte](https://www.treccani.it/vocabolario/bionte/).
 
 ## Cinema, tono ed estetica
 
@@ -124,5 +124,5 @@ I riferimenti a opere esistenti servono a comprendere principi generali di desig
 
 ## Riferimenti collegati
 
-- [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) — contesto, decisioni e fonti esterne.
+- [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}): contesto, decisioni e fonti esterne.
 - [Indice della sezione Riferimenti]({{ site.baseurl }}{% link references/index.md %})

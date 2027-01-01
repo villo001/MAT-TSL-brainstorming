@@ -17,17 +17,17 @@ permalink: /ideation/
 
 ## Documenti
 
-- [Sintesi dell'esperienza]({{ site.baseurl }}{% link ideation/SINTESI.md %}) — promessa, pilastri, anti-pilastri e modello di egemonia in mezza pagina.
-- [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}) — il documento principale: punto di partenza, decisioni approvate, contesto reale, proposte esplorative, criticità, fonti.
-- [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}) — quadro dettagliato delle fazioni, potenze esterne e predoni, vie all'egemonia e ruolo del giocatore.
-- [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}) — apertura nel deserto, identità del protagonista, Bologna e Ferrara, armi segrete, rivelazione, epilogo e avamposti.
-- [Idee]({{ site.baseurl }}{% link ideation/IDEAS.md %}) — idee generali ancora da esplorare, con stato.
-- [Possibili direzioni]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}) — direzioni creative confrontate qualitativamente.
-- [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %}) — domande irrisolte e domande chiuse di recente.
+- [Sintesi dell'esperienza]({{ site.baseurl }}{% link ideation/SINTESI.md %}): promessa, pilastri, anti-pilastri e modello di egemonia in mezza pagina.
+- [Esplorazioni]({{ site.baseurl }}{% link ideation/EXPLORATIONS.md %}): il documento principale: punto di partenza, decisioni approvate, contesto reale, proposte esplorative, criticità, fonti.
+- [Fazioni]({{ site.baseurl }}{% link ideation/FACTIONS.md %}): quadro dettagliato delle fazioni, potenze esterne e predoni, vie all'egemonia e ruolo del giocatore.
+- [Protagonista, apertura e origini]({{ site.baseurl }}{% link ideation/PROTAGONIST.md %}): apertura nel deserto, identità del protagonista, Bologna e Ferrara, armi segrete, rivelazione, epilogo e avamposti.
+- [Idee]({{ site.baseurl }}{% link ideation/IDEAS.md %}): idee generali ancora da esplorare, con stato.
+- [Possibili direzioni]({{ site.baseurl }}{% link ideation/POSSIBLE_DIRECTIONS.md %}): direzioni creative confrontate qualitativamente.
+- [Questioni aperte]({{ site.baseurl }}{% link ideation/OPEN_QUESTIONS.md %}): domande irrisolte e domande chiuse di recente.
 
 ## Vedi anche
 
-- [Riferimenti]({{ site.baseurl }}{% link references/index.md %}) — opere, luoghi e fonti usati come ispirazione o strumento di analisi.
+- [Riferimenti]({{ site.baseurl }}{% link references/index.md %}): opere, luoghi e fonti usati come ispirazione o strumento di analisi.
 
 ## Stato della documentazione
 
